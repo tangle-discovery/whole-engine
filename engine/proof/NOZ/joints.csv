@@ -1,0 +1,20 @@
+a,b,kind,least,most,on,joint,state
+NOZ-H01.*,NOZ-H02.*,fixed,0.0,0.1,round,J-N01,at 20 C
+NOZ-H03.*,NOZ-H01.*,fixed,-0.01,0.02,,J-N02,at 20 C
+NOZ-H04.*,NOZ-H02.*,fixed,0,0.5,round,J-N03,at 20 C
+NOZ-F01.*,NOZ-H04.*,fixed,0,0.02,,J-N03,at 20 C
+NOZ-F01.*,NOZ-H02.*,fixed,0,0.02,,J-N03,at 20 C
+NOZ-H05.*,NOZ-H01.*,fixed,-0.01,0.02,,J-N04,at 20 C
+NOZ-H10.*,NOZ-H03.*,fixed,-0.01,0.0,round,J-N05,at 20 C
+NOZ-H05.*,NOZ-H06.*,fixed,-0.01,0.02,,J-N10,at 20 C
+NOZ-H07.*,NOZ-H03.*,fixed,0,0.02,,J-N11,at 20 C
+NOZ-H08.*,NOZ-H03.*,fixed,0,0.02,,J-N11,at 20 C
+NOZ-H09.*,NOZ-H03.*,fixed,0,0.02,,J-N11,at 20 C
+NOZ-H11.*,NOZ-H03.*,fixed,0,0.02,,J-N11,at 20 C
+NOZ-H14.*,NOZ-H03.*,fixed,0,0.02,,J-N11,at 20 C
+NOZ-H12.*,NOZ-H04.*,fixed,0,0.02,,J-N12,at 20 C
+NOZ-H13.*,NOZ-H04.*,fixed,0,0.02,,J-N12,at 20 C
+NOZ-H15.*,NOZ-H06.*,fixed,0,0.02,,J-N13,at 20 C
+NOZ-F02.*,NOZ-H11.*,fixed,0,0.02,,J-N13,at 20 C
+NOZ-H01.*,NOZ-H06.*,fixed,0,0.02,,J-N14,at 20 C
+NOZ-H01.*,NOZ-H10.*,fixed,0,0.02,,J-N14,at 20 C

@@ -1,0 +1,69 @@
+id,part_a,part_b,between_sections,kind,locating_feature,nominal_from,nominal_mm,fit,gap_min_mm,gap_max_mm,gap_is,seal,fasteners,load,heat,fluid_inside,fluid_outside,opens,status
+J-IF05,,,yes,,,,168,,0.043,0.123,diametral,DCT-K03;DCT-K06,,,,,,,
+J-IF06,,,yes,,,,168,,0.043,0.123,diametral,DCT-K03;DCT-K06,,,,,"air, leak groove",,
+J-IF14,,,yes,,,,89.04,,0.036,0.106,diametral,,DCT-F25;DCT-F28,,,,,,
+J-IF15,,,yes,"bolted flange over the trim orifice, whose rim is ground as the fit-up spacer",,,114,,0.036,0.106,diametral,,DCT-F24;DCT-F28,pressure pull Fs_MOV and 3.5 kN m from the pipe,,,,,
+J-IF16,,,yes,,,,40,,0.025,0.075,diametral,,DCT-F27;DCT-F28,,,,,,
+J-IF17,,,yes,,,,32,,0.025,0.075,diametral,,DCT-F27;DCT-F28,,,,,,
+J-IF18,,,yes,,,,107,,0.036,0.106,diametral,,DCT-F26;DCT-F28,pressure pull Fs_F6 and 3.2 kN m from the pipe,,"warm methane, p_F5",,,
+J-IF19,,,yes,,,,107,,0.036,0.106,diametral,,DCT-F26;DCT-F29;DCT-F28,pressure pull Fs_F6 and 3.2 kN m from the pipe,,,,,
+J-IF20,,,yes,,,,60,,0.030,0.090,diametral,,DCT-F30;DCT-F28,,,,,,
+J-IF21,,,yes,"two feet 225 mm apart, four studs and one dowel each","one dowel in a round hole, one in a slot",16,16,H7/m6,-0.018,0.011,diametral,,GIM-A17;GIM-A18;GIM-A19,F_act_side: 156 kN of push or pull in each foot,,,,,
+J-IF13,,,yes,,,,110.04,,0.036,0.106,diametral,,,pressure pull Fs_MOV; the pipe above bends it with up to 3.5 kN m,,,,,
+J-V03,,,no,"ball on seat, contact circle 108",,d_MOV+8,108,,,,,,,,,,,,
+J-V04,,,no,,,40,40,,0.025,0.075,diametral,,,,,,,,
+J-V06,,,no,,,36,36,,,,,,,,,,,,
+J-V08,,,yes,,,,87,,0.036,0.106,diametral,,DCT-F25;DCT-F28,,,,,,
+J-V09,,,yes,,,,87,,0.036,0.106,diametral,,DCT-F25;DCT-F28,,,,,,
+J-V10,,,no,"ball on seat, contact circle 82",,d_MFV+7,82,,,,,,,,,,,,
+J-V11,VLV-C02,VLV-C01;VLV-C09,no,sleeve sliding on the window cage,,,42,,0.025,0.075,diametral,,,,,,,,
+J-V12,VLV-D02,VLV-D01;VLV-D09,no,sleeve sliding on the window cage,,,32,,0.025,0.075,diametral,,,,,,,,
+J-V13,,,yes,,,,40,,0.025,0.075,diametral,,DCT-F27;DCT-F28,,,,,,
+J-V14,,,yes,,,,32,,0.025,0.075,diametral,,DCT-F27;DCT-F28,,,,,,
+J-V20,VLV-A02,VLV-A03;VLV-A10;VLV-A13,no,ball on two bushes; tongue of the stem in a slot with 0.2 mm side play,,56,56,H7/f7,0.030,0.090,diametral,,,"502 kN when shut, half on each side; 1,590 N m to turn it",,,,,
+J-V21,VLV-A06;VLV-B06,VLV-A01;VLV-B01;VLV-A14;VLV-B13,no,,,,112,,,,,,,,,,,,
+J-V22,VLV-A07,VLV-A01;VLV-A03;VLV-A16,no,,,40,40,,0.025,0.089,diametral,,VLV-A16,,,,,,
+J-V23,VLV-A09;VLV-B09,VLV-A01;VLV-B01;VLV-A03;VLV-B03,no,,,48,48,,-0.033,0.008,diametral,,,,,,,,
+J-V24,,,no,,,,127.5,,0.014,0.079,diametral,,,"cover pull 1.36 MN oxygen, 0.99 MN methane",,,,,
+J-V25,,,no,sleeve and stem on a cross pin; shut-off seat,,,42,,0.009,0.050,diametral,,VLV-C12,,,,,,
+J-V28,VLV-E10,VLV-B03;VLV-C10;VLV-D10;VLV-E05;VLV-E06;VLV-E08,no,,,,22,,,,,,,,,,,,
+J-V29,,,no,,,,62,,0.010,0.059,diametral,,VLV-E14,,,,,,
+J-V31,,,no,,,,18,,0.016,0.061,diametral,,VLV-P16,,,,,,
+J-V50,VLV-B07,VLV-B01;VLV-B03;VLV-A16,no,"lip seals on the stem, vent between the lips",bore,32,32,H8/f7,0.025,0.089,diametral,double lip with a vent,VLV-A16,pushed out by 54 kN on the stem,"cold inside, warm outside",one propellant,"vent line, then air",no,"first proposal, no solid yet"
+J-V51,VLV-C06;VLV-D06,VLV-C01;VLV-D01;VLV-C03;VLV-D03;VLV-A16,no,"lip seals on the sliding stem, vent between the lips",bore,16,16,H8/f7,0.016,0.061,diametral,double lip with a vent,VLV-A16,11 kN on the stem,"cold inside, warm outside",one propellant,"vent line, then air",no,"first proposal, no solid yet"
+J-V52,VLV-A13,VLV-A01;VLV-A10,no,bush pressed in body and in the hub of the ball,bore,64,64,H7/n6,-0.039,0.010,diametral,none,none,251 kN on each side,equal metals,one propellant,same,no,"first proposal, no solid yet"
+J-V53,VLV-A14,VLV-A01;VLV-A04,no,carrier slides in the body; seat ring rolled into its groove,bore,d_MOV+18,118,H7/f7,0.036,0.106,diametral,seat ring,none,seat load from bellows and pressure,seat ring shrinks 1.9 mm if it is not held,liquid oxygen,same,no,"first proposal, no solid yet"
+J-V54,VLV-A15;VLV-B14,VLV-A03;VLV-A01;VLV-B03;VLV-B01,no,thrust washers between stem shoulder and body,shoulder,56,56,set gap,0.05,0.15,axial,none,none,69 kN and 54 kN,equal metals,one propellant,same,no,"first proposal, no solid yet"
+J-V55,VLV-A10;VLV-B11,VLV-A05;VLV-B05,no,trunnion pin shouldered in the cover,bore,56,56,H7/n6,-0.039,0.010,diametral,none,none,"bending 5.8 kN m at the shoulder, oxygen",equal metals,one propellant,same,no,"first proposal, no solid yet"
+J-V56,VLV-B02,VLV-B03;VLV-B11;VLV-B12,no,ball on two bushes; tongue of the stem in a slot with side play,bore,42,42,H7/f7,0.025,0.075,diametral,none,none,356 kN when shut; 865 N m to turn it,equal metals,liquid methane,same,no,"first proposal, no solid yet"
+J-V57,VLV-B12,VLV-B01;VLV-B11,no,bush pressed in body and in the hub of the ball,bore,50,50,H7/n6,-0.033,0.008,diametral,none,none,178 kN on each side,equal metals,liquid methane,same,no,"first proposal, no solid yet"
+J-V58,VLV-B13,VLV-B01;VLV-B04,no,carrier slides in the body; seat ring rolled into its groove,bore,d_MFV+15,90,H7/f7,0.036,0.106,diametral,seat ring,none,seat load from bellows and pressure,seat ring shrinks; held on three sides,liquid methane,same,no,"first proposal, no solid yet"
+J-V59,VLV-C09;VLV-D09,VLV-C01;VLV-D01,no,"window cage in the body, clamped by the cover",bore and shoulder,d_FPOV+30,60,H7/g6,0.010,0.059,diametral,none,none,"148 kN on the methane cage at full pressure step, held by its shoulder",equal metals,one propellant,same,"yes, with the cover","first proposal, no solid yet"
+J-V60,VLV-C10;VLV-D10,VLV-C03;VLV-D03;VLV-C11;VLV-D11,no,trapezoid thread on the stem; nut in bearings in the yoke,bearing bore,42,42,H7/g6,0.009,0.050,diametral,none,none,"11 kN on the stem, drawn for twice that",warm side,none,dry gas,yes,"first proposal, no solid yet"
+J-V61,VLV-C11;VLV-D11,VLV-C03;VLV-D03;VLV-C01;VLV-D01,no,yoke on the body; key of the stem in its slot,spigot; key 6 mm wide,60,60,H7/g6,0.010,0.059,diametral,none,none,turning load of the nut,"cold body, warm yoke",none,dry gas,yes,"first proposal, no solid yet"
+J-V62,VLV-C12,VLV-D02;VLV-D03,no,"cross pin in sleeve and stem, methane side",bore,6,6,H7/m6,-0.012,0.008,diametral,none,none,2 kN plus seals,equal metals,one propellant,same,no,"first proposal, no solid yet"
+J-D03,,,no,two half liners with a spherical lap at the bend centre,each half on its own pipe end,,194,,2.5,3.5,radial,,weld at the pipe end of each half,,,,,,
+J-D08,,,no,,,,64,,,,,,DCT-J15,,,,,,
+J-D31,,,yes,,,,10,,,,,,DCT-J15,,,,,,
+J-D09,,,no,,,,16,,,,,,none; halves closed by welds outside the tube,,,,,,
+J-D32,,,yes,,,,22,,,,,,none; comb slides in a groove of the casing,,,,,,
+J-D11,,,no,"coned and threaded joint above 210 bar, flare joint below; 34 and 30 places",cone; the two kinds have different threads and cannot be mixed,,12,metal cone,,,,,,,,,,,
+J-D22,,,yes,STRUCK: no strut; the three joints fix the leg,,,16,,0.000,0.029,diametral,,,none,,,,,
+J-D30,,,no,"butt weld, made before the pipe is fitted","bore, 0.2 mm step at most",d_f6,95,weld,,,,weld,DCT-F26;DCT-F29,,,,,no,
+J-D33,,,yes,"small lines at their bosses; coned joints above 210 bar, flare below",,,20,metal cone,,,,,,,,,,,
+J-D34,,,yes,"small lines at their bosses; coned joints above 210 bar, flare below",,,12,metal cone,,,,,,,,,,,
+J-D35,,,yes,"small lines at their bosses; coned joints above 210 bar, flare below",,,12,metal cone,,,,,,,,,,,
+J-D37,,,yes,"small lines at their bosses; coned joints above 210 bar, flare below",,,6,metal cone,,,,,,,,,,,
+J-D38,,,yes,,,,60,,,,,,DCT-L22,,,,,,
+J-D60,DCT-L21,DCT-H04;DCT-H12,no,plug in the check port of the leak groove,thread,6,6,metal cone,,,,cone of the plug,none,none,as the spool,"air in the groove, one gas if a ring leaks",air,yes,"first proposal, no solid yet"
+J-D61,DCT-X08,DCT-X01;OTP-H07,yes,thermal sleeve welded to the tube at its far end and to the boss at its near end,bore,24,24,weld,,,,weld,none,pressure of the stream on the sleeve,108 K tube in a wall at 540 K,oxygen,oxygen-rich gas,no,"first proposal, no solid yet"
+J-S01,,,no,,,,140,,0.014,0.079,diametral,,GIM-G12;GIM-G13,,,,,,
+J-S07,,,no,,,,35,,-0.013,0.014,diametral,,GIM-A20,,,,,,
+J-S20,,,no,,,,70,,0.010,0.059,diametral,,GIM-A21,,,,,,
+J-T01,,,no,,,,6,,0.030,0.090,diametral,,TPS-B04,,,,,,
+J-T04,,,yes,,,,208,,,,,,TPS-K04,,,,,,
+J-T07,,,yes,,,,178,,,,,,TPS-K04,,,,,,
+J-I03,,,no,,,,18,,,,,,INS-S23,,,,,,
+J-I18,,,yes,,,,8,,0.040,0.112,diametral,,INS-H14,,,,,,
+J-I19,,,yes,,,,60,,0.100,0.248,diametral,,INS-H15,,,,,,
+J-I23,,,yes,,,,8,,,,,,INS-S24,,,,,,

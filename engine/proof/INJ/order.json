@@ -1,0 +1,448 @@
+{
+ "units": "mm",
+ "steps": [
+  {
+   "id": "E01.01",
+   "bench": "engine",
+   "add": [
+    "INJ-H01.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E01.02",
+   "bench": "engine",
+   "add": [
+    "INJ-J01.*"
+   ],
+   "way": "OPEN",
+   "together": "one solid with INJ-H01"
+  },
+  {
+   "id": "E01.03",
+   "bench": "engine",
+   "add": [
+    "INJ-H03.*"
+   ],
+   "way": "OPEN",
+   "together": "one solid with INJ-H01"
+  },
+  {
+   "id": "E01.04",
+   "bench": "engine",
+   "add": [
+    "INJ-J09.*"
+   ],
+   "way": "OPEN",
+   "together": "one solid with INJ-H01"
+  },
+  {
+   "id": "E01.05",
+   "bench": "engine",
+   "add": [
+    "INJ-J02.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E01.06",
+   "bench": "engine",
+   "add": [
+    "INJ-H10.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E02.01",
+   "bench": "engine",
+   "add": [
+    "INJ-H05.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.02",
+   "bench": "engine",
+   "add": [
+    "INJ-H06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.03",
+   "bench": "engine",
+   "add": [
+    "INJ-J04.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.04",
+   "bench": "engine",
+   "add": [
+    "INJ-J03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.05",
+   "bench": "engine",
+   "add": [
+    "INJ-J05.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.06",
+   "bench": "engine",
+   "add": [
+    "INJ-J06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.07",
+   "bench": "engine",
+   "add": [
+    "INJ-J08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.08",
+   "bench": "engine",
+   "add": [
+    "INJ-H07.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.09",
+   "bench": "engine",
+   "add": [
+    "INJ-H08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.10",
+   "bench": "engine",
+   "add": [
+    "INJ-H09.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.11",
+   "bench": "engine",
+   "add": [
+    "INJ-K06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.12",
+   "bench": "engine",
+   "add": [
+    "INJ-F08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.13",
+   "bench": "engine",
+   "add": [
+    "INJ-F10.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E02.14",
+   "bench": "engine",
+   "add": [
+    "INJ-F11.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E03.01",
+   "bench": "engine",
+   "add": [
+    "INJ-J07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E03.02",
+   "bench": "engine",
+   "add": [
+    "INJ-H04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E03.03",
+   "bench": "engine",
+   "add": [
+    "INJ-H11.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E03.04",
+   "bench": "engine",
+   "add": [
+    "INJ-F09.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E04.01",
+   "bench": "engine",
+   "add": [
+    "INJ-H02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E04.02",
+   "bench": "engine",
+   "add": [
+    "INJ-K01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E04.03",
+   "bench": "engine",
+   "add": [
+    "INJ-K02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E04.04",
+   "bench": "engine",
+   "add": [
+    "INJ-K05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E04.05",
+   "bench": "engine",
+   "add": [
+    "INJ-F07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E04.06",
+   "bench": "engine",
+   "add": [
+    "INJ-F01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E04.07",
+   "bench": "engine",
+   "add": [
+    "INJ-F05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E04.08",
+   "bench": "engine",
+   "add": [
+    "INJ-F02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E04.09",
+   "bench": "engine",
+   "add": [
+    "INJ-F03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E04.10",
+   "bench": "engine",
+   "add": [
+    "INJ-F04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E05.03",
+   "bench": "engine",
+   "add": [
+    "INJ-K07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E08.01",
+   "bench": "engine",
+   "add": [
+    "INJ-K03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E08.02",
+   "bench": "engine",
+   "add": [
+    "INJ-K04.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E08.03",
+   "bench": "engine",
+   "add": [
+    "INJ-F06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E26c.02",
+   "bench": "engine",
+   "add": [
+    "INJ-Q01.*"
+   ],
+   "way": "OPEN"
+  }
+ ]
+}

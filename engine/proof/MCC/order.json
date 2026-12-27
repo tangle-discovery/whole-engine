@@ -1,0 +1,217 @@
+{
+ "units": "mm",
+ "steps": [
+  {
+   "id": "C01.01",
+   "bench": "chamber",
+   "add": [
+    "MCC-H01.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.02",
+   "bench": "chamber",
+   "add": [
+    "MCC-H02.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.03",
+   "bench": "chamber",
+   "add": [
+    "MCC-H14.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.04",
+   "bench": "chamber",
+   "add": [
+    "MCC-H03.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.05",
+   "bench": "chamber",
+   "add": [
+    "MCC-H07.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.06",
+   "bench": "chamber",
+   "add": [
+    "MCC-H06.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.07",
+   "bench": "chamber",
+   "add": [
+    "MCC-H04.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.08",
+   "bench": "chamber",
+   "add": [
+    "MCC-H05.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.09",
+   "bench": "chamber",
+   "add": [
+    "MCC-H08.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.10",
+   "bench": "chamber",
+   "add": [
+    "MCC-H10.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.11",
+   "bench": "chamber",
+   "add": [
+    "MCC-H11.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.12",
+   "bench": "chamber",
+   "add": [
+    "MCC-H12.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "C01.13",
+   "bench": "chamber",
+   "add": [
+    "MCC-K03.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E08.04",
+   "bench": "engine",
+   "add": [
+    "MCC-F01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E08.05",
+   "bench": "engine",
+   "add": [
+    "MCC-F02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E08.06",
+   "bench": "engine",
+   "add": [
+    "MCC-F03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E08.07",
+   "bench": "engine",
+   "add": [
+    "MCC-F04.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E09.01",
+   "bench": "engine",
+   "add": [
+    "MCC-K01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E09.02",
+   "bench": "engine",
+   "add": [
+    "MCC-K02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E09.03",
+   "bench": "engine",
+   "add": [
+    "MCC-F05.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E09.04",
+   "bench": "engine",
+   "add": [
+    "MCC-F06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "E09.05",
+   "bench": "engine",
+   "add": [
+    "MCC-F07.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  }
+ ]
+}

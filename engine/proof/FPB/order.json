@@ -1,0 +1,414 @@
+{
+ "units": "mm",
+ "steps": [
+  {
+   "id": "G01.01",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G01.02",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G01.03",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G01.04",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-J01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G01.05",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-J02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with FPB-H05"
+  },
+  {
+   "id": "G01.06",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-J03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G01.07",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-J04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G01.08",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-J05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G01.09",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-J06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G01.10",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-F10.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G02.01",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H11.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G02.02",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G02.03",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G02.04",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H09.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G02.05",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H10.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G02.06",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-K06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G02.07",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-F11.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G02.08",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-F09.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G03.01",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G03.02",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-K03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G03.03",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-F08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G03.04",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-F07.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "G04.01",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G04.02",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-H04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G04.03",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-K02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G04.04",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-K04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G04.05",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-K05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G04.06",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-F04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G04.07",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-F05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "G04.08",
+   "bench": "methane-rich preburner",
+   "add": [
+    "FPB-F06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E14.01",
+   "bench": "engine",
+   "add": [
+    "FPB-K01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E14.02",
+   "bench": "engine",
+   "add": [
+    "FPB-F01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E14.03",
+   "bench": "engine",
+   "add": [
+    "FPB-F02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E14.04",
+   "bench": "engine",
+   "add": [
+    "FPB-F03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ]
+}

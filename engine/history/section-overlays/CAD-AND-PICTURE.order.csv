@@ -1,0 +1,9 @@
+step,bench,adds,units_arriving,way,located_by,silent_mistake,undone_by
+A13q,oxygen turbopump,OTP-Q01,,round the finished screw circle,drilled heads,wire laid so that it pulls the screw open,"cut, never used again"
+F18q,methane turbopump,FTP-Q01,,round the finished screw circle,drilled heads,as A13q,cut
+S02q,frame,GIM-Q01,,round the finished screw circle,drilled heads,as A13q,cut
+V04q,valves,VLV-Q01,,pair by pair,drilled heads,a pair tied to a part that turns,cut
+E05q,engine,IGN-Q01,,pair by pair at each torch,drilled heads,as A13q,cut
+E25q,engine,DCT-Q01;DCT-Q02;DCT-Q03,,"with each clamp, the band last",stud,band put on against the stream,any time
+E26q,engine,INS-Q03;INJ-Q01,,last hand on each port,drilled hexagon,a port tied before its leak check,cut
+E27q,engine,INS-Q01;INS-Q02;INS-Q04,,with each clamp,stud,paint left under a bonding lug,any time

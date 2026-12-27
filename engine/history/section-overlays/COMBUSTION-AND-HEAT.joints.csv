@@ -1,0 +1,42 @@
+id,part_a,part_b,between_sections,kind,locating_feature,nominal_from,nominal_mm,fit,gap_min_mm,gap_max_mm,gap_is,seal,fasteners,load,heat,fluid_inside,fluid_outside,opens,status
+J-B02,,,,,,,,,,,,OPB-K06,,,,,,,
+J-B04,,,,concentric gap that spreads the methane; it does not meter,,13.3,13.3,set gap,0.45,0.55,radial,,,,,,,,
+J-B05,,,,,,9.3,9.3,H7/p6,-0.024,0.000,diametral,,,,,,,,
+J-B06,,,,,,,,,,,,,OPB-F09,,,,,,
+J-B09,,,,,,,,,,,,,OPB-F10,,,,,,
+J-B14,,,,,,,,,,,,,OPB-F11,,,,,,
+J-B15,,,,,,,,,,,,,OPB-F09,,,,,,
+J-B16,,,,,,,,,,,,,OPB-F09,,,,,,
+J-B10,,,,,,12,12,M12 fine,,,,,,,,,,,
+J-B13,,,,,clocking dowel OPB-F07; post outside 13.0 in a 14 mm hole,14,14,set gap,0.40,0.60,radial,,,,,,,,
+J-G04,,,,,"pads on the post, outside 6.0 mm",8.42,8.42,set gap,1.16,1.26,radial,,,,,,,,
+J-G06,,,,,,,,,,,,,FPB-F09,,,,,,
+J-G12,,,,,,,,,,,,,FPB-F10,,,,,,
+J-G13,,,,,,,,,,,,FPB-K06,FPB-F09;FPB-F11,,,,,,
+J-G14,,,,,,,,,,,,,FPB-F09,,,,,,
+J-G15,,,,,,,,,,,,,FPB-F09,,,,,,
+J-J05,,,,"screwed inlet nipple, 7 to 11 mm long, carries the inlet restriction and sets the acoustic length",,,,,,,,,,,,,,,
+J-J06,,,,"sleeve in a socket 2 mm deep in the back of the plate, brazed; the plate bore carries the annulus on to the flame",socket,d_sleeve+2,16.47,set gap,0.02,0.05,radial,braze,INJ-J06 on 60 posts,,,,,,
+J-J07,,,,,,,,,,,,INJ-K06,,plate grows 0.8 mm more than the body at the outer ring,,,,,
+J-J08,,,,,,D_c+28,377.9,H7/g6,0.018,0.111,diametral,,INJ-F08;INJ-H08,,,,,,
+J-J09,,,,,,,,,,,,,INJ-F09,,,,,,
+J-J10,,,,,,,,,,,,INJ-K07,,,,,,,
+J-J12,,,,,,D_c+46,395.9,H8/f7,0.062,0.208,diametral,,INJ-F10,,,,,,
+J-J15,,,,"three pads, brazed to the post 14 mm above the lip, sliding in the sleeve",,,,,,,,,,,,,,,
+J-J16,,,,"slotted nut round 60 post tips, holds the plate",,,,,,,,,,,,,,,
+J-J17,,,,,,,,,,,,,INJ-F11,,,,,,
+J-CH01,OPB-F09,OPB-H02;OPB-H08;OPB-H11;OPB-H01;OPB-H03,no,"screw, collar swaged into a groove",clearance hole,6,6,M6,,,,none,none,"gas drag, vibration",600 K,oxygen-rich gas,oxygen-rich gas,no,"first proposal, no solid yet"
+J-CH02,OPB-F10,OPB-H06;OPB-H04,no,"screw, collar swaged into a groove",clearance hole,6,6,M6,,,,none,none,drag of the plate,cold,liquid oxygen,liquid oxygen,no,"first proposal, no solid yet"
+J-CH03,OPB-F11,OPB-H10;OPB-H02,no,pin through the liner,bore,4,4,H7/m6,-0.012,0.008,diametral,none,none,drag of the ring,600 K,oxygen-rich gas,oxygen-rich gas,no,"first proposal, no solid yet"
+J-CH04,OPB-K05,OPB-H02;OTP-H12,yes,split ring in a groove of the liner,groove,2*r_hub_t_O,197.2,set gap,0.05,0.12,axial,itself,none,pressure drop of the liner,equal,oxygen-rich gas,oxygen-rich gas,yes,"first proposal, no solid yet"
+J-CH05,OPB-K06,OPB-H03;OPB-H01,no,metal C-ring in a flange groove,groove,D_opb+20,250,"groove, squeeze 0.25 to 0.40 mm",,,,itself,OPB-F04,seating force,cool body on a hot shell,"oxygen-rich gas, 439 bar","air, leak groove",yes,"first proposal, no solid yet"
+J-CH06,FPB-F09,FPB-H02;FPB-H08;FPB-H11;FPB-H01;FPB-H03,no,"screw, collar swaged into a groove",clearance hole,6,6,M6,,,,none,none,"gas drag, vibration",875 K,methane-rich gas,methane-rich gas,no,"first proposal, no solid yet"
+J-CH07,FPB-F10,FPB-H06;FPB-H03,no,"screw, collar swaged into a groove",clearance hole,6,6,M6,,,,none,none,drag of the plate,353 K,warm methane,warm methane,no,"first proposal, no solid yet"
+J-CH08,FPB-F11,FPB-H10;FPB-H02,no,pin through the liner,bore,4,4,H7/m6,-0.012,0.008,diametral,none,none,drag of the ring,875 K,methane-rich gas,methane-rich gas,no,"first proposal, no solid yet"
+J-CH09,FPB-K06,FPB-H02;FTP-H13,yes,split ring in a groove of the liner,groove,D_fpb-6,194,set gap,0.05,0.12,axial,itself,none,pressure drop of the liner,875 K,methane-rich gas,methane-rich gas,yes,"first proposal, no solid yet"
+J-CH10,INJ-K06,INJ-J05;INJ-H01,no,"split ring in a groove of the body, sliding on the plate rim",groove,D_c+6,355.9,set gap,0.05,0.12,axial,itself,none,23 bar over the ring,flame corner,methane-rich gas,combustion gas,no,"first proposal, no solid yet"
+J-CH11,INJ-K07,INJ-J09;IGN-T03,yes,split rings on the torch tube,groove,22,22,set gap,0.03,0.08,axial,throttle only,none,growth of the tube,540 K outside,torch gas,oxygen-rich gas,yes,"first proposal, no solid yet"
+J-CH12,INJ-F08,INJ-H07;INJ-H01,no,"screw, collar swaged into a groove",clearance hole,6,6,M6,,,,none,none,vibration,823 K,methane-rich gas,methane-rich gas,no,"first proposal, no solid yet"
+J-CH13,INJ-F09,INJ-H04;INJ-H01,no,"screw, collar swaged into a groove",clearance hole,8,8,M8,,,,none,none,2 bar over the plate,equal,oxygen-rich gas,oxygen-rich gas,no,"first proposal, no solid yet"
+J-CH14,INJ-F10,INJ-H05;INJ-H06;INJ-H01,no,"screw, collar swaged into a groove",clearance hole,6,6,M6,,,,none,none,2.5 bar over the ring,823 K,methane-rich gas,methane-rich gas,no,"first proposal, no solid yet"
+J-CH15,INJ-F11,INJ-H09;INJ-H07,no,"screw, head sunk behind the flame side",clearance hole,5,5,M5,,,,none,none,vibration,flame corner,methane-rich gas,methane-rich gas,no,"first proposal, no solid yet"

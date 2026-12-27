@@ -1,0 +1,7 @@
+id,section,sub_assembly,name,count,count_from,alloy,alloy_status,function,mates,make_or_buy,shape_published,wetted_by,motion,fails_first_by
+OTP-S01,,,,,,,,,,,,,,"loss of stiffness when the eye ring grows into the gap (free growth by spin 0.18 mm, running gap 0.15 mm); loss of the pattern by a rub"
+FTP-S01,,,,,,,,,,,,,,"loss of stiffness when the eye ring grows into the gap (free growth by spin 0.17 mm, running gap 0.12 mm); loss of the pattern by a rub"
+FTP-S02,,,,,,,,,,,,,,"loss of stiffness when the eye ring grows into the gap (free growth by spin 0.17 mm, running gap 0.12 mm); loss of the pattern by a rub"
+FTP-V01,,,,,,,,,,,,,,"leading edge fatigue at blade passing, 6,400 Hz; with 13 vanes the pattern also pushes the shaft sideways, with 15 it does not"
+FTP-R04,,,,,,,,,,,,,,"whirl of the wheel mode near 15,000 rpm, driven by the turbine tips, if the hot end has no damper bush; bending where the heat step starts, about 295 MPa from heat alone; fretting at the teeth"
+FTP-R18,,,,,,,,,,,,,,axial oscillation when the pocket behind it holds more than 35 cm3 of liquid; touch at full stroke

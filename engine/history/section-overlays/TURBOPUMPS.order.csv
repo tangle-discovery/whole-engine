@@ -1,0 +1,14 @@
+step,bench,adds,units_arriving,way,located_by,silent_mistake,undone_by
+A03,oxygen turbopump,OTP-H06;OTP-B11;OTP-B16;OTP-H09;OTP-S07;OTP-S08;OTP-S11;OTP-S12;OTP-F15;OTP-R23,,"bearing housing first, on its cold flange",datum bore A,distance sleeve left out or cocked: both preloads are lost,reverse
+A04,oxygen turbopump,OTP-R03;OTP-R15;OTP-R16;OTP-R19,turbine-end pair on the shaft,"-Z from the hot side, seal sleeves already on the shaft",shoulder of the shaft,a seat that is not larger than the one before it scratches the next bore,+Z
+A05,oxygen turbopump,OTP-B14;OTP-R13;OTP-R14,pump-end pair,+Z from the pump side,shoulder of the shaft; carrier spigot,screw not wired,-Z
+A06,oxygen turbopump,INS-S11;INS-S15,,-Z over the shaft end,housing bore,labyrinth put in upside down: cold flow lost,+Z
+A07,oxygen turbopump,OTP-H04;OTP-S05;OTP-S06;OTP-K03;OTP-F04;OTP-F05;INS-S12,,+Z from the pump side,spigot on the bearing housing,balance rings swapped: thrust balance reversed,-Z
+A10,oxygen turbopump,OTP-R10;OTP-R17;OTP-S04;OTP-R21;OTP-R22;OTP-R02,,"+Z onto the shaft: runner, then ring OTP-S04 into the cover, then impeller",teeth,"ring OTP-S04 behind the runner instead of in front: nothing touches, and the piston has no spring",-Z
+F03,methane turbopump,FTP-H07;FTP-B11;FTP-B16;FTP-H11;FTP-S10;FTP-S11;FTP-S12;FTP-S08;FTP-S09;FTP-S16;FTP-S17;FTP-F17,,bearing housing first,datum bore A,stop ring left out,reverse
+F04,methane turbopump,FTP-R04;FTP-R17;FTP-R24;FTP-R21;FTP-R15;FTP-R16,turbine-end pair on the shaft,"-Z from the hot side, seal sleeves already on the shaft; the nut follows from the pump side",shoulder,tab not in its slot,+Z
+F05,methane turbopump,INS-S16,,-Z over the shaft end,housing bore,lift-off ring chipped while entering,+Z
+F06,methane turbopump,FTP-H06;FTP-S05;FTP-F04;FTP-F05,,+Z from the pump side,spigot,balance rings swapped,-Z
+F13,methane turbopump,FTP-R18;FTP-S04;FTP-R23;FTP-R03;FTP-R19,,+Z onto the shaft,pilots,ring FTP-S04 behind the runner instead of in front: the piston has no spring,-Z
+F14,methane turbopump,FTP-V02;FTP-H08;FTP-K04;FTP-F01;FTP-F02;FTP-F03;FTP-F12,,+Z over the second impeller,spigot and dowel,dowel sheared by pulling the flange home,-Z
+F17,methane turbopump,FTP-H03;FTP-S01;FTP-F14;FTP-F15;FTP-F16,,+Z over the first impeller; its own short studs clamp it to the second stage casing,spigot,stack closed on a pinched seal ring,-Z with the jacking screws

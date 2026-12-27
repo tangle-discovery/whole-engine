@@ -1,0 +1,10 @@
+id,part_a,part_b,between_sections,kind,locating_feature,nominal_from,nominal_mm,fit,gap_min_mm,gap_max_mm,gap_is,seal,fasteners,load,heat,fluid_inside,fluid_outside,opens,status
+J-CP01,DCT-S02,DCT-Q01,no,"thread, M5 stud of the standoff in a self-locking nut",thread,5,5,6H/6g,,,,none,none,"clamp pull, shake",none,none,air,yes,"first proposal, no solid yet"
+J-CP02,DCT-Q01;DCT-Q02,DCT-S01;DCT-Q02,no,washer and clamp ear under the nut,stud,5,5,set gap,0.324,0.654,diametral,none,DCT-Q01,clamp pull,none,none,air,yes,"first proposal, no solid yet"
+J-CP03,DCT-Q03,DCT-L01;DCT-L06;DCT-L17,no,foil band round a line,outside of the tube,12,12,set gap,0,0.05,radial,none,none,none,none,none,air,yes,"first proposal, no solid yet"
+J-CP04,INS-C09,INS-Q01,no,"thread, M5 stud of the standoff in a self-locking nut",thread,5,5,6H/6g,,,,none,none,"clamp pull, shake",none,none,air,yes,"first proposal, no solid yet"
+J-CP05,INS-Q01;INS-Q02,INS-C08;INS-Q02,no,washer and clamp ear under the nut,stud,5,5,set gap,0.324,0.654,diametral,none,INS-Q01,clamp pull,none,none,air,yes,"first proposal, no solid yet"
+J-CP06,INS-Q03,INS-S01;INS-S02;INS-S03;INS-S04;INS-S11;INS-S12;INS-S15;INS-S16;INS-S21,no,lock wire 0.8 mm through a drilled hexagon of 1.2 mm,drilled hole,1.2,1.2,set gap,0.38,0.42,diametral,none,none,turning out only,none,none,air,yes,"first proposal, no solid yet"
+J-CP07,INS-Q04,GIM-G01;GIM-G03;GIM-A11;GIM-A01,yes,"lug under an existing screw, bare metal seat",hole,6,6,set gap,0.4,0.6,diametral,none,none,none,none,none,air,yes,"first proposal, no solid yet"
+J-CP08,OTP-Q01;FTP-Q01;VLV-Q01;GIM-Q01;IGN-Q01,OTP-F08;FTP-F08;VLV-A11;VLV-B10;VLV-E11;GIM-G08;GIM-G09;IGN-F01,yes,lock wire 0.8 mm through two drilled screw heads,drilled hole,1.2,1.2,set gap,0.38,0.42,diametral,none,none,turning out only,none,none,air,yes,"first proposal, no solid yet"
+J-CP09,INJ-Q01,OTP-K07;FTP-K07;OPB-K04;FPB-K05;OPB-F08;FPB-F08;INJ-K05;INJ-F07;MCC-K03;NOZ-F02,yes,lock wire 0.8 mm through a drilled plug,drilled hole,1.2,1.2,set gap,0.38,0.42,diametral,none,none,turning out only,none,none,air,yes,"first proposal, no solid yet"

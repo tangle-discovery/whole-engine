@@ -1,0 +1,53 @@
+id,section,sub_assembly,name,count,count_from,alloy,alloy_status,function,mates,make_or_buy,shape_published,wetted_by,motion,fails_first_by
+OTP-R01,,,"Inducer, 3 blades, hub tapers from 0.30 to 0.52 of the tip, only the tie bolt passes through",,,,,Raises the pressure ahead of the impeller; the hub taper keeps the inner stream from turning back,,,,,,leading edge fatigue by rotating cavitation; root bending of the loaded front third
+OTP-R02,,,,,,,,"Raises the oxygen to discharge pressure; bored hub with face teeth, no thread or screw hole in the wetted faces",,,,,,shroud to blade fillet at the exit; tip fatigue at diffuser vane passing
+OTP-R03,,,"Shaft, every seat larger than the one before it toward the hot end, end flange with face teeth",,,,,Carries torque and bending; enters the housing from the hot side in one push,OTP-R02;OTP-R04;OTP-B01;OTP-B05;OTP-R05;OTP-R10;OTP-R11;OTP-R12;OTP-R13;OTP-R14;OTP-R15;OTP-R19;OTP-R20;OTP-R17;OTP-R23,,,,,fretting under the turbine-end bearing seat; heat strain between flange and seal land
+OTP-R04,,,"Turbine wheel, blades in one piece, solid contoured hub with face teeth and balance holes",,,,,"Takes the work out of the oxygen-rich gas; few, thick, leaning blades because bending by dense gas rules them",,,,,,bending at the blade root on the hollow side; metal fire after a rub
+OTP-R05,,,"Centre tie bolt, waisted",,,,,Keeps the teeth shut while there is no pressure; at speed turbine and impeller push them shut,,,,,,
+OTP-R10,,,,0,,,delete: the teeth now sit on the runner OTP-R17,Replaced: a loose ring gave a second pair of teeth and left the runner on a plain pilot that opens at speed,,,,,,
+OTP-R13,,,"Bearing lock nut, pump end, clamps both bearing pairs through the distance sleeve",,,,,Clamps all four inner rings against the shaft shoulder at the hot side,OTP-B01;OTP-R03;OTP-R14,,,,,
+OTP-R15,,,,,,,,Runs under the damper bush and the hot labyrinth; replaceable without changing the shaft; goes onto the shaft before the shaft goes into the housing,OTP-R03;OTP-S07;OTP-R16;OTP-S11,,,,,
+OTP-R17,,,"Balance piston runner, thick contoured hub with face teeth on both sides",,,,,"Turning half of the axial balance: its front face at the rim meets OTP-S04, its back face further in meets OTP-S05, so that one gap opens when the other closes",OTP-R02;OTP-S04;OTP-S05;OTP-R21;OTP-R22;OTP-S06;OTP-R03,,,,,touch at full stroke; bore stress at overspeed
+OTP-R22,,,,0,,,delete: face teeth drive and centre the runner,Replaced by the teeth on OTP-R17,,,,,,
+OTP-R23,OTP,rotor,Distance sleeve between the bearing pairs,1,,Monel K-500,proposed,"Carries the clamp force of one nut from the pump-end pair to the turbine-end pair, where no spanner can reach",OTP-B01;OTP-B05;OTP-R03,make,class: NASA SP-8101,LOX,turns,faces out of parallel: tilts the inner rings
+OTP-B05,,,"Inner ring, turbine-end ball bearing, bore 2 mm larger than at the pump end",,,,,,,,,,,
+OTP-B06,,,"Outer ring, turbine-end ball bearing, 2 mm larger than at the pump end",,,,,,,,,,,
+OTP-S01,,,"Damper ring, impeller front, hole pattern in the bore",,,,,"Seal, bearing and damper of the pump end in one; smooth land turns, rough bore stands",,,,,,
+OTP-S04,,,"Balance piston ring, high pressure land, in front of the runner rim",,,,,"First throttling gap; opens when the rotor moves toward the turbine. Stands between impeller and runner, bolted to the back cover",,,,,,
+OTP-S05,,,"Balance piston ring, low pressure land, behind the runner",,,,,Second throttling gap; closes when the rotor moves toward the turbine,,,,,,
+OTP-S06,,,"Drain labyrinth behind the balance piston, on the seal diameter of the shaft",,,,,Holds the bearing room above the piston drain; on the small diameter that pressure pushes on no net area,,,,,,
+OTP-S07,,,,,,,,"Lets dry oxygen from the damper bush leave toward the exhaust, so that gas with steam never comes in",,,,,,
+OTP-S11,OTP,shaft seals,"Damper bush, turbine end, fed in its middle",1,,Silver lined Monel K-500,proposed,"Damps the bending mode of the wheel, feeds the bearings with cold oxygen and shuts the hot gas out",OTP-R15;OTP-H06;OTP-S12;OTP-F15,make,"class: NASA 19850018583, damping seals",LOX,still,wear by sinking on standstill; blocked supply
+OTP-S12,OTP,shaft seals,"Supply screen, damper bush",1,,Nickel 200 mesh on Monel 400,proposed,Stops chips larger than a third of the bush gap,OTP-S11;OTP-H06,make,no,LOX,still,blockage
+OTP-F15,OTP,fasteners,"Screw, damper bush",8,,"Monel K-500, silver plated",standard item,Holds the bush against its supply pressure,OTP-S11;OTP-H06,"buy, standard",standard: ISO metric thread,LOX,still,loosening
+OTP-H06,,,,,,,,"Holds both bearing carriers, the damper bush and both labyrinths in one bored line",OTP-H04;OTP-H07;OTP-B09;OTP-B10;OTP-B11;OTP-B14;OTP-B16;OTP-S07;OTP-S08;OTP-H09;OTP-H11;OTP-K03;OTP-K04;OTP-F04;DCT-L10;INS-S08;INS-S11;INS-S15;OTP-S11;OTP-S12;OTP-F15,,,,,
+OTP-H10,,,"Exhaust strut ring, straight struts",,,,,"Ties the walls of the exhaust casing; the gas leaves the wheel with almost no swirl, so nothing is left to turn",,,,,,
+OTP-V01,,,"Diffuser vanes, one piece with both walls of the pump casing",,,,,Slow the flow before the volute and tie its two walls together; no stud or hole goes through a vane,,,,,,rear fillet of a vane as a tension tie; leading edge at blade passing
+OTP-N01,,,"Vane ring, one piece",,,,,,,,,,,
+OTP-H03,,,Pump casing with volute and diffuser vanes,,,,,,,,,,,vane root next to the tongue; bending at the scroll crown
+FTP-R01,,,"Inducer, 3 blades, hub tapers to 0.52 of the tip, only the tie bolt passes through",,,,,Raises the pressure ahead of the first impeller; splined spigot in the shaft end,,,,,,
+FTP-R02,,,,,,,,"First half of the pressure rise; titanium hub is always the inner part of its pilots, so cold and speed close them",,,,,,
+FTP-R03,,,,,,,,Second half of the pressure rise; titanium spigot inside alloy 718 on both sides,,,,,,
+FTP-R04,,,"Shaft, every seat larger than the one before it toward the hot end, end flange with face teeth",,,,,Carries torque and bending; enters from the hot side in one push,,,,,,
+FTP-R05,,,"First turbine wheel, blades in one piece, balance holes in its hub",,,,,,,,,,,bending at the blade root; creep of the rim
+FTP-R06,,,"Second turbine wheel, blades in one piece, balance holes in its hub",,,,,,,,,,,bending at the blade root; edge of the balance holes
+FTP-R15,,,,,,,,"One nut each for the turbine-end pair, reached from the pump side, and for the pump-end pair",,,,,,
+FTP-R17,,,,,,,,Runs under the damper bush and the hot labyrinth; on the shaft before the shaft goes in,FTP-R04;FTP-S08;FTP-S16,,,,,
+FTP-R18,,,"Balance piston runner, thick contoured hub",,,,,"Turning half of the axial balance: front face at the rim meets FTP-S04, back face further in meets FTP-S05",,,,,,
+FTP-R23,,,,,,,,Drives a titanium impeller through splines; its alloy 718 recess holds the titanium spigot from outside,,,,,,
+FTP-S04,,,"Balance piston ring, high pressure land, in front of the runner rim",,,,,"First throttling gap; stands between second impeller and runner, bolted to the back cover",,,,,,
+FTP-S05,,,"Balance piston ring, low pressure land, behind the runner",,,,,,,,,,,
+FTP-S16,FTP,shaft seals,"Damper bush, turbine end, fed in its middle",1,,Aluminium bronze on alloy 718,proposed,Damps the bending mode of the two wheels and feeds the turbine-end bearings,FTP-R17;FTP-H07;FTP-S17;FTP-F17,make,"class: NASA 19850018583, damping seals",LCH4,still,wear by sinking on standstill; blocked supply
+FTP-S17,FTP,shaft seals,"Supply screen, damper bush",1,,Alloy 316L mesh,proposed,Stops chips larger than a third of the bush gap,FTP-S16;FTP-H07,make,no,LCH4,still,blockage
+FTP-F17,FTP,fasteners,"Screw, damper bush",8,,Alloy 718,standard item,Holds the bush against its supply pressure,FTP-S16;FTP-H07,"buy, standard",standard: ISO metric thread,LCH4,still,loosening
+FTP-F14,FTP,fasteners,"Stud, front casing",24,,Alloy 718,standard item,Clamps the barrel casing outside the crossover to the second stage casing,FTP-H03;FTP-H08;FTP-F15,"buy, standard",standard: ISO metric thread,dry,still,bending
+FTP-F15,FTP,fasteners,"Nut, 12 point, front casing",24,,"Alloy 718, silver plated",standard item,Loads the front stud,FTP-F14;FTP-F16,"buy, standard",standard: 12 point nut class,dry,still,relaxation
+FTP-F16,FTP,fasteners,"Spherical washer pair, front casing",24,,Alloy 718,standard item,Keeps bending out of the front stud,FTP-F15;FTP-H03,"buy, standard",standard: DIN 6319 shape,dry,still,galling
+FTP-F01,,,"Stud, back cover",,,,,Clamps the back cover to the second stage casing; no longer runs through the crossover and the scroll,FTP-H08;FTP-H06;FTP-F02,,,,,
+FTP-V01,,,"First diffuser vanes, one piece with the crossover",,,,,,,,,,,
+FTP-V02,,,"Second diffuser vanes, one piece with both walls of the second stage casing",,,,,Slow the second stage flow and tie the casing walls together; no stud goes through a vane,,,,,,rear fillet of a vane as a tension tie; leading edge fatigue
+FTP-H03,,,"First stage casing, a barrel over the crossover",,,,,Front wall and pressure shell of the first stage; sees half the head,FTP-H01;FTP-H04;FTP-H08;FTP-S01;FTP-K02;FTP-K03;FTP-F14;FTP-F16;FTP-F08;FTP-F12,,,,,
+FTP-H04,,,Crossover cartridge with diffuser and return vanes,,,,,Turns the flow of the first stage inward; sees only the pressure difference of its own walls,,,,,,
+FTP-H07,,,,,,,,,FTP-H06;FTP-H09;FTP-B10;FTP-S08;FTP-S12;FTP-H11;FTP-H12;FTP-K05;FTP-F04;DCT-L11;INS-S08;INS-S11;INS-S16;FTP-S16;FTP-S17;FTP-F17,,,,,
+FTP-H08,,,Second stage casing with volute and diffuser vanes,,,,,,FTP-H04;FTP-H06;DCT-H11;FTP-V02;FTP-K03;FTP-K04;FTP-K07;FTP-F01;FTP-F12;FTP-H03;FTP-F14,,,,,
+FTP-H14,,,"Exhaust strut ring, straight struts",,,,,Ties the walls of the exhaust casing; the swirl left is 8 m/s,,,,,,

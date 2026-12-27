@@ -1,0 +1,56 @@
+id,section,sub_assembly,name,count,count_from,alloy,alloy_status,function,mates,make_or_buy,shape_published,wetted_by,motion,fails_first_by
+OPB-H01,,,,,,,,"Holds 439 bar round the liner; wall drawn 22 mm against 19.15 needed, fillet 12 mm at the turbine flange; carries pressure while the liner carries heat",,,,,,
+OPB-H02,,,,,,Nickel 200,proposed,"Keeps 1,300 K core gas off the shell and passes 24 oxygen jets through 14 mm holes with 0.5 mm edge radius; 3 mm wall, clamped above, free below",,,,,,
+OPB-H04,,,,,,,,"Lid of the oxygen dome, 55 mm plate over a 250 mm seal circle, 204 MPa in bending at 527 bar",,,,,,
+OPB-H05,,,,,,,,"Parts liquid oxygen from liquid methane without a seal; 30 mm, ligaments above 8 mm; drawing limit 220 bar of difference either way",,,,,,
+OPB-H11,,,,,,,,"Twelve Helmholtz pockets, neck 8 x 16 x 10 mm, about 36 cm3 each in a 40 mm ring; tuned near the first tangential tone, 56 mm of length would tune it fully",,,,,,
+OPB-J01,,,,,,,,Closes the methane space and carries 60 cups; every land is cooled from behind by liquid methane; one piece with the body,,,,,,
+OPB-J02,,,,,,,,"Meters 2.38 kg/s of oxygen as a hollow cone: bore 9.3, outside 12.3, four tangential holes of 2.7 mm, half angle 50 degrees, lip 8 mm behind the face",,,,,,
+OPB-J03,,,,,,,,"Adds 8.93 kg/s of plain oxygen through a 10.5 mm bore and a liner hole of 14 mm, 60 percent of the flow in 24 jets",,,,,,
+OPB-J04,,,,,,"Monel K-500, one piece with the body",proposed,"Leads methane to the cup in a 0.5 mm gap round the post, bore 13.3 mm; the gap spreads, the orifice above it meters",,,,,,
+OPB-J06,,,,,,,,"Meters 0.0764 kg/s of methane through a 1.36 mm hole, 67 bar across it; needs a 0.4 mm strainer upstream",,,,,,
+FPB-H02,,,,,,Haynes 230,proposed,"Keeps streaks up to 1,300 K off the shell; 2.5 mm wall, clamped above, free below",,,,,,
+FPB-H05,,,,,,,,"Parts liquid oxygen at 107 K from warm methane at 353 K without a seal; 30 mm, swirl chambers inside its thickness",,,,,,
+FPB-J01,,,,,,GRCop-42,proposed,"Faces the flame with 353 K methane behind it; 6 mm solid copper plate, brazed to the sleeves",,,,,,
+FPB-J02,,,,,,,,"Meters 0.232 kg/s of oxygen as a hollow cone: nozzle 2.8, outside 6.0 mm, four tangential holes of 1.3 mm",,,,,,
+FPB-J04,,,,,,,,"Leads 0.99 kg/s of methane at 200 m/s round the post; bore 8.42 mm, gap 1.21 mm",,,,,,
+INJ-H01,,,,,,,,"Holds both hot gases, parts them with one plate and carries the thrust; plate to grow from 22 to 34 mm, manifold wall 20 mm against 17.4 needed; plate limit 90 bar of difference",,,,,,
+INJ-H02,,,,,,,,"Closes the ox dome and passes the thrust to the cone; 55 mm plate, 171 MPa in bending before the thrust relieves it",,,,,,
+INJ-H03,,,,,,,,Splits the inlet flow and ties the flat sides of the neck together; a loaded part and not only a vane,,,,,,
+INJ-H04,,,,,,"Monel K-500, drilled",proposed,"Evens the ox dome flow with 65 percent open area and bevelled holes, 2.0 bar",,,,,,
+INJ-H06,,,,,,,,"Evens the fuel inflow at radius 198 mm with 29 percent open area, 2.5 bar; stands outside the damper pockets",,,,,,
+INJ-H07,,,,,,,,"24 pockets of 26 x 8 mm at radius 177 to 187, open into the face corner through an 8 mm slot; 16 of 82 to 100 mm for the first tangential tone, 8 of 50 to 56 mm for the second; 5.2 percent of the face, below proven practice",,,,,,
+INJ-H08,,,,,,,,"Sets the depth of one pocket to 0.5 mm, so the tuning can be changed",,,,,,
+INJ-H09,,,,,,,,"Feeds the wall layer through 192 holes of 1.40 mm, 3.7 kg/s; the same holes at 1.82 mm pass 6.2 kg/s",,,,,,
+INJ-J01,,,,,,,,"Leads 1.675 kg/s of oxygen-rich gas through the fuel manifold; bore to grow from 9.48 to 10.33 mm; lip 0.8 mm, recess 6 mm; its length is tuned",,,,,,
+INJ-J02,,,,,,Monel K-500,proposed,"Gives the oxygen-rich gas a tangential over axial speed near 0.5: four vanes at 30 degrees on a 3 mm hub, hand alternating from ring to ring",,,,,,
+INJ-J03,,,,,,,,"Leads the methane-rich gas down the annulus from an inlet 32 mm above the face, which leaves an 80 mm window for cross flow; sits in a socket behind the plate",,,,,,
+INJ-J04,,,,,,,,"Three pads that centre the post to 0.05 mm and damp its shake, 14 mm above the lip, first tone near 5,480 Hz",,,,,,
+INJ-J05,,,,,,"GRCop-42, cooled by the methane-rich gas in its own bores",proposed,"Faces the flame; the last 10 mm of every annulus is its own bore, which is where it is cooled; 12 mm thick, hole pattern scaled 0.9969 so the posts stand straight when hot",,,,,,
+INJ-J06,,,,60,,,,"Holds the face plate against 221 kN with 59 others, 3.7 kN each, 43 mm apart",,,,,,
+INJ-J07,,,,,,,,"Screwed inlet nipple, 7 to 11 mm long, takes a quarter of the injector drop and sets the acoustic length of the post to 170 mm",,,,,,
+INJ-J08,,,,,,,,"Outer row sleeve, 0.11 mm wider for 6 percent more fuel at the wall; carries film holes",,,,,,
+MCC-H01,,,,,,,,"Carries the heat of the flame into the methane; 0.7 to 0.9 mm hot wall; proposed 336 channels, 1.16 x 7.0 mm and 0.92 mm ribs at the throat; seven channels behind each outer element",,,,,,
+MCC-H03,,,,,,,,"Carries the pressure of gas and methane as hoop stress; 11 mm, and 21 mm instead of 18 round the return passage",,,,,,
+MCC-H04,,,,,,,,Collects 100.9 kg/s of warm methane at one outlet; bore tapers from 62 mm at the outlet to 30 mm opposite,,,,,,
+MCC-H09,,,,,,,,"Would feed 2.5 kg/s of warm methane as a second film at z -250; no flow is booked in the balance, so it is a blank ring until it is",,,,,,
+MCC-H13,,,,,,,,No coating is recommended: 50 um would cool the copper by 20 K and add an interface under 100 MW/m2,,,,,,
+NOZ-H01,,,,,,,,"Carries flame heat into 480 channels; proposed channel 2.2 x 5.0 to 5.4 mm, web 0.7 mm at the joint growing to 1.1 at the lip, so that it does not dish between ribs",,,,,,
+NOZ-H02,,,,,,,,"Closes the bell channels; 1.2 mm skin, weld at least 0.8 of the rib wide",,,,,,
+NOZ-H03,,,,,,,,"Spreads the methane of two downcomers over 480 channels; bore 55, wall 9 mm",,,,,,
+NOZ-H04,,,,,,,,Raises the two-lobe tone of the lip to about 34 Hz and keeps the bell round; hat 30 x 30 x 1.5 mm on sliding clips,,,,,,
+OPB-K05,OPB,static seals,"Piston ring, liner to turbine dome",1,,Nickel 200,proposed,Closes the slip joint of the liner while it moves,OPB-H02;OTP-H12,make,class: design guide,ox-rich,slides,wear
+OPB-K06,OPB,static seals,"Seal ring, injector to shell",1,,"Monel K-500 C-ring, silver plated",proposed,Seals 439 bar of oxygen-rich gas between injector body and shell,OPB-H03;OPB-H01,buy,class: design guide,ox-rich,still,plating
+OPB-F09,OPB,fasteners,"Screw M6, liner, support and damper rings",28,,Monel K-500,proposed,"Holds liner, support ring and damper ring; collar swaged into a groove, no wire inside the gas path",OPB-H02;OPB-H08;OPB-H11;OPB-H01;OPB-H03,make,standard: metric screw class,ox-rich,still,loosening
+OPB-F10,OPB,fasteners,"Screw M6, distributor plate",8,,Monel K-500,proposed,Holds the distributor plate in the cap; collar swaged,OPB-H06;OPB-H04,make,standard: metric screw class,LOX,still,loosening
+OPB-F11,OPB,fasteners,"Pin, mixing ring",4,,Nickel 200,proposed,Keeps the mixing ring in its groove; swaged on both ends,OPB-H10;OPB-H02,make,standard: dowel class,ox-rich,still,wear
+FPB-K06,FPB,static seals,"Piston ring, liner to turbine dome",1,,Haynes 230,proposed,Closes the slip joint of the liner while it moves,FPB-H02;FTP-H13,make,class: design guide,fuel-rich,slides,wear
+FPB-F09,FPB,fasteners,"Screw M6, liner, support and damper rings",28,,Waspaloy,proposed,"Holds liner, support ring and damper ring; collar swaged",FPB-H02;FPB-H08;FPB-H11;FPB-H01;FPB-H03,make,standard: metric screw class,fuel-rich,still,loosening
+FPB-F10,FPB,fasteners,"Screw M6, methane distributor",12,,Alloy 718,proposed,Holds the distributor plate in the body; collar swaged,FPB-H06;FPB-H03,make,standard: metric screw class,CH4,still,loosening
+FPB-F11,FPB,fasteners,"Pin, mixing ring",4,,Haynes 230,proposed,Keeps the mixing ring in its groove,FPB-H10;FPB-H02,make,standard: dowel class,fuel-rich,still,wear
+INJ-K06,INJ,static seals,"Rim ring of the face plate, split",1,,GRCop-42,proposed,Closes the sliding gap round the floating face plate; it grows 0.8 mm more than the body,INJ-J05;INJ-H01,make,class: design guide,"combustion, fuel-rich",slides,melted edge
+INJ-K07,INJ,static seals,"Slip ring, torch tube",2,,Nickel 200,proposed,Steadies the free end of the torch tube and throttles the gap; it is not a barrier between propellants,INJ-J09;IGN-T03,make,class: design guide,ox-rich,slides,wear
+INJ-F08,INJ,fasteners,"Screw M6, damper pocket ring",24,,Alloy 718,proposed,Holds the pocket ring in the body; collar swaged,INJ-H07;INJ-H01,make,standard: metric screw class,fuel-rich,still,relaxation
+INJ-F09,INJ,fasteners,"Screw M8, ox distributor plate",12,,Monel K-500,proposed,"Holds the distributor plate in the dome; collar swaged, no wire inside the gas path",INJ-H04;INJ-H01,make,standard: metric screw class,ox-rich,still,loosening
+INJ-F10,INJ,fasteners,"Screw M6, guide and perforated rings",12,,Alloy 718,proposed,Holds guide ring and perforated ring round the element field,INJ-H05;INJ-H06;INJ-H01,make,standard: metric screw class,fuel-rich,still,loosening
+INJ-F11,INJ,fasteners,"Screw M5, film ring",24,,Haynes 214,proposed,"Holds the film ring to the pocket ring, heads sunk behind the flame side",INJ-H09;INJ-H07,make,standard: metric screw class,fuel-rich,still,burnt head

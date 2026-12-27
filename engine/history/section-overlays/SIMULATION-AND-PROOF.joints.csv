@@ -1,0 +1,12 @@
+id,part_a,part_b,between_sections,kind,locating_feature,nominal_from,nominal_mm,fit,gap_min_mm,gap_max_mm,gap_is,seal,fasteners,load,heat,fluid_inside,fluid_outside,opens,status
+J-A11,,,,,,,,,,,,,,"radial load of the pump end. The eye grows 0.03 to 0.18 mm by spin alone, so the drawing needs a cold gap beside this running gap. Stiffness over the band: +25 to -17 %",,,,,
+J-F12,,,,,,,,,,,,,,"radial load. The eye grows 0.03 to 0.17 mm by spin alone, so the drawing needs a cold gap beside this running gap. Stiffness over the band: +20 to -20 %",,,,,
+J-F13,,,,,,,,,,,,,,"radial load. The eye grows 0.03 to 0.17 mm by spin alone, so the drawing needs a cold gap beside this running gap. Stiffness over the band: +20 to -20 %",,,,,
+J-A19,,,,,,,,,,,,,,,"about 430 K across 60 mm, between liquid oxygen at 108 K and exhaust gas at 537 K",,,,
+J-A26,,,,,,,,,,,,,,"axial force balance. Stable only while the pocket behind this gap, with every hole joined to it, holds at most 46 cm3 (2.5 mm deep) at a gap stiffness of 6.0 GN/m",,,,,
+J-F32,,,,,,,,,,,,,,"axial force balance. Stable only while the pocket behind this gap, with every hole joined to it, holds at most 35 cm3 (3.5 mm deep) at a gap stiffness of 2.6 GN/m",,,,,
+J-A56,,,,,,,,,,,,,,"ties the casing; blade passing pressure at 4,400 Hz: one nodal diameter with 11 vanes (shakes the shaft), three with 15",,,,,
+J-F64,,,,,,,,,,,,,,"blade passing pressure at 6,400 Hz: one nodal diameter with 13 vanes (shakes the shaft), three with 15",,,,,
+J-A22,,,,,,,,,,,,,,none if healthy; a shaft off centre feels a side force here of 1.8 MN/m times the tip force coefficient (2.4 to 4.0 measured on other open-tip turbines),,,,,
+J-F28,,,,,,,,,,,,,,none if healthy; a shaft off centre feels a side force here of 0.74 MN/m times the tip force coefficient,,,,,
+J-F29,,,,,,,,,,,,,,none if healthy; a shaft off centre feels a side force here of 0.74 MN/m times the tip force coefficient,,,,,

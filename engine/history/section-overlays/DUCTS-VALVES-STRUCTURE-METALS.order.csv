@@ -1,0 +1,16 @@
+step,bench,adds,units_arriving,way,located_by,silent_mistake,undone_by
+V01v,oxygen valve,VLV-A13;VLV-A14;VLV-A15;VLV-A16,9,"one bush into the body, one into the ball; carrier with its rolled seat from the bore; washers with the stem; ring last",bores and shoulders,carrier tilted by a chip: the ball seals on half its circle,press and puller; the ring is not used twice
+V02v,methane valve,VLV-B11;VLV-B12;VLV-B13;VLV-B14,6,as V01v,bores and shoulders,as V01v,as V01v
+V03v,regulating valves,VLV-C09;VLV-C10;VLV-C11;VLV-C12;VLV-D09;VLV-D10;VLV-D11,8,"cage before the sleeve; pin through both, then into the cage; yoke and nut last","shoulder, key","cage turned one window: flow curve wrong, nothing to see","cover off, all back the same way"
+V04v,valve drives,VLV-E14,48,with the parts they hold,threads,one short: found by count only,yes
+V05v,gas control pack,VLV-P16,18,with the cartridges,threads,stripped aluminium,insert
+S01v,steering actuators,GIM-A20;GIM-A21,26,lock nut after the bearing pair; body screws last,thread,play in the thrust line,yes
+S02v,gimbal,GIM-G12;GIM-G13,24,studs into the cone; nuts from the open side,thread,length not measured,yes
+A08v,oxygen turbopump,DCT-X08,2,on the coil ends before the casing welds,tube,sleeve welded at both ends to the casing: no slope left,cut
+E11v,engine,DCT-K06;DCT-L21,10,ring in its groove; plug after the groove was read,groove,both rings pinched by one burr,yes
+E18v,engine,DCT-J15,16,through clamp and lug,hole,clamp squeezed: pipe no longer slides,yes
+E21v,engine,GIM-A17;GIM-A18;GIM-A19,36,"dowels first, then studs",round hole and slot,"foot carried by the dowel, not on its face",yes
+E25v,engine,DCT-L22,4,through the block into the ring lug,slot,no play left for growth,yes
+E26v,engine,INS-S23;INS-S24,11,with the sensor,thread,torque not written down,yes
+S03v,controller,INS-H14;INS-H15,22,straps on bare metal; brackets on the cone,hole,paint under a strap,yes
+E28v,engine,TPS-B04;TPS-K04,36,pin through hinge and petal; strap round the foam,hinge,end not peened,cut

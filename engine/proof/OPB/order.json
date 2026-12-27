@@ -1,0 +1,443 @@
+{
+ "units": "mm",
+ "steps": [
+  {
+   "id": "B01.01",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B01.02",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with OPB-H03"
+  },
+  {
+   "id": "B01.03",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with OPB-H03"
+  },
+  {
+   "id": "B01.04",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-J01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with OPB-H03"
+  },
+  {
+   "id": "B01.05",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-J02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with OPB-H03"
+  },
+  {
+   "id": "B01.06",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-J03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with OPB-H03"
+  },
+  {
+   "id": "B01.07",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-J04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with OPB-H03"
+  },
+  {
+   "id": "B01.08",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-J05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B01.09",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-J06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B01.10",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-J07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B02.01",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H11.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B02.02",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B02.03",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B02.04",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H09.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B02.05",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H10.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B02.06",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-K05.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B02.07",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-F11.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B02.08",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-F09.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B03.01",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B03.02",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-F08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B03.03",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-K06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B03.04",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-F07.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B04.01",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B04.02",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-H04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B04.03",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-J08.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B04.04",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-K02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B04.05",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-K03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B04.06",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-K04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B04.07",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-F04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B04.08",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-F10.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B04.09",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-F05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "B04.10",
+   "bench": "oxygen-rich preburner",
+   "add": [
+    "OPB-F06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E13.01",
+   "bench": "engine",
+   "add": [
+    "OPB-K01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E13.02",
+   "bench": "engine",
+   "add": [
+    "OPB-F01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E13.03",
+   "bench": "engine",
+   "add": [
+    "OPB-F02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E13.04",
+   "bench": "engine",
+   "add": [
+    "OPB-F03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ]
+}

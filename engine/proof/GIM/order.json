@@ -1,0 +1,483 @@
+{
+ "units": "mm",
+ "steps": [
+  {
+   "id": "A08.08",
+   "bench": "oxygen turbopump",
+   "add": [
+    "GIM-P05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with OTP-H07;OTP-H04"
+  },
+  {
+   "id": "F07.06",
+   "bench": "methane turbopump",
+   "add": [
+    "GIM-P06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with FTP-H09;FTP-H06"
+  },
+  {
+   "id": "S01.01",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.02",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.03",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.04",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.05",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.06",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.07",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.08",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A08.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.09",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A15.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.10",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A09.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.11",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A16.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01.12",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A14.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "S01b.01",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A21.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S01b.02",
+   "bench": "steering actuators",
+   "add": [
+    "GIM-A20.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.01",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G01.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.02",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G02.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.03",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G03.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.04",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G05.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.05",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G04.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.06",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G07.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.07",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G10.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.08",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G06.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.09",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G11.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.10",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G09.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02.11",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G08.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02b.01",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G12.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02b.02",
+   "bench": "gimbal",
+   "add": [
+    "GIM-G13.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "S02c.01",
+   "bench": "frame",
+   "add": [
+    "GIM-Q01.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E06.01",
+   "bench": "engine",
+   "add": [
+    "GIM-S01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E06.02",
+   "bench": "engine",
+   "add": [
+    "GIM-S04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E06.03",
+   "bench": "engine",
+   "add": [
+    "GIM-S02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E06.04",
+   "bench": "engine",
+   "add": [
+    "GIM-S03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E07.01",
+   "bench": "engine",
+   "add": [
+    "GIM-H01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "E12.01",
+   "bench": "engine",
+   "add": [
+    "GIM-T01.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E12.02",
+   "bench": "engine",
+   "add": [
+    "GIM-T02.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E12.03",
+   "bench": "engine",
+   "add": [
+    "GIM-T03.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E12.04",
+   "bench": "engine",
+   "add": [
+    "GIM-T04.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E12.05",
+   "bench": "engine",
+   "add": [
+    "GIM-T05.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E21.01",
+   "bench": "engine",
+   "add": [
+    "GIM-A11.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E21.02",
+   "bench": "engine",
+   "add": [
+    "GIM-A12.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E21.03",
+   "bench": "engine",
+   "add": [
+    "GIM-A10.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E21.04",
+   "bench": "engine",
+   "add": [
+    "GIM-A13.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E21b.01",
+   "bench": "engine",
+   "add": [
+    "GIM-A19.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E21b.02",
+   "bench": "engine",
+   "add": [
+    "GIM-A17.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E21b.03",
+   "bench": "engine",
+   "add": [
+    "GIM-A18.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E29.03",
+   "bench": "engine",
+   "add": [
+    "GIM-H02.*"
+   ],
+   "way": "OPEN"
+  }
+ ]
+}

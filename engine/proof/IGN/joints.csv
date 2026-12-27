@@ -1,0 +1,27 @@
+a,b,kind,least,most,on,joint,state
+IGN-F01.*,IGN-T01.*,fixed,-0.8,0.02,,J-IF27,at 20 C
+IGN-K01.*,IGN-T01.*,fixed,0,0.02,,J-IF27,at 20 C
+IGN-F01.*,IGN-T02.*,fixed,-0.8,0.02,,J-IF28,at 20 C
+IGN-K01.*,IGN-T02.*,fixed,0,0.02,,J-IF28,at 20 C
+IGN-F01.*,IGN-T03.*,fixed,-0.8,0.02,,J-IF29,at 20 C
+IGN-K01.*,IGN-T03.*,fixed,0,0.02,,J-IF29,at 20 C
+IGN-S01.*,IGN-T01.*,fixed,0,0.02,,J-G20,at 20 C
+IGN-S01.*,IGN-T02.*,fixed,0,0.02,,J-G20,at 20 C
+IGN-S01.*,IGN-T03.*,fixed,0,0.02,,J-G20,at 20 C
+IGN-S01.*,IGN-S02.*,fixed,0,0.02,,J-G20,at 20 C
+IGN-S01.*,IGN-E02.*,fixed,0,0.02,,J-G20,at 20 C
+IGN-L01.*,IGN-T01.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-L01.*,IGN-V01.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-L01.*,IGN-V03.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-L01.*,IGN-F02.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-L03.*,IGN-T02.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-L03.*,IGN-V02.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-L03.*,IGN-V03.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-L03.*,IGN-F02.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-T04.*,IGN-T01.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-T04.*,IGN-T02.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-T04.*,IGN-T03.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-T05.*,IGN-T01.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-T05.*,IGN-T02.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-T05.*,IGN-T03.*,fixed,0,0.02,,J-G21,at 20 C
+IGN-Q01.*,IGN-F01.*,fixed,0.0,0.42,round,J-CP08,at 20 C

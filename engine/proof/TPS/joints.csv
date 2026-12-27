@@ -1,0 +1,12 @@
+a,b,kind,least,most,on,joint,state
+TPS-B01.*,TPS-B02.*,fixed,0.0,0.09,round,J-T01,at 20 C
+TPS-B04.*,TPS-B01.*,fixed,0,0.02,,J-T01,at 20 C
+TPS-B04.*,TPS-B02.*,fixed,0,0.02,,J-T01,at 20 C
+TPS-C02.*,TPS-T01.*,fixed,-0.8,0.02,,J-T02,at 20 C
+TPS-H05.*,TPS-H04.*,fixed,0,0.02,,J-T03,at 20 C
+TPS-K04.*,TPS-K01.*,fixed,0,0.02,,J-T04,at 20 C
+TPS-B03.*,TPS-B01.*,fixed,0,4.0,round,J-T05,at 20 C
+TPS-C02.*,TPS-C01.*,fixed,0,4.0,round,J-T05,at 20 C
+TPS-C02.*,TPS-T01.*,fixed,0,4.0,round,J-T05,at 20 C
+TPS-H05.*,TPS-H01.*,fixed,0,4.0,round,J-T05,at 20 C
+TPS-K04.*,TPS-K02.*,fixed,0,0.02,,J-T07,at 20 C

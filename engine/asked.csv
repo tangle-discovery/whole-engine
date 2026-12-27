@@ -1,0 +1,6 @@
+symbol,value,numbers_moved,parts_touched,sizes_without_a_part,breaks_first,at_percent,all_broken,surprise
+pc,150,0,0,,cl_dome,6,NO SOLUTION,cl_dome
+pc,278,246,88,L_barrel;L_bell;L_ct;b2_F;b2_O;cl_dome;cl_tie;d_exit;d_lip_o;g_exit;g_fuel;grow_F;grow_O;h_bl_F;h_bl_O;s_pitch;shrink_O;t_fpb_wall;t_hot_F;t_hot_O;t_opb_wall;w_ch_t;z_exit;z_joint;z_throat;z_wg,sf90_pO,6,N_liner_100;PR_F;PR_O;b2_O;cf_F;cf_imp_O;cf_wheel_O;dT_dew_O;h_bl_O;rec_left_F;rec_left_O;s_jacket;s_jk_top;sf90_pF;sf90_pO;sf_MOV;sf_fpb;sf_fpi;sf_mcc;sf_opb;sf_opi;sf_pO;t_opb_wall;tau_shaft_F;tau_shaft_O;u2_O;x_bp_F;x_bp_O,sf90_pO
+MR,3.2,245,100,L_barrel;L_bell;L_ct;b2_F;b2_O;cl_dome;cl_tie;d_exit;d_hub_ind_F;d_lip_o;g_exit;g_fuel;grow_F;grow_O;h_bl_F;h_bl_O;s_pitch;shrink_O;t_fpb_wall;t_opb_wall;w_ch_t;z_exit;z_joint;z_throat;z_wg,cl_dome,72,cl_dome;sf90_pO;tau_shaft_F;v_MFV;x_bp_F,cl_dome
+MR,3.9,239,100,L_barrel;L_bell;L_ct;b2_F;b2_O;cl_dome;cl_tie;d_exit;d_hub_ind_F;d_lip_o;g_exit;g_fuel;grow_F;grow_O;h_bl_F;h_bl_O;s_pitch;shrink_O;t_fpb_wall;t_opb_wall;w_ch_t;z_exit;z_joint;z_throat,,,,
+mdot,250,0,0,,F_sl,12,NO SOLUTION,F_sl

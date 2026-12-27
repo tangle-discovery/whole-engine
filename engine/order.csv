@@ -1,0 +1,106 @@
+step,bench,adds,units_arriving,way,located_by,silent_mistake,undone_by
+A01,oxygen bearings,OTP-B01;OTP-B02;OTP-B03;OTP-B04;OTP-B09;OTP-B12;OTP-B13;OTP-B15;OTP-R11,,along the axis,bore of the carrier,both rings of a pair turned the same way: no axial hold in one direction,reverse
+A02,oxygen bearings,OTP-B05;OTP-B06;OTP-B07;OTP-B08;OTP-B10;OTP-R12,,along the axis,bore of the carrier,spacers from different pairs: preload lost,reverse
+A03,oxygen turbopump,OTP-H06;OTP-B11;OTP-B16;OTP-H09;OTP-S07;OTP-S08;OTP-S11;OTP-S12;OTP-F15;OTP-R23,,"bearing housing first, on its cold flange",datum bore A,distance sleeve left out or cocked: both preloads are lost,reverse
+A04,oxygen turbopump,OTP-R03;OTP-R15;OTP-R16;OTP-R19,turbine-end pair on the shaft,"-Z from the hot side, seal sleeves already on the shaft",shoulder of the shaft,a seat that is not larger than the one before it scratches the next bore,+Z
+A05,oxygen turbopump,OTP-B14;OTP-R13;OTP-R14,pump-end pair,+Z from the pump side,shoulder of the shaft; carrier spigot,screw not wired,-Z
+A06,oxygen turbopump,INS-S11;INS-S15,,-Z over the shaft end,housing bore,labyrinth put in upside down: cold flow lost,+Z
+A07,oxygen turbopump,OTP-H04;OTP-S05;OTP-S06;OTP-K03;OTP-F04;OTP-F05;INS-S12,,+Z from the pump side,spigot on the bearing housing,balance rings swapped: thrust balance reversed,-Z
+A08,oxygen turbopump,OTP-H07;OTP-K04;OTP-H10;OTP-H11;OTP-K07;DCT-X01;DCT-X02;GIM-P05;DCT-H05,,-Z over the bearing housing,six radial pins,a radial pin missing: centre lost when hot,+Z
+A08b,oxygen turbopump,DCT-X08,,on the coil ends before the casing welds,tube,sleeve welded at both ends to the casing: no slope left,cut
+A09,oxygen turbopump,OTP-R20;OTP-R04;OTP-R05;OTP-R18,,-Z onto the toothed joint,teeth,"wrong shim: vane to blade gap wrong, seen only by measuring",+Z
+A10,oxygen turbopump,OTP-R17;OTP-S04;OTP-R21;OTP-R02,,"+Z onto the shaft: runner, then ring OTP-S04 into the cover, then impeller",teeth,"ring OTP-S04 behind the runner instead of in front: nothing touches, and the piston has no spring",-Z
+A11,oxygen turbopump,OTP-V01;OTP-H03;OTP-S01;OTP-S02;OTP-S03;OTP-S09;OTP-F10;OTP-F11;OTP-K02;OTP-F12;OTP-F01;OTP-F02;OTP-F03,,+Z over the impeller,spigot and dowels,swirl brake turned round: whirl,-Z with the jacking screws
+A12,oxygen turbopump,OTP-R01;OTP-R06;OTP-R07;OTP-R08;OTP-R09,,+Z onto the impeller; the bolt is stretched from the hot end,teeth,bolt stretch not measured,-Z
+A13,oxygen turbopump,OTP-H02;OTP-H01;OTP-H13;OTP-K06;OTP-F08;OTP-F14,,+Z over the inducer,spigot,strainer left out: a particle strikes,-Z
+A13b,oxygen turbopump,OTP-Q01,,round the finished screw circle,drilled heads,wire laid so that it pulls the screw open,"cut, never used again"
+A14,oxygen turbopump,OTP-H08;OTP-N03;OTP-N04;OTP-K05;OTP-F06;OTP-F07;OTP-F09,,-Z over the wheel,spigot,rub segment not seated: touch at speed,+Z
+A15,oxygen turbopump,OTP-N01;OTP-N02;OTP-N05;OTP-H12;OTP-S10;INS-S06;INS-S21,,-Z into the housing,three pins,vane ring one pin out: streaks miss their place,+Z
+A16,oxygen turbopump,OTP-F13;OTP-K01,,"jacking screws, used only to part flanges",threads,left in for flight,screwed out
+F01,methane bearings,FTP-B01;FTP-B02;FTP-B03;FTP-B04;FTP-B09;FTP-B12;FTP-B13;FTP-B15;FTP-R13,,along the axis,bore of the carrier,as A01,reverse
+F02,methane bearings,FTP-B05;FTP-B06;FTP-B07;FTP-B08;FTP-B10;FTP-R14,,along the axis,bore of the carrier,as A02,reverse
+F03,methane turbopump,FTP-H07;FTP-B11;FTP-B16;FTP-H11;FTP-S10;FTP-S11;FTP-S12;FTP-S08;FTP-S09;FTP-S16;FTP-S17;FTP-F17,,bearing housing first,datum bore A,stop ring left out,reverse
+F04,methane turbopump,FTP-R04;FTP-R17;FTP-R24;FTP-R21;FTP-R15;FTP-R16,turbine-end pair on the shaft,"-Z from the hot side, seal sleeves already on the shaft; the nut follows from the pump side",shoulder,tab not in its slot,+Z
+F05,methane turbopump,INS-S16,,-Z over the shaft end,housing bore,lift-off ring chipped while entering,+Z
+F06,methane turbopump,FTP-H06;FTP-S05;FTP-F04;FTP-F05,,+Z from the pump side,spigot,balance rings swapped,-Z
+F07,methane turbopump,FTP-H09;FTP-K05;FTP-H14;FTP-H12;FTP-K07;GIM-P06,,-Z over the bearing housing,six radial pins,radial pin missing,+Z
+F08,methane turbopump,FTP-R22;FTP-R06;FTP-R12,,-Z onto the toothed joint,teeth,wrong shim,+Z
+F09,methane turbopump,FTP-H10;FTP-N05;FTP-K06;FTP-F06;FTP-F07;FTP-F09,,-Z over the second wheel,spigot,honeycomb segment not seated,+Z
+F10,methane turbopump,FTP-N02;FTP-N03;FTP-N06;FTP-N07;FTP-N04,,-Z into the housing,three pins,second and first vane rings look alike: 37 and 43 vanes,+Z
+F11,methane turbopump,FTP-R05;FTP-R09;FTP-R10;FTP-R11;FTP-R20,,-Z onto the second wheel; the bolt runs through the shaft,teeth,stretch not measured,+Z
+F12,methane turbopump,FTP-N01;FTP-H13;FTP-S15;INS-S07,,-Z over the first wheel,three pins,as F10,+Z
+F13,methane turbopump,FTP-R18;FTP-S04;FTP-R23;FTP-R03;FTP-R19,,+Z onto the shaft,pilots,ring FTP-S04 behind the runner instead of in front: the piston has no spring,-Z
+F14,methane turbopump,FTP-V02;FTP-H08;FTP-K04;FTP-F01;FTP-F02;FTP-F03;FTP-F12,,+Z over the second impeller,spigot and dowel,dowel sheared by pulling the flange home,-Z
+F15,methane turbopump,FTP-H04;FTP-V01;FTP-V03;FTP-H05;FTP-S02;FTP-S06;FTP-S07;FTP-S03;FTP-S13;FTP-S14;FTP-F10;FTP-F11;FTP-B14;FTP-K03,pump-end pair in the interstage part,+Z over the shaft: this one unit is why no casing is split,spigot and bearing bore,bearing dragged over the shaft while cocked,-Z
+F16,methane turbopump,FTP-R02;FTP-R01;FTP-R07;FTP-R08,,+Z onto the shaft,pilots,nose nut lock not formed,-Z
+F17,methane turbopump,FTP-H03;FTP-S01;FTP-F14;FTP-F15;FTP-F16,,+Z over the first impeller; its own short studs clamp it to the second stage casing,spigot,stack closed on a pinched seal ring,-Z with the jacking screws
+F18,methane turbopump,FTP-H02;FTP-H01;FTP-H15;FTP-K02;FTP-F08;FTP-K01;FTP-F13,,+Z over the inducer,spigot,strainer left out,-Z
+F18b,methane turbopump,FTP-Q01,,round the finished screw circle,drilled heads,as A13b,cut
+B01,oxygen-rich preburner,OPB-H03;OPB-H05;OPB-H07;OPB-J01;OPB-J02;OPB-J03;OPB-J04;OPB-J05;OPB-J06;OPB-J07,,one printed body; orifices screwed in from above,own datum,one orifice of the wrong size: a streak,orifices out +Z
+B02,oxygen-rich preburner,OPB-H11;OPB-H02;OPB-H08;OPB-H09;OPB-H10;OPB-K05;OPB-F09;OPB-F11,,+Z against the injector,spigot and clocking dowel,liner a hole pitch out: dilution jets hit metal,-Z
+B03,oxygen-rich preburner,OPB-H01;OPB-F07;OPB-F08;OPB-K06,,+Z over the liner,spigot and dowels,springs trapped,-Z
+B04,oxygen-rich preburner,OPB-H06;OPB-J08;OPB-H04;OPB-K02;OPB-K03;OPB-K04;OPB-F04;OPB-F05;OPB-F06;OPB-F10,,-Z onto the injector,spigot,trim orifice reversed,+Z
+G01,methane-rich preburner,FPB-H03;FPB-H05;FPB-H07;FPB-J01;FPB-J02;FPB-J03;FPB-J04;FPB-J05;FPB-J06;FPB-F10,,printed body with welded oxygen plate; orifices from above,own datum,oxygen and methane orifices swapped,orifices out +Z
+G02,methane-rich preburner,FPB-H11;FPB-H02;FPB-H08;FPB-H09;FPB-H10;FPB-K06;FPB-F09;FPB-F11,,+Z against the injector,spigot and dowel,liner not seated,-Z
+G03,methane-rich preburner,FPB-H01;FPB-K03;FPB-F07;FPB-F08,,+Z over the liner,spigot and dowels,seal pinched,-Z
+G04,methane-rich preburner,FPB-H06;FPB-H04;FPB-K02;FPB-K04;FPB-K05;FPB-F04;FPB-F05;FPB-F06,,-Z onto the injector,spigot,lock plates left flat,+Z
+C01,chamber,MCC-H01;MCC-H02;MCC-H14;MCC-H03;MCC-H07;MCC-H06;MCC-H04;MCC-H05;MCC-H08;MCC-H10;MCC-H11;MCC-H12;MCC-K03,,"one joined unit, cannot be opened again",liner axis is the thrust axis,a blocked channel: only a flow check of all 336 shows it,not undone
+N01,bell,NOZ-H01;NOZ-H02;NOZ-H05;NOZ-H06;NOZ-H03;NOZ-H07;NOZ-H08;NOZ-H09;NOZ-H10;NOZ-H11;NOZ-H14;NOZ-H04;NOZ-H12;NOZ-H13;NOZ-F01;NOZ-F02;NOZ-H15,,one joined unit; rings slide on from the lip,joint flange,restrictor in the wrong channel,"not undone, clips and plugs yes"
+V01,oxygen valve,VLV-A01;VLV-A06;VLV-A04;VLV-A02;VLV-A03;VLV-A09;VLV-A07;VLV-A10;VLV-A05;VLV-A08;VLV-A11;VLV-A12,,"ball in from the side, cover after",body bore,seat ring turned round: tight in the wrong direction,reverse
+V01b,oxygen valve,VLV-A13;VLV-A14;VLV-A15;VLV-A16,,"one bush into the body, one into the ball; carrier with its rolled seat from the bore; washers with the stem; ring last",bores and shoulders,carrier tilted by a chip: the ball seals on half its circle,press and puller; the ring is not used twice
+V02,methane valve,VLV-B01;VLV-B06;VLV-B04;VLV-B02;VLV-B03;VLV-B09;VLV-B07;VLV-B05;VLV-B08;VLV-B10,,as V01,body bore,as V01,reverse
+V02b,methane valve,VLV-B11;VLV-B12;VLV-B13;VLV-B14,,as V01b,bores and shoulders,as V01b,as V01b
+V03,regulating valves,VLV-C01;VLV-C05;VLV-C07;VLV-C02;VLV-C03;VLV-C06;VLV-C04;VLV-C08;VLV-D01;VLV-D05;VLV-D07;VLV-D02;VLV-D03;VLV-D06;VLV-D04;VLV-D08,,sleeve in from the cover side,body bore,the two bodies look alike; different bores and spline keys keep them apart,reverse
+V03b,regulating valves,VLV-C09;VLV-C10;VLV-C11;VLV-C12;VLV-D09;VLV-D10;VLV-D11,,"cage before the sleeve; pin through both, then into the cage; yoke and nut last","shoulder, key","cage turned one window: flow curve wrong, nothing to see","cover off, all back the same way"
+V04,valve drives,VLV-E01;VLV-E04;VLV-E03;VLV-E02;VLV-E07;VLV-E05;VLV-E08;VLV-E10;VLV-E06;VLV-E12;VLV-E13;VLV-E09;VLV-E11,,along the motor axis,housing bore,resolver one tooth out: valve reads wrong,reverse
+V04b,valve drives,VLV-E14,,with the parts they hold,threads,one short: found by count only,yes
+V04c,valves,VLV-Q01,,pair by pair,drilled heads,a pair tied to a part that turns,cut
+V05,gas control pack,VLV-P01;VLV-P17;VLV-P06;VLV-P04;VLV-P05;VLV-P02;VLV-P03;VLV-P15,,cartridges into the block,bores,O-ring cut,reverse
+V05b,gas control pack,VLV-P16,,with the cartridges,threads,stripped aluminium,insert
+S01,steering actuators,GIM-A01;GIM-A04;GIM-A02;GIM-A03;GIM-A05;GIM-A07;GIM-A06;GIM-A08;GIM-A16;GIM-A15;GIM-A09;GIM-A14,,along the screw,body bore,rod length not equal on both,reverse
+S01b,steering actuators,GIM-A20;GIM-A21,,lock nut after the bearing pair; body screws last,thread,play in the thrust line,yes
+S02,gimbal,GIM-G01;GIM-G02;GIM-G03;GIM-G05;GIM-G04;GIM-G07;GIM-G09;GIM-G10;GIM-G06;GIM-G08;GIM-G11,,"socket down over the ball, retainer from below",ball centre,liner folded,reverse
+S02b,gimbal,GIM-G12;GIM-G13,,studs into the cone; nuts from the open side,thread,length not measured,yes
+S02c,frame,GIM-Q01,,round the finished screw circle,drilled heads,as A13b,cut
+S03,controller,INS-H01;INS-H09;INS-H03;INS-H04;INS-H05;INS-H06;INS-H07;INS-H08;INS-H02;INS-H12;INS-H10;INS-H11;INS-H13,,"boards into the guides, lid last",guides,wedge lock not turned,reverse
+S03b,controller,INS-H14;INS-H15,,straps on bare metal; brackets on the cone,hole,paint under a strap,yes
+S04,torches,IGN-T01;IGN-T02;IGN-T03;IGN-T04;IGN-T05;IGN-S01;IGN-S02,,plugs into the bodies,thread,two torches look alike; flange clocking keeps them apart,reverse
+E01,engine,INJ-H01;INJ-J01;INJ-H03;INJ-J09;INJ-J02;INJ-H10,,"injector body on its stand, the engine grows round it",datum A: axis of the element field; datum B: plane z_mcc,a crack at a post root: looked for before anything hides it,"first of all, last to leave"
+E02,engine,INJ-H05;INJ-H06;INJ-J04;INJ-J03;INJ-J05;INJ-J06;INJ-J08;INJ-H07;INJ-H08;INJ-H09;INJ-K06;INJ-F08;INJ-F10;INJ-F11,,+Z from the chamber side,posts,a sleeve not brazed all round; a tie bolt not staked,-Z
+E03,engine,INJ-J07;INJ-H04;INJ-H11;INJ-F09,,-Z through the open dome,posts,one orifice missing: that post runs hot and rich in oxygen,+Z
+E04,engine,INJ-H02;INJ-K01;INJ-K02;INJ-K05;INJ-F01;INJ-F02;INJ-F03;INJ-F04;INJ-F05;INJ-F07,,-Z lid,spigot and dowels,second seal ring forgotten: the leak check finds it,+Z
+E05,engine,IGN-K01;IGN-F01;INJ-K07,main torch from the torch bench,-Z through the lid into its tube,spigot,piston ring broken on entry,"+Z, before the cone hides it"
+E05b,engine,IGN-Q01,,pair by pair at each torch,drilled heads,as A13b,cut
+E06,engine,GIM-S01;GIM-S02;GIM-S03;GIM-S04,,-Z onto the lid,spigot and shear dowels,cone turned one stud: gimbal axes off,+Z
+E07,engine,GIM-H01,gimbal,-Z onto the cone,spigot,thrust line shim left out,+Z
+E08,engine,INJ-K03;INJ-K04;INJ-F06;MCC-F01;MCC-F02;MCC-F03;MCC-F04,chamber,+Z,spigot and dowels,film slots clocked wrong to the channels,-Z
+E09,engine,MCC-K01;MCC-K02;MCC-F05;MCC-F06;MCC-F07,bell,+Z,spigot,inner seal forgotten: flame in the joint,-Z
+E10,engine,DCT-H04;DCT-K01;DCT-K02;DCT-F20;DCT-F21,oxygen turbopump,-X toward the injector,"spigot, spool ground to the measured gap",turbopump pulled into place by the studs: hidden bending,+X
+E11,engine,DCT-H12;DCT-H14;DCT-K03;DCT-F22;DCT-F23;DCT-F28,methane turbopump,+X toward the injector,as E10,as E10,-X
+E11b,engine,DCT-K06;DCT-L21,,ring in its groove; plug after the groove was read,groove,both rings pinched by one burr,yes
+E12,engine,GIM-T01;GIM-T02;GIM-T03;GIM-T04;GIM-T05,,struts set to length without load,ball ends,strut preloaded: moves a bore line,any time
+E13,engine,OPB-K01;OPB-F01;OPB-F02;OPB-F03,oxygen-rich preburner,-Z onto the turbine housing,spigot and dowels,dowel omitted: elements not lined up with vanes,+Z
+E14,engine,FPB-K01;FPB-F01;FPB-F02;FPB-F03,methane-rich preburner,-Z onto the turbine housing,spigot and dowels,as E13,+Z
+E15,engine,IGN-E01;IGN-E02;IGN-E03;IGN-E04;IGN-L01;IGN-L03;IGN-V01;IGN-V02;IGN-V03;IGN-F02,both preburner torches,from above,spigots,oxygen and methane tubes crossed: different threads forbid it,+Z
+E16,engine,DCT-H01;DCT-H20;DCT-K04;DCT-F24;DCT-H02,oxygen valve with drive,from +Y,flange spigots,bolts tightened before the far end is home,+Y
+E17,engine,DCT-H11;DCT-H30;DCT-K05;DCT-F25;DCT-J10,methane valve with drive,from +Y,flange spigots,as E16,+Y
+E18,engine,DCT-J11;DCT-J12;DCT-J13;DCT-F30;DCT-J14,,"one welded pair of pipes, from +Y",spigots on tee and bell,clamp locked: the bell cannot grow,+Y
+E18b,engine,DCT-J15,,through clamp and lug,hole,clamp squeezed: pipe no longer slides,yes
+E19,engine,DCT-J01;DCT-J06;DCT-F29;DCT-F26,,"from -Y, spacer ground last",spigots,spacer wrong: pipe pulled,-Y
+E20,engine,DCT-H21;DCT-H22;DCT-H31;DCT-H32;DCT-F27;DCT-S07;DCT-S08;DCT-S09,regulating valves with drives,from +Y behind the cone,spigots,cross pipes swapped: different bores forbid it,+Y
+E21,engine,GIM-A11;GIM-A12;GIM-A10;GIM-A13,steering actuators,from +Y,pins,split pin missing,+Y
+E21b,engine,GIM-A17;GIM-A18;GIM-A19,,"dowels first, then studs",round hole and slot,"foot carried by the dowel, not on its face",yes
+E22,engine,DCT-O01;DCT-O02;DCT-O03;DCT-O04;DCT-O05;DCT-O06;DCT-O07;DCT-O08;DCT-O09;DCT-O10;DCT-O11;DCT-O12;DCT-O13;DCT-O15,,"from -Y, then up to the pump",pump spigot,a bellows twisted by the last flange,-Y
+E23,engine,DCT-F01;DCT-F02;DCT-F03;DCT-F04;DCT-F05;DCT-F06;DCT-F07;DCT-F08;DCT-F09;DCT-F10;DCT-F11;DCT-F12;DCT-F13;DCT-F15,,"from -Y, then up to the pump",pump spigot,as E22,-Y
+E24,engine,DCT-X03;DCT-X04;DCT-X05;DCT-X06;DCT-X07;VLV-P13;VLV-P14,,routed last among the pipes,clips,orifices swapped,any time
+E25,engine,DCT-L01;DCT-L02;DCT-L03;DCT-L04;DCT-L05;DCT-L06;DCT-L07;DCT-L08;DCT-L09;DCT-L10;DCT-L11;DCT-L12;DCT-L13;DCT-L14;DCT-L15;DCT-L16;DCT-L17;DCT-L18;DCT-L20;DCT-S01;DCT-S02;DCT-S03;DCT-S04;DCT-S05;DCT-S06;VLV-P07;VLV-P08;VLV-P09;VLV-P10;VLV-P11;VLV-P12,gas control pack,"oxygen side first, methane side second, never on one clip",bosses,a cap left inside a line,any time
+E25b,engine,DCT-L22,,through the block into the ring lug,slot,no play left for growth,yes
+E25c,engine,DCT-Q01;DCT-Q02;DCT-Q03,,"with each clamp, the band last",stud,band put on against the stream,any time
+E26,engine,INS-S01;INS-S02;INS-S03;INS-S04;INS-S05;INS-S08;INS-S09;INS-S10;INS-S13;INS-S14;INS-S17;INS-S20;INS-S22;INS-B01,,"screwed in, wired",bosses,"two sensors swapped: key ways differ by size, not by kind",any time
+E26b,engine,INS-S23;INS-S24,,with the sensor,thread,torque not written down,yes
+E26c,engine,INS-Q03;INJ-Q01,,last hand on each port,drilled hexagon,a port tied before its leak check,cut
+E27,engine,INS-C01;INS-C02;INS-C03;INS-C04;INS-C05;INS-C06;INS-C07;INS-C08;INS-C09;INS-C10;INS-C11;INS-C12;INS-C13;INS-D01,controller,looms laid without pull,clamps,loom tied to a pipe that moves,any time
+E27b,engine,INS-Q01;INS-Q02;INS-Q04,,with each clamp,stud,paint left under a bonding lug,any time
+E28,engine,TPS-T01;TPS-C01;TPS-C02;TPS-H01;TPS-H02;TPS-H03;TPS-H04;TPS-H05;TPS-K01;TPS-K02;TPS-K03;TPS-B01;TPS-B02;TPS-B03,,last skin,"standoffs, laces",blanket hides a loose clip,first to leave
+E28b,engine,TPS-B04;TPS-K04,,pin through hinge and petal; strap round the foam,hinge,end not peened,cut
+E29,engine,GIM-H02;TPS-P01;TPS-P02,,"ground items, counted on and counted off",holes,a cap stays in,before flight

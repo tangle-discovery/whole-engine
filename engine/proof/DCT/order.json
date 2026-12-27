@@ -1,0 +1,1139 @@
+{
+ "units": "mm",
+ "steps": [
+  {
+   "id": "A08.06",
+   "bench": "oxygen turbopump",
+   "add": [
+    "DCT-X01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A08.07",
+   "bench": "oxygen turbopump",
+   "add": [
+    "DCT-X02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A08.09",
+   "bench": "oxygen turbopump",
+   "add": [
+    "DCT-H05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A08b.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "DCT-X08.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E10.01",
+   "bench": "engine",
+   "add": [
+    "DCT-H04.*"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E10.02",
+   "bench": "engine",
+   "add": [
+    "DCT-K01.*"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E10.03",
+   "bench": "engine",
+   "add": [
+    "DCT-K02.*"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E10.04",
+   "bench": "engine",
+   "add": [
+    "DCT-F20.*"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E10.05",
+   "bench": "engine",
+   "add": [
+    "DCT-F21.*"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E11.01",
+   "bench": "engine",
+   "add": [
+    "DCT-H12.*"
+   ],
+   "way": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E11.02",
+   "bench": "engine",
+   "add": [
+    "DCT-H14.*"
+   ],
+   "way": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E11.03",
+   "bench": "engine",
+   "add": [
+    "DCT-K03.*"
+   ],
+   "way": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E11.04",
+   "bench": "engine",
+   "add": [
+    "DCT-F22.*"
+   ],
+   "way": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E11.05",
+   "bench": "engine",
+   "add": [
+    "DCT-F23.*"
+   ],
+   "way": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E11.06",
+   "bench": "engine",
+   "add": [
+    "DCT-F28.*"
+   ],
+   "way": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "E11b.01",
+   "bench": "engine",
+   "add": [
+    "DCT-K06.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E11b.02",
+   "bench": "engine",
+   "add": [
+    "DCT-L21.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E16.01",
+   "bench": "engine",
+   "add": [
+    "DCT-H01.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E16.02",
+   "bench": "engine",
+   "add": [
+    "DCT-H20.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E16.03",
+   "bench": "engine",
+   "add": [
+    "DCT-K04.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E16.04",
+   "bench": "engine",
+   "add": [
+    "DCT-H02.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E16.05",
+   "bench": "engine",
+   "add": [
+    "DCT-F24.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E17.01",
+   "bench": "engine",
+   "add": [
+    "DCT-H11.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E17.02",
+   "bench": "engine",
+   "add": [
+    "DCT-H30.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E17.03",
+   "bench": "engine",
+   "add": [
+    "DCT-K05.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E17.04",
+   "bench": "engine",
+   "add": [
+    "DCT-J10.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E17.05",
+   "bench": "engine",
+   "add": [
+    "DCT-F25.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E18.01",
+   "bench": "engine",
+   "add": [
+    "DCT-J11.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E18.02",
+   "bench": "engine",
+   "add": [
+    "DCT-J12.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E18.03",
+   "bench": "engine",
+   "add": [
+    "DCT-J13.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E18.04",
+   "bench": "engine",
+   "add": [
+    "DCT-J14.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E18.05",
+   "bench": "engine",
+   "add": [
+    "DCT-F30.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E18b.01",
+   "bench": "engine",
+   "add": [
+    "DCT-J15.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E19.01",
+   "bench": "engine",
+   "add": [
+    "DCT-J01.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E19.02",
+   "bench": "engine",
+   "add": [
+    "DCT-J06.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E19.03",
+   "bench": "engine",
+   "add": [
+    "DCT-F29.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E19.04",
+   "bench": "engine",
+   "add": [
+    "DCT-F26.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E20.01",
+   "bench": "engine",
+   "add": [
+    "DCT-H21.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E20.02",
+   "bench": "engine",
+   "add": [
+    "DCT-H22.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E20.03",
+   "bench": "engine",
+   "add": [
+    "DCT-H31.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E20.04",
+   "bench": "engine",
+   "add": [
+    "DCT-H32.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E20.05",
+   "bench": "engine",
+   "add": [
+    "DCT-S07.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E20.06",
+   "bench": "engine",
+   "add": [
+    "DCT-S08.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E20.07",
+   "bench": "engine",
+   "add": [
+    "DCT-S09.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E20.08",
+   "bench": "engine",
+   "add": [
+    "DCT-F27.*"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "E22.01",
+   "bench": "engine",
+   "add": [
+    "DCT-O12.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.02",
+   "bench": "engine",
+   "add": [
+    "DCT-O08.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.03",
+   "bench": "engine",
+   "add": [
+    "DCT-O07.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.04",
+   "bench": "engine",
+   "add": [
+    "DCT-O05.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.05",
+   "bench": "engine",
+   "add": [
+    "DCT-O04.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.06",
+   "bench": "engine",
+   "add": [
+    "DCT-O02.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.07",
+   "bench": "engine",
+   "add": [
+    "DCT-O01.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.08",
+   "bench": "engine",
+   "add": [
+    "DCT-O03.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.09",
+   "bench": "engine",
+   "add": [
+    "DCT-O06.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.10",
+   "bench": "engine",
+   "add": [
+    "DCT-O09.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.11",
+   "bench": "engine",
+   "add": [
+    "DCT-O10.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.12",
+   "bench": "engine",
+   "add": [
+    "DCT-O11.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.13",
+   "bench": "engine",
+   "add": [
+    "DCT-O15.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E22.14",
+   "bench": "engine",
+   "add": [
+    "DCT-O13.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.01",
+   "bench": "engine",
+   "add": [
+    "DCT-F12.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.02",
+   "bench": "engine",
+   "add": [
+    "DCT-F08.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.03",
+   "bench": "engine",
+   "add": [
+    "DCT-F07.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.04",
+   "bench": "engine",
+   "add": [
+    "DCT-F05.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.05",
+   "bench": "engine",
+   "add": [
+    "DCT-F04.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.06",
+   "bench": "engine",
+   "add": [
+    "DCT-F02.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.07",
+   "bench": "engine",
+   "add": [
+    "DCT-F01.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.08",
+   "bench": "engine",
+   "add": [
+    "DCT-F03.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.09",
+   "bench": "engine",
+   "add": [
+    "DCT-F06.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.10",
+   "bench": "engine",
+   "add": [
+    "DCT-F09.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.11",
+   "bench": "engine",
+   "add": [
+    "DCT-F10.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.12",
+   "bench": "engine",
+   "add": [
+    "DCT-F11.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.13",
+   "bench": "engine",
+   "add": [
+    "DCT-F15.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E23.14",
+   "bench": "engine",
+   "add": [
+    "DCT-F13.*"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "E24.01",
+   "bench": "engine",
+   "add": [
+    "DCT-X03.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E24.02",
+   "bench": "engine",
+   "add": [
+    "DCT-X04.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E24.03",
+   "bench": "engine",
+   "add": [
+    "DCT-X05.*"
+   ],
+   "way": "OPEN",
+   "together": "bought as a unit"
+  },
+  {
+   "id": "E24.04",
+   "bench": "engine",
+   "add": [
+    "DCT-X06.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E24.05",
+   "bench": "engine",
+   "add": [
+    "DCT-X07.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.01",
+   "bench": "engine",
+   "add": [
+    "DCT-L01.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.02",
+   "bench": "engine",
+   "add": [
+    "DCT-L02.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.03",
+   "bench": "engine",
+   "add": [
+    "DCT-L03.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.04",
+   "bench": "engine",
+   "add": [
+    "DCT-L04.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.05",
+   "bench": "engine",
+   "add": [
+    "DCT-L05.*"
+   ],
+   "way": "OPEN",
+   "together": "bought as a unit"
+  },
+  {
+   "id": "E25.06",
+   "bench": "engine",
+   "add": [
+    "DCT-L06.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.07",
+   "bench": "engine",
+   "add": [
+    "DCT-L07.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.08",
+   "bench": "engine",
+   "add": [
+    "DCT-L08.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.09",
+   "bench": "engine",
+   "add": [
+    "DCT-L09.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.10",
+   "bench": "engine",
+   "add": [
+    "DCT-L10.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.11",
+   "bench": "engine",
+   "add": [
+    "DCT-L11.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.12",
+   "bench": "engine",
+   "add": [
+    "DCT-L12.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.13",
+   "bench": "engine",
+   "add": [
+    "DCT-L13.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.14",
+   "bench": "engine",
+   "add": [
+    "DCT-L14.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.15",
+   "bench": "engine",
+   "add": [
+    "DCT-L15.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.16",
+   "bench": "engine",
+   "add": [
+    "DCT-L16.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.17",
+   "bench": "engine",
+   "add": [
+    "DCT-S01.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.18",
+   "bench": "engine",
+   "add": [
+    "DCT-L17.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.19",
+   "bench": "engine",
+   "add": [
+    "DCT-S02.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.20",
+   "bench": "engine",
+   "add": [
+    "DCT-S03.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.21",
+   "bench": "engine",
+   "add": [
+    "DCT-S04.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.22",
+   "bench": "engine",
+   "add": [
+    "DCT-S06.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.25",
+   "bench": "engine",
+   "add": [
+    "DCT-L18.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.30",
+   "bench": "engine",
+   "add": [
+    "DCT-L20.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25.31",
+   "bench": "engine",
+   "add": [
+    "DCT-S05.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25b.01",
+   "bench": "engine",
+   "add": [
+    "DCT-L22.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25c.01",
+   "bench": "engine",
+   "add": [
+    "DCT-Q02.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25c.02",
+   "bench": "engine",
+   "add": [
+    "DCT-Q03.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "E25c.03",
+   "bench": "engine",
+   "add": [
+    "DCT-Q01.*"
+   ],
+   "way": "OPEN"
+  }
+ ]
+}

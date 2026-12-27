@@ -1,0 +1,1035 @@
+{
+ "units": "mm",
+ "steps": [
+  {
+   "id": "A01.01",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A01.02",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A01.03",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A01.04",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A01.05",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B09.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A01.06",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B12.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A01.07",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B13.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A01.08",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B15.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A01.09",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-R11.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A02.01",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A02.02",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A02.03",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A02.04",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B08.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A02.05",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-B10.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A02.06",
+   "bench": "oxygen bearings",
+   "add": [
+    "OTP-R12.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A03.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H06.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A03.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-B11.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A03.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-B16.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A03.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H09.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A03.05",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S07.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A03.06",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S08.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A03.07",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S11.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A03.08",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S12.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A03.09",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R23.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A03.10",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F15.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A04.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A04.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R15.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A04.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R16.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A04.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R19.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A05.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-B14.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A05.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R14.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A05.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R13.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A07.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H04.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A07.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S05.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A07.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A07.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-K03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A07.06",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F04.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A07.07",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F05.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A08.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A08.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-K04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A08.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H10.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with OTP-H07"
+  },
+  {
+   "id": "A08.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H11.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A08.05",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-K07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A09.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R20.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A09.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A09.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A09.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R18.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A10.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R17.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A10.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S04.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A10.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R21.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A10.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-V01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ],
+   "together": "one solid with OTP-H03"
+  },
+  {
+   "id": "A11.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.05",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.06",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S09.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.07",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-K02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.08",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.09",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F10.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.10",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F12.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.11",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.12",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A11.13",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F11.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A12.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A12.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A12.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A12.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R07.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A12.05",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-R09.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A13.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A13.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A13.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H13.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A13.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-K06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A13.05",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F14.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A13.06",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "A13b.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-Q01.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A14.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H08.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A14.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-N03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A14.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-N04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A14.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-K05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A14.05",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A14.06",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A14.07",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F09.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A15.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-N01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A15.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-N02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A15.03",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-N05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A15.04",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-H12.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A15.05",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-S10.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "A16.01",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-F13.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "A16.02",
+   "bench": "oxygen turbopump",
+   "add": [
+    "OTP-K01.*"
+   ],
+   "way": "OPEN"
+  }
+ ]
+}

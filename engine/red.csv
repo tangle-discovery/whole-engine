@@ -1,0 +1,2 @@
+symbol,owner,why_it_is_red,what_would_cure_it
+N_liner_3,3-chamber-and-bell,"With a strain concentration of 3 the hot wall at the throat lasts 48 cycles and the need is 80","Strain at the throat at or below 0.82 %. Three walls do it by the same sum (COMBUSTION-AND-HEAT.md 7.5): each costs impulse, pump pressure or a thinner web than anyone has shown in print. The chamber play first calculates the true concentration, then chooses"

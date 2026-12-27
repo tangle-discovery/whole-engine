@@ -1,0 +1,705 @@
+group,symbol,name,value,unit,low,high,role,kind,formula,source,read_by
+1 duty,pc,Nozzle stagnation pressure of the chamber gas,230,bar,150,278,master,assumed,,"Parent engine's choice; inside flight practice of 150 to 350 bar. The balance has a solution at 279 bar and none at 280 (ARCHITECTURE 4.4). As drawn the first row to leave its range is sf90_pO, near 233 bar; with the sizes of step_up.py every row holds at 250 and at 260",all
+1 duty,MR,"Mixture ratio of the chamber, oxygen over methane by mass",3.6,-,3.2,3.9,master,assumed,,Choice kept from the parent; stoichiometric is 3.99,all
+1 duty,mdot,Propellant flow through the throat,120,kg/s,61.8557,173.196,master,assumed,,Choice kept from the parent,all
+1 duty,eps,"Area ratio of the bell, exit over throat",26,-,15,40,master,assumed,,"Choice: ideal exit pressure close to 1 bar, so one bell serves from the ground up","NOZ,INS,TPS"
+1 duty,T_O1,Oxygen temperature at the engine inlet,90.2,K,66,95,master,assumed,,Oxygen at its boiling point at 1 atm; colder oxygen is a study case,"OTP,DCT"
+1 duty,p_O1,Oxygen total pressure at the engine inlet,8,bar,5,12,master,assumed,,"Choice; DLR takes 7.5 bar as the least pressure for a 445 kg/s oxygen pump without boost pump, https://elib.dlr.de/224883/1/SP-2026_Simulation_Refinements_of_European_Reusable_SC_Rocket_Engine_SLME.pdf","OTP,DCT"
+1 duty,T_F1,Methane temperature at the engine inlet,111.7,K,95,115,master,assumed,,Methane at its boiling point at 1 atm,"FTP,DCT"
+1 duty,p_F1,Methane total pressure at the engine inlet,6,bar,4,10,master,assumed,,Choice,"FTP,DCT"
+1 duty,m_press_O,Hot oxygen sent back to the oxygen tank,0.445361,kg/s,0,0.989691,master,assumed,,"Choice near the 1.5 kg/s of the DLR engine, https://elib.dlr.de/224883/1/SP-2026_Simulation_Refinements_of_European_Reusable_SC_Rocket_Engine_SLME.pdf","OTP,DCT"
+1 duty,m_press_F,Warm methane sent back to the methane tank,0.197938,kg/s,0,0.494845,master,assumed,,Choice: tank gas at about 6 bar and 300 K,"FTP,DCT"
+1 duty,N_flights,Flights between overhauls,20,-,1,100,master,assumed,,Choice; the parent gave none,"MCC,OTP,FTP,OPB,FPB,NOZ"
+1 duty,t_flight,Full-thrust time in one flight,180,s,60,400,master,assumed,,Choice,"OTP,FTP,MCC"
+1 duty,f_life,Service life factor on cycles,4,-,4,10,master,published,,NASA-STD-5012C https://standards.nasa.gov/standard/NASA/NASA-STD-5012 (service life factor; the governing row is chosen per part),"MCC,OTP,FTP,OPB,FPB,NOZ,DCT"
+"2 losses in the lines, share of the pressure downstream",dp_inj_O,"Main injector, oxygen-rich gas, pressure drop over face pressure",0.1,-,0.05,0.2,master,assumed,,Choice inside usual practice (gas-gas injector 5 to 15 %; liquid 15 to 25 %); each section replaces it by its own passage calculation,"INJ,OTP"
+"2 losses in the lines, share of the pressure downstream",dp_inj_F,"Main injector, methane-rich gas, pressure drop over face pressure",0.1,-,0.05,0.2,master,assumed,,Choice inside usual practice (gas-gas injector 5 to 15 %; liquid 15 to 25 %); each section replaces it by its own passage calculation,"INJ,FTP"
+"2 losses in the lines, share of the pressure downstream",dp_duct_O,"Hot oxygen-rich duct and dome, loss",0.027,-,0.005,0.04,master,assumed,,"1.6 velocity heads: neck, bend, dump into the dome (DUCTS 3.1)","DCT,INJ"
+"2 losses in the lines, share of the pressure downstream",dp_duct_F,"Hot methane-rich duct and manifold, loss",0.028,-,0.005,0.04,master,assumed,,As dp_duct_O,"DCT,INJ"
+"2 losses in the lines, share of the pressure downstream",dp_opb,"Oxygen-rich preburner chamber, heat and mixing loss",0.02,-,0.005,0.05,master,assumed,,Choice inside usual practice (gas-gas injector 5 to 15 %; liquid 15 to 25 %); each section replaces it by its own passage calculation,OPB
+"2 losses in the lines, share of the pressure downstream",dp_fpb,"Methane-rich preburner chamber, heat and mixing loss",0.02,-,0.005,0.05,master,assumed,,Choice inside usual practice (gas-gas injector 5 to 15 %; liquid 15 to 25 %); each section replaces it by its own passage calculation,FPB
+"2 losses in the lines, share of the pressure downstream",dp_inj_opb,Oxygen-rich preburner injector drop,0.15,-,0.1,0.3,master,assumed,,Choice inside usual practice (gas-gas injector 5 to 15 %; liquid 15 to 25 %); each section replaces it by its own passage calculation,OPB
+"2 losses in the lines, share of the pressure downstream",dp_inj_fpb_O,"Methane-rich preburner injector drop, oxygen side",0.15,-,0.1,0.3,master,assumed,,Choice inside usual practice (gas-gas injector 5 to 15 %; liquid 15 to 25 %); each section replaces it by its own passage calculation,FPB
+"2 losses in the lines, share of the pressure downstream",dp_inj_fpb_F,"Methane-rich preburner injector drop, methane side",0.1,-,0.05,0.25,master,assumed,,Choice inside usual practice (gas-gas injector 5 to 15 %; liquid 15 to 25 %); each section replaces it by its own passage calculation,FPB
+"2 losses in the lines, share of the pressure downstream",dp_line_O,Oxygen line and valve between pump and preburners,0.04,-,0.01,0.08,master,assumed,,Choice inside usual practice (gas-gas injector 5 to 15 %; liquid 15 to 25 %); each section replaces it by its own passage calculation,"VLV,DCT"
+"2 losses in the lines, share of the pressure downstream",dp_line_F,Methane line and valve between pump and jacket ring,0.03,-,0.01,0.08,master,assumed,,Choice inside usual practice (gas-gas injector 5 to 15 %; liquid 15 to 25 %); each section replaces it by its own passage calculation,"VLV,DCT"
+"2 losses in the lines, share of the pressure downstream",dp_line_F2,Methane line between jacket and preburner,0.03,-,0.01,0.08,master,assumed,,Choice inside usual practice (gas-gas injector 5 to 15 %; liquid 15 to 25 %); each section replaces it by its own passage calculation,DCT
+"2 losses in the lines, share of the pressure downstream",dp_ring,"Rings and turnarounds of the jacket, all together",18,bar,5,30,master,assumed,,Six velocity heads at 50 m/s and 280 kg/m3 (21 bar if none is recovered) with the exit ring and the fold at the top; to be replaced by the ring flow calculation,"NOZ,MCC"
+"2 losses in the lines, share of the pressure downstream",k_jet,Axial share of the ideal injection momentum that reaches the face,0.78,-,0.5,1,master,assumed,,Velocity coefficient 0.9 times cos 30 degrees for the swirling part,INJ
+3 shafts: efficiencies and losses,eta_po,"Oxygen pump, isentropic efficiency with inducer",0.78,-,0.7,0.86,master,assumed,,"Parent value kept. DLR calculates 0.86 for a 160 bar hydrogen engine, https://elib.dlr.de/206596",OTP
+3 shafts: efficiencies and losses,eta_pf,"Methane pump, isentropic efficiency, two stages with inducer",0.75,-,0.68,0.84,master,assumed,,Parent value kept,FTP
+3 shafts: efficiencies and losses,eta_to,"Oxygen-rich turbine, total to total",0.78,-,0.7,0.87,master,assumed,,"RD-170 publishes 0.79 for the same kind of stage, http://www.lpre.de/energomash/RD-170/index.htm",OTP
+3 shafts: efficiencies and losses,eta_tf,"Methane-rich turbine, total to total, two stages",0.78,-,0.7,0.87,master,assumed,,Choice,FTP
+3 shafts: efficiencies and losses,f_leak_O,"Turbine gas that passes the blades without work, oxygen shaft",0.015,-,0,0.04,master,assumed,,"Choice, follows the tip gap",OTP
+3 shafts: efficiencies and losses,f_leak_F,"Turbine gas that passes the blades without work, methane shaft",0.02,-,0,0.05,master,assumed,,"Choice, follows the tip gap",FTP
+3 shafts: efficiencies and losses,f_rec_O,"Oxygen pumped twice: wear rings, balance piston, bearing coolant",0.05,-,0.01,0.08,master,assumed,,"Damper ring leak (leak_wear_O) and balance piston leak (leak_bp_O), about 2 % each, the rest through the bearings; the parent left this flow out",OTP
+3 shafts: efficiencies and losses,f_rec_F,Methane pumped twice,0.085,-,0.02,0.12,master,assumed,,"Two damper rings leak nearly 5 % (leak_wear_F), the balance piston leak goes round one stage only (leak_bp_F), the rest through the bearings; the parent left this flow out",FTP
+3 shafts: efficiencies and losses,f_mech,Bearing and seal friction over shaft power,0.015,-,0.003,0.03,master,assumed,,"Ring 342 kW, bush 19, bearings 38 on the oxygen side: 1.6 percent of 24.6 MW (TURBOPUMPS 6.3). 1.5 stands; the difference moves no pressure by more than 1 bar and is far inside the error of the drag sum","OTP,FTP"
+3 shafts: efficiencies and losses,T_opb,Total temperature into the oxygen-rich turbine,600,K,560,750,master,assumed,,"Choice at the knee: hotter gas no longer lowers the oxygen pump pressure, colder raises it fast; and aged Monel K-500 still yields at 640 MPa","OPB,OTP"
+3 shafts: efficiencies and losses,T_fpb,Total temperature into the methane-rich turbine,875,K,820,950,master,assumed,,Parent value kept,"FPB,FTP"
+3 shafts: efficiencies and losses,dT_fpb,Shortfall of methane-rich gas below its equilibrium temperature,80,K,0,150,master,assumed,,"Taken between equilibrium and the measured shortfall: about 30 % below equilibrium at mixture ratio under 0.3, within 10 % above 0.4, 5 to 11 MPa, https://ntrs.nasa.gov/citations/19900009152 p. 133","FPB,FTP"
+4 balance: results,mo,Oxygen into the chamber,93.91,kg/s,,,derived,calculated,mdot*MR/(1+MR),"Two shafts, two burners, jacket and chamber solved together, balance.py; ",all
+4 balance: results,mf,Methane into the chamber,26.09,kg/s,,,derived,calculated,mdot/(1+MR),"Two shafts, two burners, jacket and chamber solved together, balance.py; ",all
+4 balance: results,m_pump_O,"Oxygen delivered by the pump, net",94.36,kg/s,,,derived,calculated,mo+m_press_O,"Two shafts, two burners, jacket and chamber solved together, balance.py; ","OTP,VLV,DCT"
+4 balance: results,m_pump_F,"Methane delivered by the pump, net",26.28,kg/s,,,derived,calculated,mf+m_press_F,"Two shafts, two burners, jacket and chamber solved together, balance.py; ","FTP,VLV,DCT"
+4 balance: results,m_x,Methane to the oxygen-rich preburner,1.101,kg/s,,,derived,calculated,cyc('m_x'),"Two shafts, two burners, jacket and chamber solved together, balance.py; ","OPB,VLV,DCT"
+4 balance: results,m_y,Oxygen to the methane-rich preburner,4.744,kg/s,,,derived,calculated,cyc('m_y'),"Two shafts, two burners, jacket and chamber solved together, balance.py; ","FPB,VLV,DCT"
+4 balance: results,m_jacket,Methane through the cooled bell and chamber,24.99,kg/s,,,derived,calculated,cyc('m_ff'),"Two shafts, two burners, jacket and chamber solved together, balance.py; ","NOZ,MCC,FPB"
+4 balance: results,m_opb_O,Oxygen into the oxygen-rich preburner,89.17,kg/s,,,derived,calculated,cyc('m_opb_ox'),"Two shafts, two burners, jacket and chamber solved together, balance.py; ","OPB,VLV"
+4 balance: results,m_tO,Gas through the oxygen-rich turbine and the ox posts,90.27,kg/s,,,derived,calculated,cyc('m_Ot'),"Two shafts, two burners, jacket and chamber solved together, balance.py; ","OTP,OPB,DCT,INJ"
+4 balance: results,m_tF,Gas through the methane-rich turbine and the fuel sleeves,29.73,kg/s,,,derived,calculated,cyc('m_Ft'),"Two shafts, two burners, jacket and chamber solved together, balance.py; ","FTP,FPB,DCT,INJ"
+4 balance: results,MR_opb,Mixture ratio of the oxygen-rich preburner,81.01,-,55,95,derived,calculated,cyc('MR_opb'),"Two shafts, two burners, jacket and chamber solved together, balance.py; enthalpy of the propellants as they arrive after pump and jacket",OPB
+4 balance: results,MR_fpb,Mixture ratio of the methane-rich preburner,0.1899,-,0.12,0.4,derived,calculated,cyc('MR_fpb'),"Two shafts, two burners, jacket and chamber solved together, balance.py; with dT_fpb",FPB
+4 balance: results,PR_O,Pressure ratio of the oxygen-rich turbine,2.106,-,1.2,2.1,derived,calculated,cyc('PRo'),"Two shafts, two burners, jacket and chamber solved together, balance.py; ",OTP
+4 balance: results,PR_F,Pressure ratio of the methane-rich turbine,2.389,-,1.2,2.1,derived,calculated,cyc('PRf'),"Two shafts, two burners, jacket and chamber solved together, balance.py; ",FTP
+4 balance: results,P_O,"Shaft power, oxygen turbopump",8.196,MW,,,derived,calculated,cyc('Po')/1e6,"Two shafts, two burners, jacket and chamber solved together, balance.py; ",OTP
+4 balance: results,P_F,"Shaft power, methane turbopump",9.037,MW,,,derived,calculated,cyc('Pf')/1e6,"Two shafts, two burners, jacket and chamber solved together, balance.py; ",FTP
+4 balance: results,pp_O1,"Total pressure, engine inlet, oxygen",8,bar,,,derived,calculated,"st('O1','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","DCT,OTP"
+4 balance: results,t_O1,"Total temperature, engine inlet, oxygen",90.2,K,,,derived,calculated,"st('O1','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","DCT,OTP"
+4 balance: results,rho_O1,"Density, engine inlet, oxygen",1142.6,kg/m3,,,derived,calculated,"st('O1','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","DCT,OTP"
+4 balance: results,p_O2,"Total pressure, oxygen pump discharge",759,bar,,,derived,calculated,"st('O2','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","OTP,DCT,VLV"
+4 balance: results,k90_O,"Oxygen pump pressure that nine of ten engines stay under, over the middle one",1.177,-,1.05,1.35,master,calculated,,"sweep.py mc 120: all assumptions drawn at once, 660 bar beside 561; 3 of 120 draws found no solution","OTP,OPB,DCT,VLV"
+4 balance: results,p_O2_90,Oxygen pump pressure that nine of ten engines stay under,893.4,bar,,,derived,calculated,k90_O*p_O2,Pressure walls and joints are checked at this mark; it now moves with the balance,"OTP,OPB,DCT,VLV"
+4 balance: results,t_O2,"Total temperature, oxygen pump discharge",114.6,K,,,derived,calculated,"st('O2','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","OTP,DCT,VLV"
+4 balance: results,rho_O2,"Density, oxygen pump discharge",1180.0,kg/m3,,,derived,calculated,"st('O2','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","OTP,DCT,VLV"
+4 balance: results,p_O5,"Total pressure, oxygen-rich preburner exit, turbine inlet",548,bar,,,derived,calculated,"st('O5','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","OPB,OTP"
+4 balance: results,t_O5,"Total temperature, oxygen-rich preburner exit, turbine inlet",600,K,,,derived,calculated,"st('O5','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","OPB,OTP"
+4 balance: results,rho_O5,"Density, oxygen-rich preburner exit, turbine inlet",296.1,kg/m3,,,derived,calculated,"st('O5','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","OPB,OTP"
+4 balance: results,p_O6,"Total pressure, oxygen-rich turbine exit",260.2,bar,,,derived,calculated,"st('O6','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","OTP,DCT"
+4 balance: results,t_O6,"Total temperature, oxygen-rich turbine exit",514.8,K,,,derived,calculated,"st('O6','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","OTP,DCT"
+4 balance: results,rho_O6,"Density, oxygen-rich turbine exit",181.8,kg/m3,,,derived,calculated,"st('O6','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","OTP,DCT"
+4 balance: results,p_O7,"Total pressure, ox dome of the main injector",253.3,bar,,,derived,calculated,"st('O7','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ",INJ
+4 balance: results,t_O7,"Total temperature, ox dome of the main injector",514.5,K,,,derived,calculated,"st('O7','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ",INJ
+4 balance: results,rho_O7,"Density, ox dome of the main injector",177.5,kg/m3,,,derived,calculated,"st('O7','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ",INJ
+4 balance: results,pp_F1,"Total pressure, engine inlet, methane",6,bar,,,derived,calculated,"st('F1','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","DCT,FTP"
+4 balance: results,t_F1,"Total temperature, engine inlet, methane",111.7,K,,,derived,calculated,"st('F1','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","DCT,FTP"
+4 balance: results,rho_F1,"Density, engine inlet, methane",422.8,kg/m3,,,derived,calculated,"st('F1','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","DCT,FTP"
+4 balance: results,p_F2,"Total pressure, methane pump discharge",1047.7,bar,,,derived,calculated,"st('F2','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FTP,DCT,VLV"
+4 balance: results,k90_F,"Methane pump pressure that nine of ten engines stay under, over the middle one",1.118,-,1.05,1.35,master,calculated,,sweep.py mc 120: 770 bar beside 689,"FTP,MCC,NOZ,DCT,VLV"
+4 balance: results,p_F2_90,Methane pump pressure that nine of ten engines stay under,1171.4,bar,,,derived,calculated,k90_F*p_F2,as p_O2_90,"FTP,MCC,NOZ,DCT,VLV"
+4 balance: results,t_F2,"Total temperature, methane pump discharge",157.5,K,,,derived,calculated,"st('F2','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FTP,DCT,VLV"
+4 balance: results,rho_F2,"Density, methane pump discharge",443.8,kg/m3,,,derived,calculated,"st('F2','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FTP,DCT,VLV"
+4 balance: results,p_F6,"Total pressure, warm methane at the methane-rich preburner injector",698.1,bar,,,derived,calculated,"st('F6','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FPB,DCT"
+4 balance: results,t_F6,"Total temperature, warm methane at the methane-rich preburner injector",449.7,K,,,derived,calculated,"st('F6','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FPB,DCT"
+4 balance: results,rho_F6,"Density, warm methane at the methane-rich preburner injector",221,kg/m3,,,derived,calculated,"st('F6','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FPB,DCT"
+4 balance: results,p_F7,"Total pressure, methane-rich preburner exit, turbine inlet",622.2,bar,,,derived,calculated,"st('F7','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FPB,FTP"
+4 balance: results,t_F7,"Total temperature, methane-rich preburner exit, turbine inlet",875,K,,,derived,calculated,"st('F7','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FPB,FTP"
+4 balance: results,rho_F7,"Density, methane-rich preburner exit, turbine inlet",120.3,kg/m3,,,derived,calculated,"st('F7','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FPB,FTP"
+4 balance: results,p_F8,"Total pressure, methane-rich turbine exit",260.4,bar,,,derived,calculated,"st('F8','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FTP,DCT"
+4 balance: results,t_F8,"Total temperature, methane-rich turbine exit",794.8,K,,,derived,calculated,"st('F8','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FTP,DCT"
+4 balance: results,rho_F8,"Density, methane-rich turbine exit",62.07,kg/m3,,,derived,calculated,"st('F8','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ","FTP,DCT"
+4 balance: results,p_F9,"Total pressure, fuel manifold of the main injector",253.3,bar,,,derived,calculated,"st('F9','p')","Two shafts, two burners, jacket and chamber solved together, balance.py; ",INJ
+4 balance: results,t_F9,"Total temperature, fuel manifold of the main injector",794.8,K,,,derived,calculated,"st('F9','T')","Two shafts, two burners, jacket and chamber solved together, balance.py; ",INJ
+4 balance: results,rho_F9,"Density, fuel manifold of the main injector",60.51,kg/m3,,,derived,calculated,"st('F9','rho')","Two shafts, two burners, jacket and chamber solved together, balance.py; ",INJ
+4 balance: results,p_O3,"Total pressure, after the main oxygen valve",744.1,bar,,,derived,calculated,p_O2/(1+.5*dp_line_O),Half the line loss is given to the valve and its bends,"VLV,DCT"
+4 balance: results,p_O4,"Total pressure, oxygen dome of the oxygen-rich preburner",729.8,bar,,,derived,calculated,p_O2/(1+dp_line_O),Above the need p_O4_need by the trim in the orifice OPB-orf,OPB
+4 balance: results,p_O4_need,Least pressure the oxygen-rich preburner dome needs,642.8,bar,,,derived,calculated,p_O5*(1+dp_opb)*(1+dp_inj_opb),Ladder,OPB
+4 balance: results,p_OB_need,Least pump pressure the methane-rich preburner needs from the oxygen branch,759,bar,,,derived,calculated,p_F7*(1+dp_fpb)*(1+dp_inj_fpb_O)*(1+dp_line_O),Ladder. The oxygen pump delivers the greater of this and p_O4_need*(1+dp_line_O): no kick stage,"OTP,FPB,VLV"
+4 balance: results,p_F3,"Total pressure, methane into the exit ring",1017.2,bar,,,derived,calculated,p_F2/(1+dp_line_F),Ladder,"NOZ,DCT"
+4 balance: results,dp_jacket,"Pressure drop of the whole jacket, rings included",298.2,bar,60,170,derived,calculated,solved('dp_jacket'),"cooling.py march, exit ring to injector end","NOZ,MCC,FTP"
+4 balance: results,p_F5,"Total pressure, methane leaving the chamber jacket",719,bar,,,derived,calculated,p_F3-dp_jacket,Ladder,"MCC,DCT"
+4 balance: results,t_F5,"Total temperature, methane leaving the chamber jacket",461.1,K,250,620,derived,calculated,"wall('end','Tb')","cooling.py; coking on copper was not seen up to 774 K with clean methane, https://ntrs.nasa.gov/citations/19910011994","MCC,DCT"
+4 balance: results,a_O5,"Speed of sound, oxygen-rich gas before the turbine",580,m/s,,,derived,calculated,snd('O5'),"(dp/drho) at constant entropy, thermo.py","OPB,OTP"
+4 balance: results,a_O6,"Speed of sound, oxygen-rich gas after the turbine",478,m/s,,,derived,calculated,snd('O6'),as above,"DCT,INJ"
+4 balance: results,a_F7,"Speed of sound, methane-rich gas before the turbine",875.9,m/s,,,derived,calculated,snd('F7'),as above,"FPB,FTP"
+4 balance: results,a_F8,"Speed of sound, methane-rich gas after the turbine",738.6,m/s,,,derived,calculated,snd('F8'),as above,"DCT,INJ"
+4 balance: results,x_H2O_O,"Water in the oxygen-rich gas, by moles",0.04806,-,,,derived,calculated,"mol('O','H2O')",Complete burning of the methane,"OPB,OTP,DCT"
+4 balance: results,T_dew_O,Dew point of water in the oxygen-rich gas after the turbine,463.4,K,,,derived,calculated,1/(1/373.15-8.314/40040*2.3026*log10(x_H2O_O*p_O6/1.01325)),"Clausius-Clapeyron with an effective latent heat of 40.04 kJ/mol fitted to 464.7 K at 12.9 bar; ideal gas, so the true dew point at this density lies some 10 to 20 K higher","OTP,DCT,INJ"
+4 balance: results,dT_dew_O,Turbine exhaust above the dew point,51.46,K,35,,derived,calculated,t_O6-T_dew_O,"A wall colder than the dew point grows water, below 273 K ice: casings that touch both this gas and liquid oxygen need a dry, purged dam","OTP,DCT,INJ"
+"5 chamber, throat and performance",T_c,Flame temperature at nozzle stagnation,3730.3,K,,,derived,calculated,cha('c')['T'],"Shifting equilibrium at the enthalpy of the propellants entering the engine, thermo.py Eq","MCC,INJ"
+"5 chamber, throat and performance",M_c,Mean molar mass of the chamber gas,22.55,g/mol,,,derived,calculated,1000/cha('g').N,as above,MCC
+"5 chamber, throat and performance",a_c,"Speed of sound in the chamber, equilibrium",1248.9,m/s,,,derived,calculated,cha('a'),as above,"MCC,INJ"
+"5 chamber, throat and performance",gam_s,Isentropic exponent of the chamber gas,1.134,-,,,derived,calculated,cha('gam_s'),as above,"MCC,NOZ"
+"5 chamber, throat and performance",cstar_id,"Characteristic velocity, ideal",1846.7,m/s,,,derived,calculated,cha('cstar'),p over (rho u) at the throat,MCC
+"5 chamber, throat and performance",k_face,Static pressure on the injector face over nozzle stagnation pressure,1.001,-,0.97,1.04,derived,calculated,solved('k_face'),"Momentum balance of the barrel, balance.py face(): (1+g M2 (1-phi))/(1+(g-1)/2 M2)^(g/(g-1)); phi is the axial momentum the gas jets already bring","INJ,MCC"
+"5 chamber, throat and performance",phi_inj,Injection momentum over chamber gas momentum,0.4799,-,,,derived,calculated,face(1),as above; zero for the classical 3 % loss,INJ
+"5 chamber, throat and performance",p_face,Static pressure on the injector face,230.3,bar,,,derived,calculated,pc*k_face,as above,"INJ,MCC"
+"5 chamber, throat and performance",eta_er,Energy release efficiency on characteristic velocity,0.985,-,0.96,0.995,master,assumed,,Choice for gas-gas coaxial elements; proof is the injector section,"INJ,MCC"
+"5 chamber, throat and performance",eta_mr,Loss by the fuel-rich wall layer,0.993,-,0.98,1,master,assumed,,Two-stream estimate for the outer row and film,"INJ,MCC"
+"5 chamber, throat and performance",eta_kin,Finite-rate loss in the bell,0.996,-,0.985,0.999,master,assumed,,Choice for 230 bar,NOZ
+"5 chamber, throat and performance",eta_div,Divergence loss of the bell,0.99,-,0.98,0.998,master,assumed,,Choice for an 80 % bell; proof is the contour calculation,NOZ
+"5 chamber, throat and performance",eta_bl,Boundary layer loss,0.988,-,0.975,0.995,master,assumed,,Choice for a cooled wall at this size,NOZ
+"5 chamber, throat and performance",eta_cstar,Characteristic velocity efficiency used to size the throat,0.9781,-,,,derived,calculated,eta_er*eta_mr,Product,MCC
+"5 chamber, throat and performance",eta_isp,Vacuum impulse over ideal shifting impulse,0.9529,-,,,derived,calculated,eta_er*eta_mr*eta_kin*eta_div*eta_bl,Product of five losses,NOZ
+"5 chamber, throat and performance",Isp_id,"Vacuum impulse, ideal shifting",361.6,s,,,derived,calculated,(cha('ex')['u']+cha('ex')['p']/(cha('ex')['rho']*cha('ex')['u']))/9.80665,(u + p/(rho u))/g0 at the exit,NOZ
+"5 chamber, throat and performance",Isp_vac,Vacuum impulse,344.5,s,330,358,derived,calculated,Isp_id*eta_isp,Product. Good to about 3 s,NOZ
+"5 chamber, throat and performance",F_vac,Vacuum thrust,405.5,kN,,,derived,calculated,Isp_vac*9.80665*mdot/1e3,Impulse times flow,"INJ,GIM,MCC,NOZ"
+"5 chamber, throat and performance",F_sl,Thrust at sea level,380.4,kN,358.763,400.825,derived,calculated,F_vac-101.325*A_e,Vacuum thrust less ambient pressure on the exit area,GIM
+"5 chamber, throat and performance",Isp_sl,Impulse at sea level,323.2,s,,,derived,calculated,F_sl*1e3/mdot/9.80665,,NOZ
+"5 chamber, throat and performance",p_e,"Exit pressure, ideal one-dimensional",1.046,bar,0.45,1.6,derived,calculated,cha('ex')['p']/1e5,Area ratio eps on the isentrope. The wall of a parabolic bell reads lower at the lip,NOZ
+"5 chamber, throat and performance",T_e,"Exit temperature, ideal",2146.4,K,,,derived,calculated,cha('ex')['T'],as above,NOZ
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",X_O,X of the oxygen shaft axis,290.988,mm,278.553,328.295,master,assumed,,Choice: leaves room for one hot flange with its spanner between turbine casing and injector; the parent has 440,"OTP,OPB,DCT,VLV,GIM,INJ"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",X_F,X of the methane shaft axis,-286.014,mm,-323.32,-273.579,master,assumed,,Choice: as X_O; the pump cover must pass beside the hot flange,"FTP,FPB,DCT,VLV,GIM,INJ"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_throat,Throat plane,-411.6,mm,,,derived,calculated,-con('Lct'),Contour,"MCC,NOZ"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_joint,Joint between copper chamber and nickel bell,-582.7,mm,,,derived,calculated,con('zj'),Where the bell reaches area ratio eps_j,"MCC,NOZ"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_exit,Exit plane of the bell,-1085.3,mm,,,derived,calculated,-con('Lct')-con('Ln'),Contour,"NOZ,TPS"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_mcc,Chamber flange to injector joint plane,-4.97416,mm,-12.4354,0,master,assumed,,"Choice: 10 mm below the face, hidden from the flame by the damper ring; leaves room for the methane-rich flange above","MCC,INJ"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_fman,Centre of the fuel manifold,30.8398,mm,24.8708,44.7674,master,assumed,,Choice,"INJ,DCT,FTP"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_duct_F,Centre of the methane-rich duct flange,60.6848,mm,54.7158,74.6124,master,assumed,,Choice: the flange passes above the chamber flange; the body turns the gas down into the manifold,"DCT,FTP,INJ"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",r_body,Outer radius of the injector body round the fuel manifold,128.831,mm,116.893,141.764,master,assumed,,"Choice: the manifold runs round outside the element field, so the inlet speed falls before the first post","INJ,DCT,MCC"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_ipp,Lower face of the interpropellant plate,55.7106,mm,47.2545,74.6124,master,assumed,,Choice: fuel manifold height above the face plate,INJ
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",t_ipp,Thickness of the interpropellant plate,16.9121,mm,6.96382,19.8966,master,assumed,,Carries 95 bar from one side; 22 mm carried 40 (COMBUSTION 5.5). Written limit on the difference: dp_ipp_max,INJ
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",dp_ipp_max,Largest pressure difference the interpropellant plate may see,90,bar,60,120,master,calculated,,"COMBUSTION 5.5; no state of the engine may exceed it, and the page says so","INJ,DCT,VLV"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_odome,Centre of the ox dome and of the oxygen-rich duct,95.5039,mm,89.5349,109.432,master,assumed,,Choice,"INJ,DCT,OTP"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_dome_top,"Top of the ox dome, foot of the thrust cone",156.686,mm,129.328,164.147,master,assumed,,Choice; raised from 285 so that the seat of the lid stands 42 mm above the roof of the oxygen inlet and its studs find metal,"INJ,GIM"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",t_lid,"Lid of the ox dome, thickness in the middle, plug included",32.332,mm,22.3837,44.7674,master,assumed,,Bending s_lid; the plug reaches 25 mm into the dome,"INJ,GIM"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",t_rim,Rim of the lid under the nuts,19.8966,mm,12.4354,29.845,master,assumed,,Choice; M20 studs,"INJ,GIM"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_lid,Seat of the lid on the body,136.8,mm,,,derived,calculated,z_dome_top-t_rim,Rim thickness below the foot of the thrust cone,"INJ,GIM"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_gim,Centre of the gimbal bearing,293.475,mm,238.76,338.243,master,assumed,,Choice: high enough that no preburner head crosses the vehicle plane,"GIM,DCT"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",z_veh,Interface plane to the vehicle,350.678,mm,288.501,397.933,master,assumed,,Choice,"GIM,DCT,INS"
+"6 frame and datums: origin at the centre of the injector face, +Z to the vehicle, +X to the oxygen turbopump",gim_deg,"Gimbal angle, each of two axes",5,deg,0,8,master,assumed,,Choice of the parent kept,"GIM,DCT,TPS,INS"
+7 chamber and cooled wall,CR,Contraction area ratio,2.5,-,1.8,3.5,master,assumed,,Choice; parent 2.25,"MCC,INJ"
+7 chamber and cooled wall,Lstar,Characteristic length,0.95,m,0.7,1.3,master,assumed,,"Choice for gas-gas mixing; mixing-limited, so the element calculation decides","MCC,INJ"
+7 chamber and cooled wall,Cd_t,Discharge coefficient of the throat,0.99,-,0.97,1,master,assumed,,Choice for Ru/Rt 1.5,MCC
+7 chamber and cooled wall,k_R1,"Radius from barrel into the cone, over throat radius",1,-,0.5,2,master,assumed,,Choice,MCC
+7 chamber and cooled wall,k_Ru,Upstream throat radius over throat radius,1.5,-,0.6,2,master,assumed,,Rao practice,MCC
+7 chamber and cooled wall,k_Rd,Downstream throat radius over throat radius,0.382,-,0.3,0.6,master,assumed,,Rao practice,"MCC,NOZ"
+7 chamber and cooled wall,beta_conv,Half angle of the converging cone,28,deg,20,45,master,assumed,,Choice,MCC
+7 chamber and cooled wall,A_t,Throat area,0.009519,m2,,,derived,calculated,pi/4*(D_t/1000)**2,,MCC
+7 chamber and cooled wall,D_t,Throat diameter,110.1,mm,74.6124,149.225,derived,calculated,solved('D_t'),(4/pi mdot c* eta_cstar/(pc Cd))^0.5,"MCC,NOZ"
+7 chamber and cooled wall,D_c,"Barrel diameter, hot wall",174.1,mm,,,derived,calculated,D_t*sqrt(CR),,"MCC,INJ"
+7 chamber and cooled wall,L_barrel,Straight barrel length,317.1,mm,74.6124,198.966,derived,calculated,con('Lbarrel'),From characteristic length less the volume of the cone,MCC
+7 chamber and cooled wall,L_ct,Injector face to throat,411.6,mm,,,derived,calculated,con('Lct'),Contour,MCC
+7 chamber and cooled wall,eps_j,Area ratio at the joint of copper and nickel,7,-,4,12,master,assumed,,Choice: heat there is low enough for a nickel wall,"MCC,NOZ"
+7 chamber and cooled wall,N_ch,Channels in the copper liner,168,-,,,master,assumed,,COMBUSTION 7.4: with 0.92 mm ribs and 7 mm depth the methane side of the copper runs 55 K cooler for 4 bar more,MCC
+7 chamber and cooled wall,t_hw,Hot wall at the throat,0.7,mm,0.6,1.2,master,assumed,,Parent value kept; printing GRCop-42 thinner is not shown in the open,MCC
+7 chamber and cooled wall,t_hw_c,Hot wall in the barrel and at the joint,0.447674,mm,0.348191,0.746124,master,assumed,,Choice,MCC
+7 chamber and cooled wall,w_ch_max,Widest channel,0.895349,mm,0.497416,1.24354,master,assumed,,Choice: hot wall bends as a plate across it,MCC
+7 chamber and cooled wall,w_rib_min,Thinnest rib,0.92,mm,0.8,1.6,master,assumed,,"COMBUSTION 7.4; constant rib, wedge-shaped channel, as a printed liner allows",MCC
+7 chamber and cooled wall,h_ch_t,Channel height at the throat,7,mm,4,12,master,assumed,,COMBUSTION 7.4,MCC
+7 chamber and cooled wall,h_ch_c,Channel height in the barrel and at the joint,4.72545,mm,1.98966,6.96382,master,assumed,,Choice,MCC
+7 chamber and cooled wall,L_flat,Half length of the narrow channel each side of the throat,22.3837,mm,9.94832,49.7416,master,assumed,,Choice,MCC
+7 chamber and cooled wall,L_ramp,Length over which the channel opens,39.7933,mm,14.9225,99.4832,master,assumed,,Choice; a short ramp puts the hottest spot in the cone,MCC
+7 chamber and cooled wall,t_close,Closeout behind the channels,3,mm,1.5,6,master,assumed,,Choice,MCC
+7 chamber and cooled wall,t_jacket,Structural jacket over the barrel and throat,5.47158,mm,2.9845,9.94832,master,assumed,,See s_jacket,MCC
+7 chamber and cooled wall,k_cu,Conductivity of the liner at 700 K,315,W/(m K),250,350,master,assumed,,"GRCop-42 as printed is near 85 % of pure copper at room temperature, https://ntrs.nasa.gov/citations/20190030433; hot value taken",MCC
+7 chamber and cooled wall,mu_g,Viscosity of the chamber gas for Bartz,0.000108,Pa s,8e-05,0.00014,master,assumed,,"Mixture estimate at 3,700 K","MCC,NOZ"
+7 chamber and cooled wall,Pr_g,Prandtl number of the chamber gas,0.65,-,0.45,0.85,master,assumed,,"Mixture estimate, frozen","MCC,NOZ"
+7 chamber and cooled wall,k_bartz,Correction on Bartz in enthalpy form,0.85,-,0.65,1.1,master,assumed,,Middle of the band in which codes and tests scatter. The wall is drawn for 1.00 and must live at 1.15 with film raised to 5 % (COMBUSTION 7),"MCC,NOZ"
+7 chamber and cooled wall,eta_film_t,"Fuel-rich layer at the throat, effectiveness",0.1812,-,0,0.4,derived,calculated,1/(1+k_film*L_ct**.8*.03/f_film),Entrainment law at the throat; no step any more,"MCC,INJ"
+7 chamber and cooled wall,eta_film_c,"Fuel-rich layer at the end of the barrel, effectiveness",0.2456,-,0,0.6,derived,calculated,1/(1+k_film*254**.8*.03/f_film),Entrainment law 254 mm from the face,"MCC,INJ"
+7 chamber and cooled wall,k_film,"Entrainment coefficient of the fuel-rich layer, per mm^0.8 at a film share of 0.03",0.0366,-,0.02,0.08,master,calculated,,A turbulent layer swallows core gas at 0.324 G Re_x^-0.2 per metre of girth; heat capacities 3.9 and 2.5 kJ/kgK (COMBUSTION 7.3). cooling.py uses it from face to lip,"MCC,NOZ,INJ"
+7 chamber and cooled wall,L_release,Length over which heat release builds up,39.7933,mm,14.9225,99.4832,master,assumed,,Choice,"MCC,INJ"
+7 chamber and cooled wall,q_rad,Radiation over convection in the barrel,0.06,-,0,0.15,master,assumed,,Water and carbon dioxide bands,MCC
+7 chamber and cooled wall,ks_ch,Sand roughness of the printed channel,15,um,2,40,master,assumed,,Printed copper; Lab polishing may lower it,MCC
+7 chamber and cooled wall,q_t,Heat flux at the throat,104.6,MW/m2,60,140,derived,calculated,"wall('throat','q')",cooling.py; good to 25 %,MCC
+7 chamber and cooled wall,T_wg,"Hottest point of the copper wall, gas side",966,K,,900,derived,calculated,"wall('liner','Twg')",cooling.py; at the cone just above the throat,MCC
+7 chamber and cooled wall,z_wg,Where the copper is hottest,-408.6,mm,,,derived,calculated,"wall('liner','z')",cooling.py,"MCC,INS"
+7 chamber and cooled wall,T_wc,"Hottest point of the copper wall, methane side",733.7,K,,774,derived,calculated,"wall('cold','Twc')","cooling.py; limit is the highest wall at which NASA contractors saw no coke, https://ntrs.nasa.gov/citations/19910011994",MCC
+7 chamber and cooled wall,T_wg_t,"Copper at the throat, gas side",965.4,K,,,derived,calculated,"wall('throat','Twg')",cooling.py,MCC
+7 chamber and cooled wall,T_wc_t,"Copper at the throat, methane side",733,K,,,derived,calculated,"wall('throat','Twc')",cooling.py; two-dimensional conduction adds 40 to 50 K (COMBUSTION 7.4),MCC
+7 chamber and cooled wall,T_F_t,Methane passing the throat,322.6,K,,,derived,calculated,"wall('throat','Tb')",cooling.py,MCC
+7 chamber and cooled wall,dT_web,Fall of temperature through the hot wall at the throat,232.5,K,,,derived,calculated,T_wg_t-T_wc_t,Heat flux over conductivity times 0.7 mm,MCC
+7 chamber and cooled wall,v_ch,Fastest methane in the channels,131.1,m/s,,200,derived,calculated,"wall('fast','v')",cooling.py,MCC
+7 chamber and cooled wall,w_ch_t,Channel width at the throat,0.8953,mm,0.397933,1.24354,derived,calculated,"wall('throat','w')",pitch less rib,MCC
+7 chamber and cooled wall,Q_jacket,"Heat taken by the methane, bell and chamber",21.51,MW,11.134,21.0309,derived,calculated,solved('Q_jacket'),cooling.py,"MCC,NOZ"
+7 chamber and cooled wall,eps_liner,"Strain range of the hot wall in one thermal cycle at the throat, elastic estimate",1.26,%,,,derived,calculated,alpha_cu*1e-6*(T_wg_t-.5*(T_wc_t+T_F_t))/(1-.34)*100,"alpha dT/(1-nu) with all three temperatures taken at the same station; the first row mixed the hottest places of three stations and read 0.87. The liner yields every cycle, so this drives life; the finite-element strain replaces it",MCC
+7 chamber and cooled wall,k_eps,Strain concentration at mid channel over the plain thermal strain,2,-,1,3,master,assumed,,Pressure bending and the thin web are not in eps_liner; 1.5 to 3 is what plane-strain models of milled liners give; the finite-element model replaces it,MCC
+7 chamber and cooled wall,C_lcf,"Fatigue fit, total strain range at one cycle, GRCop-84 bar at 600 C",0.57,-,0.4,0.7,master,published,,"https://ntrs.nasa.gov/citations/20060005216 slide 10: strain range = 0.57 N^-0.47, argon, strain ratio -1. GRCop-42 has no public curve we found; -84 stands in",MCC
+7 chamber and cooled wall,b_lcf,"Fatigue fit, slope",0.47,-,0.35,0.55,master,published,,https://ntrs.nasa.gov/citations/20060005216 slide 10,MCC
+7 chamber and cooled wall,k_sheet,Worst 600 C sheet life over bar life,0.1,-,0.05,1,master,published,,"https://ntrs.nasa.gov/citations/20060005216 slide 10, read off the plot: at 0.9 % strain the shortest sheet life is about 650 cycles against 6,800 on the bar line",MCC
+7 chamber and cooled wall,N_liner,"Cycles to a crack in the hot wall at the throat, worst sheet curve, concentration k_eps",76.2,-,80,,derived,calculated,(C_lcf/(k_eps*eps_liner/100))**(1/b_lcf)*k_sheet,"Fatigue only; thinning by creep and ratcheting, which ends most real liners, is not in it. The need is 80",MCC
+7 chamber and cooled wall,N_liner_3,"Cycles to a crack in the hot wall at the throat with a strain concentration of 3, the low edge of the band",32.16,-,80,,derived,calculated,(C_lcf/(3*eps_liner/100))**(1/b_lcf)*k_sheet,RED ON PURPOSE: today's wall fails here. The chamber play owns the cure; three walls that pass by this sum stand in COMBUSTION 7.5,MCC
+7 chamber and cooled wall,N_liner_100,"Cycles to a crack in the hot wall at the throat, concentration k_eps, with the heat of Bartz taken in full, correction 1.00",56.84,-,80,,derived,calculated,(C_lcf/(k_eps*alpha_cu*1e-6*(wall100('Twg')-.5*(wall100('Twc')+wall100('Tb')))/(1-.34)))**(1/b_lcf)*k_sheet,cooling.py marched once more at k_bartz 1.00 with the same methane,MCC
+7 chamber and cooled wall,life_liner,Liner life over flights times life factor,0.9525,-,1,,derived,calculated,N_liner/(N_flights*f_life),Must exceed 1,MCC
+7 chamber and cooled wall,alpha_cu,Expansion of the liner alloy,19,1e-6/K,17,21,master,assumed,,"Copper-like, 300 to 850 K",MCC
+7 chamber and cooled wall,h_ret,Gap of the return passage behind the closeout at the injector end,2.9845,mm,1.98966,4.97416,master,assumed,,"Choice: the channels rise to the face, turn, and come down 105 mm behind the closeout, so that the outlet ring stands clear of the flange nuts",MCC
+7 chamber and cooled wall,t_jk_top,Structural jacket round the return passage,10.4457,mm,5.96899,14.9225,master,assumed,,18 mm passes its limit at the 90 % mark of the pump pressure (COMBUSTION 7.4),MCC
+7 chamber and cooled wall,v_ret,Speed in the return passage,73.34,m/s,,90,derived,calculated,m_jacket/rho_F6/(pi*(D_c+2*t_hw_c+2*h_ch_c+2*t_close+h_ret)*h_ret*1e-6*.85),"Continuity, 15 % of the ring taken by ribs",MCC
+7 chamber and cooled wall,s_jk_top,Hoop stress round the return passage,675.9,MPa,,600,derived,calculated,p_F5/10*(D_c/2+t_hw_c+h_ch_c+t_close+h_ret)/t_jk_top,"p r / t, methane at full jacket outlet pressure; alloy 718 at 350 K",MCC
+7 chamber and cooled wall,s_jacket,Hoop stress in the structural jacket at the flange end,400.7,MPa,,420,derived,calculated,p_face/10*(D_c/2+t_hw_c+h_ch_c+t_close)/t_jacket,"p r / t, copper given no credit; alloy 718 at 350 K",MCC
+7 chamber and cooled wall,f_1T,First tangential tone of the chamber,4204.8,Hz,,,derived,calculated,1.8412*a_c/(pi*D_c/1000),"Bessel root, rigid walls","INJ,MCC"
+7 chamber and cooled wall,f_2T,Second tangential tone,6974.9,Hz,,,derived,calculated,3.0542*a_c/(pi*D_c/1000),as above,"INJ,MCC"
+7 chamber and cooled wall,f_1R,First radial tone,8750.5,Hz,,,derived,calculated,3.8317*a_c/(pi*D_c/1000),as above,"INJ,MCC"
+7 chamber and cooled wall,f_1L,First lengthwise tone,1713.8,Hz,,,derived,calculated,a_c/(2*(L_barrel+.5*(L_ct-L_barrel))/1000),Effective length: barrel and half the cone,"INJ,MCC"
+8 bell,k_bell,Bell length over a 15 degree cone,0.8,-,0.65,1,master,assumed,,Rao 80 % bell,NOZ
+8 bell,theta_n,Wall angle after the throat,34,deg,25,40,master,assumed,,Read from published bell charts for ratio 26; replaced by the characteristics solution,NOZ
+8 bell,theta_e,Wall angle at the lip,8.5,deg,5,14,master,assumed,,as above,NOZ
+8 bell,N_ch_bell,Channels in the bell,480,-,360,720,master,assumed,,Choice,NOZ
+8 bell,t_hw_bell,Hot wall of the bell at the copper joint,0.7,mm,0.5,1.2,master,assumed,,The bell is hottest there and the span is held to 2.2 mm (COMBUSTION 8.4),NOZ
+8 bell,t_bell_mid,Hot wall of the bell 150 mm below the joint,0.8,mm,0.6,1.3,master,assumed,,COMBUSTION 8.4,NOZ
+8 bell,t_bell_lip,Hot wall of the bell at the lip,1.1,mm,0.7,1.8,master,assumed,,"COMBUSTION 8.4: little flux there, so thickness is free",NOZ
+8 bell,w_bell_max,Widest bell channel,2.2,mm,1.5,4,master,assumed,,A web of 0.8 mm over 3.0 mm bends at 450 MPa and dishes on the first pressure; 2.2 mm brings it to 290 at the joint and 130 at the lip (COMBUSTION 8.4),NOZ
+8 bell,w_rib_bell,Thinnest bell rib,0.596899,mm,0.397933,0.994832,master,assumed,,Choice,NOZ
+8 bell,h_bell_top,Bell channel height at the joint,2.48708,mm,0.994832,2.9845,master,assumed,,COMBUSTION 8.4,NOZ
+8 bell,h_bell_bot,Bell channel height at the exit ring,2.68605,mm,0.994832,2.9845,master,assumed,,COMBUSTION 8.4,NOZ
+8 bell,ks_bell,Sand roughness of the bell channel,2.9845,um,0.497416,14.9225,master,assumed,,Milled,NOZ
+8 bell,k_625,Conductivity of alloy 625 at 800 K,22,W/(m K),15,26,master,assumed,,Handbook class value,NOZ
+8 bell,T_bell,"Hottest bell wall, gas side",932.1,K,,1050,derived,calculated,"wall('bell','Twg')",cooling.py,NOZ
+8 bell,D_joint,Hot wall diameter at the joint,291.3,mm,,,derived,calculated,2*sqrt(eps_j)*D_t/2,,"NOZ,MCC"
+8 bell,D_e,"Exit diameter, hot wall",561.4,mm,,,derived,calculated,D_t*sqrt(eps),,"NOZ,TPS"
+8 bell,A_e,Exit area,0.2475,m2,,,derived,calculated,A_t*eps,,NOZ
+8 bell,L_bell,Throat to exit,673.7,mm,,,derived,calculated,con('Ln'),k_bell (sqrt(eps)-1) Rt / tan 15,NOZ
+8 bell,sep_margin,Exit pressure over 0.4 of sea-level ambient,2.064,-,1.3,,derived,calculated,.8*p_e/(.4*1.01325),Summerfield rule with the lip at 0.8 of the one-dimensional pressure,NOZ
+8 bell,F_side,"Side load on the bell, design case",9.89691,kN,4.94845,19.7938,master,assumed,,2.4 % of thrust; no published value for this bell,"NOZ,GIM,MCC"
+9 main injector,n_rows,Rings of elements round the centre,8,-,6,10,master,assumed,,Choice,INJ
+9 main injector,n_pos,Element positions,217,-,,,derived,calculated,1+3*n_rows*(n_rows+1),1+6+12+...; the centre holds the torch,"INJ,IGN"
+9 main injector,n_el,Main elements,216,-,,,derived,calculated,n_pos-1,,INJ
+9 main injector,Cd_ox,Discharge coefficient of the ox post,0.716,-,0.6,0.95,master,assumed,,"Swirler and inlet restrictor in series, density of the dome (COMBUSTION 5.2)",INJ
+9 main injector,Cd_fu,Discharge coefficient of the fuel gap,0.8,-,0.6,0.95,master,assumed,,Choice,INJ
+9 main injector,f_film,Methane-rich gas through face pores and outer film holes,0.03,-,0,0.08,master,assumed,,Choice,"INJ,MCC"
+9 main injector,t_post,Wall of the ox post,0.746124,mm,0.497416,1.24354,master,assumed,,Choice,INJ
+9 main injector,L_recess,Recess of the post tip behind the face,1.49225,mm,0,7.46124,master,assumed,,0.3 of the bore: seven of the ten cooled millimetres of the plate bore then lie beside a full annulus. At 6 mm only four did (COMBUSTION 5.6),INJ
+9 main injector,t_lip,Lip of the post at its end,0.397933,mm,0.248708,0.596899,master,assumed,,"COMBUSTION 5.2: too thick, and a hot wake sits on it; too thin, and it burns",INJ
+9 main injector,L_taper,"Length over which the post thins to its lip, outside",1.98966,mm,0.994832,5.96899,master,assumed,,"The bore of the plate closes beside it, so the annulus keeps its area; ends at the lip plane",INJ
+9 main injector,d_post_i,Bore of the ox post,5.098,mm,3.48191,6.96382,derived,calculated,sqrt(4/pi*m_tO/n_el/(Cd_ox*sqrt(2*rho_O7*(p_O7-p_face)*1e5)))*1000,"Orifice equation, one element",INJ
+9 main injector,d_post_o,Outer diameter of the ox post,6.59,mm,,,derived,calculated,d_post_i+2*t_post,,INJ
+9 main injector,A_gap,"Fuel gap area of one element, held from the sleeve to the lip",9.997,mm2,,,derived,calculated,m_tF*(1-f_film)/n_el/(Cd_fu*sqrt(2*rho_F9*(p_F9-p_face)*1e5))*1e6,Orifice equation,INJ
+9 main injector,g_fuel,Fuel gap,0.4518,mm,0.29845,0.994832,derived,calculated,(sqrt(d_post_o**2+4/pi*A_gap)-d_post_o)/2,Annulus; concentric only while the post is held to a tenth of this,INJ
+9 main injector,d_sleeve,Bore of the fuel sleeve,7.494,mm,,,derived,calculated,d_post_o+2*g_fuel,,INJ
+9 main injector,d_lip_o,Outside of the post at the lip,5.894,mm,,,derived,calculated,d_post_i+2*t_lip,,INJ
+9 main injector,d_exit,Bore of the face plate at the lip and on to the flame,6.89,mm,,,derived,calculated,sqrt(d_lip_o**2+4/pi*A_gap),Keeps A_gap where the post has thinned. A straight bore would open the gap by two thirds and halve the shear,INJ
+9 main injector,g_exit,Fuel gap at the lip,0.4978,mm,0.29845,0.994832,derived,calculated,(d_exit-d_lip_o)/2,Annulus,INJ
+9 main injector,A_land,Face of the plate that one element must cool,68.08,mm2,,,derived,calculated,pi*((n_rows+.5)*s_pitch)**2/n_pos-pi/4*d_exit**2,Area of one place in the pattern less its own hole,INJ
+9 main injector,h_bore,Heat transfer in the outlet bore of the plate,94000,W/(m2 K),50000,130000,master,calculated,,"Turbulent annulus, 13,150 kg/m2s through a gap of 1 mm (COMBUSTION 5.6)",INJ
+9 main injector,q_face,Heat flux on the face plate,10,MW/m2,3,20,master,assumed,,"5 to 10 is a fair range for a gas-gas face, 20 a bad one; no measurement with hot methane-rich backing gas was found",INJ
+9 main injector,T_face_lo,Flame side of the face plate if the methane also washes the cup,893.9,K,,1050,derived,calculated,t_F9+q_face*1e6*A_land*1e-6/(h_bore*pi*d_sleeve*10e-6*tanh(sqrt(h_bore*pi*d_sleeve/1e3/(k_cu*A_land*1e-6))*.010)/(sqrt(h_bore*pi*d_sleeve/1e3/(k_cu*A_land*1e-6))*.010)),Fin sum over the 10 mm of plate bore,INJ
+9 main injector,T_face_hi,Flame side of the face plate with no credit for the cup,941.8,K,,1100,derived,calculated,t_F9+q_face*1e6*L_recess/1e3/k_cu+q_face*1e6*A_land*1e-6/(h_bore*pi*d_sleeve*(10-L_recess)*1e-6*tanh(sqrt(h_bore*pi*d_sleeve/1e3/(k_cu*A_land*1e-6))*(10-L_recess)/1e3)/(sqrt(h_bore*pi*d_sleeve/1e3/(k_cu*A_land*1e-6))*(10-L_recess)/1e3)),"Fin sum over the bore beside the annulus, plus conduction through the cup. With a cup of 6 mm it read 1,196 K",INJ
+9 main injector,n_tie,"Tie bolts that hold the face plate, through the lands between the sleeves",60,-,36,96,master,assumed,,They replace 60 nuts on the post tips: the tip leaves the plate bore no room for a nut (COMBUSTION 5.6),INJ
+9 main injector,db_tie,"Thread of a tie bolt, blind into a boss under the interpropellant plate",5,mm,2.48708,3.97933,master,assumed,,Choice,INJ
+9 main injector,d_tie,Shank of a tie bolt,3.48191,mm,2.48708,3.97933,master,assumed,,Choice: its own tone must clear the shedding of the cross flow,INJ
+9 main injector,F_plate,Push of the methane on the face plate,54.81,kN,,,derived,calculated,(p_F9-p_face)*1e5*pi/4*(D_c/1e3)**2/1e3,Injector drop on the whole plate,INJ
+9 main injector,s_tie,Stress in a tie bolt at the thread,64.4,MPa,,330,derived,calculated,F_plate*1e3/n_tie/As(db_tie),"Haynes 214 near 830 K; limit half of the yield in the maker data class, to be replaced by a creep figure",INJ
+9 main injector,f_tie,"First bending tone of a tie bolt, both ends fixed",14573.8,Hz,2400,,derived,calculated,22.37/(2*pi)*sqrt(180e9/8050)*d_tie/4e3/((z_ipp-12-12)/1e3)**2,Beam between boss and plate; above the first tangential tone and the shedding at 0.2 V/d,INJ
+9 main injector,cl_tie,Room between a tie bolt and the nearest sleeve,6.742,mm,0.397933,,derived,calculated,13.28-(d_sleeve+2.1)/2-d_tie/2,"places.py: the 60 places lie 13.29 mm or more from every element axis, and no point of the plate lies farther than 34 mm from a bolt",INJ
+9 main injector,s_pitch,Ring spacing,10.04,mm,8.45607,14.9225,derived,calculated,(D_c/2-d_sleeve/2-3)/n_rows,Outer row 3 mm clear of the wall,INJ
+9 main injector,v_ox,"Jet of oxygen-rich gas, ideal",161,m/s,,,derived,calculated,face(3),,INJ
+9 main injector,v_fu,"Jet of methane-rich gas, ideal",275.7,m/s,,,derived,calculated,face(4),,INJ
+9 main injector,VR_inj,"Velocity ratio, fuel over oxygen",1.713,-,,,derived,calculated,v_fu/v_ox,The lever for mixing between two gases,INJ
+9 main injector,J_inj,"Momentum flux ratio, fuel over oxygen",1,-,,,derived,calculated,rho_F9*v_fu**2/(rho_O7*v_ox**2),Equals dp_inj_F/dp_inj_O by definition,INJ
+9 main injector,f_post,"First bending tone of the post, foot fixed, tip guided",7804.7,Hz,,,derived,calculated,15.42/(2*pi)*sqrt(E_K500*1e9*pi/64*(d_post_o**4-d_post_i**4)*1e-12/(pi/4*(d_post_o**2-d_post_i**2)*1e-6*8440*((z_ipp-L_recess)/1000)**4)),Beam; gas mass left out,INJ
+9 main injector,h_fman,Clear height of the fuel manifold,41.71,mm,34.8191,,derived,calculated,z_ipp-14,"Above a 14 mm face plate, over the element field; 80 mm outside radius 205",INJ
+9 main injector,z_man_o,Floor of the fuel manifold outside the element field,15.9173,mm,6.96382,22.3837,master,assumed,,"Outside a radius of 205 mm the floor rises, so that the studs of the chamber flange find metal","INJ,MCC"
+9 main injector,w_race_F,Width of the flat inlet of the fuel manifold,130.1,mm,,164.147,derived,calculated,(pi/4*d_hot_F**2-pi/4*(z_ipp-z_man_o-8)**2)/(z_ipp-z_man_o-8)+(z_ipp-z_man_o-8),A round duct of 142 mm does not fit a manifold 80 mm high at its rim: the body turns it into a slot of equal area,INJ
+9 main injector,h_odome,Clear height of the ox dome,51.73,mm,44.7674,,derived,calculated,z_dome_top-t_lid-z_ipp-t_ipp,Between plate and plug of the lid. The first formula took a lid of 35 mm where the part is drawn at 55,INJ
+9 main injector,h_slot_O,Height of the flat inlet of the ox dome,42.2804,mm,29.845,54.7158,master,assumed,,Leaves metal above it for the studs of the lid,"INJ,DCT"
+9 main injector,w_race_O,Width of the flat inlet of the ox dome,161.3,mm,,164.147,derived,calculated,(pi/4*d_hot_O**2-pi/4*h_slot_O**2)/h_slot_O+h_slot_O,Slot of equal area; must stay narrower than the dome,INJ
+9 main injector,D_head,Seal diameter of the chamber flange,187.4,mm,,,derived,calculated,D_c+2*(t_hw_c+h_ch_c+1.5),Just outside the channels,"INJ,MCC"
+10 preburners,D_opb,Oxygen-rich preburner bore,114.406,mm,89.5349,149.225,master,assumed,,Choice,"OPB,OTP"
+10 preburners,L_opb,"Oxygen-rich preburner, injector to turbine inlet",84.5607,mm,59.6899,149.225,master,assumed,,Choice,"OPB,OTP"
+10 preburners,n_opb,Elements of the oxygen-rich preburner,84,-,40,140,master,assumed,,"60 flames in rings of 6, 8, 22 and 24, and 24 dilution posts. A ring of 18 would beat on the first bending tone of the blades, 18.1 per turn (TURBOPUMPS 6.6); the ring of 22 stands on radius 67.5",OPB
+10 preburners,D_fpb,Methane-rich preburner bore,99.4832,mm,79.5866,129.328,master,assumed,,Choice,"FPB,FTP"
+10 preburners,L_fpb,"Methane-rich preburner, injector to turbine inlet",94.509,mm,69.6382,159.173,master,assumed,,Choice,"FPB,FTP"
+10 preburners,n_fpb,Elements of the methane-rich preburner,96,-,40,140,master,assumed,,Choice,FPB
+10 preburners,v_opb,Mean gas speed in the oxygen-rich preburner,29.66,m/s,,80,derived,calculated,m_tO/rho_O5/(pi/4*(D_opb/1000)**2),Continuity,OPB
+10 preburners,v_fpb,Mean gas speed in the methane-rich preburner,31.79,m/s,,80,derived,calculated,m_tF/rho_F7/(pi/4*(D_fpb/1000)**2),Continuity,FPB
+10 preburners,tau_opb,Stay time in the oxygen-rich preburner,2.851,ms,2,,derived,calculated,L_opb/v_opb,Length over speed,OPB
+10 preburners,tau_fpb,Stay time in the methane-rich preburner,2.973,ms,2,,derived,calculated,L_fpb/v_fpb,Length over speed,FPB
+10 preburners,f1T_opb,"First tangential tone, oxygen-rich preburner",2971.3,Hz,,,derived,calculated,1.8412*a_O5/(pi*D_opb/1000),Bessel root,"OPB,OTP"
+10 preburners,f1T_fpb,"First tangential tone, methane-rich preburner",5160.0,Hz,,,derived,calculated,1.8412*a_F7/(pi*D_fpb/1000),Bessel root,"FPB,FTP"
+10 preburners,t_opb_wall,Least wall of the oxygen-rich preburner shell,13.72,mm,3.97933,14.9225,derived,calculated,p_O4/10*D_opb/2/(Sa_K500_hot-.6*p_O4/10),"Thick shell, p r/(S - 0.6 p), injector-end pressure","OPB,OTP"
+10 preburners,t_fpb_wall,Least wall of the methane-rich preburner shell,7.418,mm,2.48708,12.4354,derived,calculated,p_F6/10*D_fpb/2/(Sa_718_hot-.6*p_F6/10),as above,"FPB,FTP"
+11 oxygen turbopump,N_O,Oxygen shaft speed,44228.6,rpm,36187,48249.4,master,assumed,,"Choice by suction, not by turbine: 27,000 rpm of the parent asks for a suction specific speed near 13","OTP,INS"
+11 oxygen turbopump,om_O,Angular speed,4631.6,rad/s,,,derived,calculated,N_O*pi/30,,OTP
+11 oxygen turbopump,Q_O,Volume flow through the inducer,0.08671,m3/s,,,derived,calculated,m_pump_O*(1+f_rec_O)/rho_O1,,OTP
+11 oxygen turbopump,gH_O,Isentropic head,63.55,kJ/kg,,,derived,calculated,"st('O2','wis')","Enthalpy at constant entropy, 90 K to discharge pressure",OTP
+11 oxygen turbopump,Oms_O,Specific speed,0.3407,-,0.25,0.8,derived,calculated,om_O*sqrt(Q_O)/(gH_O*1e3)**.75,"omega sqrt(Q)/(gH)^0.75, no units",OTP
+11 oxygen turbopump,NPSP_O,Suction pressure above vapour pressure at the inducer,6.525,bar,3,,derived,calculated,p_O1-psO(T_O1)-dp_in_O,Inlet total less vapour pressure less duct loss,"OTP,DCT"
+11 oxygen turbopump,dp_in_O,Loss of the oxygen inlet duct,0.46,bar,0.1,1,master,assumed,,"1.37 velocity heads: friction, two elbows, three joints, strainer (DUCTS 3.2)","DCT,OTP"
+11 oxygen turbopump,Omss_O,Suction specific speed,11.67,-,,12,derived,calculated,om_O*sqrt(Q_O)/(NPSP_O*1e5/rho_O1)**.75,Flying inducers without boost pump go to 10 to 13; no thermal help counted,OTP
+11 oxygen turbopump,phi_ind_O,Inducer flow coefficient at the tip,0.1,-,0.06,0.16,master,assumed,,Brumfield optimum for this suction speed is near 0.1,OTP
+11 oxygen turbopump,nu_ind_O,Inducer hub to tip ratio at the inlet,0.3,-,0.2,0.45,master,assumed,,Choice,OTP
+11 oxygen turbopump,D_ind_O,Inducer tip diameter,80.61,mm,,,derived,calculated,1000*(8*Q_O/(pi*phi_ind_O*om_O*(1-nu_ind_O**2)))**(1/3),Continuity,OTP
+11 oxygen turbopump,u_ind_O,Inducer tip speed,186.7,m/s,,250,derived,calculated,om_O*D_ind_O/2000,,OTP
+11 oxygen turbopump,K_ind_O,Blade cavitation number needed,0.02255,-,0.015,,derived,calculated,(2*NPSP_O*1e5/rho_O1/u_ind_O**2-phi_ind_O**2)/(1+phi_ind_O**2),Lowest useful value is about 2 phi2/(1-2 phi2) = 0.020 (Brumfield),OTP
+11 oxygen turbopump,n_ind_O,Inducer blades,3,-,2,4,master,assumed,,Choice,OTP
+11 oxygen turbopump,psi_O,Impeller head coefficient gH/u2^2,0.53,-,0.45,0.62,master,assumed,,"Choice for this specific speed, 6+6 blades",OTP
+11 oxygen turbopump,u2_O,Impeller tip speed,346.3,m/s,,340,derived,calculated,sqrt(gH_O*1e3/psi_O),,OTP
+11 oxygen turbopump,D2_O,Impeller diameter,149.5,mm,,,derived,calculated,2000*u2_O/om_O,,OTP
+11 oxygen turbopump,n_imp_O,"Impeller blades, full plus splitter",6,-,5,8,master,assumed,,Six full and six splitters,OTP
+11 oxygen turbopump,n_dif_O,"Diffuser vanes, oxygen",15,-,7,17,master,assumed,,"A side force turns round when k times the vane count equals n times the 12 blades plus or minus 1; 11 and 13 do that, 15 does not (TURBOPUMPS 3.3)",OTP
+11 oxygen turbopump,b2_O,Impeller exit width,4.096,mm,3.97933,14.9225,derived,calculated,1000*Q_O*rho_O1/rho_O2/(pi*D2_O/1000*.90*.14*u2_O),"Exit flow coefficient 0.14, blockage 0.90",OTP
+11 oxygen turbopump,d_vol_O,Volute throat bore,47.57,mm,,,derived,calculated,1000*sqrt(4/pi*m_pump_O/rho_O2/45),45 m/s at the throat,OTP
+11 oxygen turbopump,D_ring_O,Impeller front wear ring diameter,89.48,mm,,,derived,calculated,1.11*D_ind_O,Just outside the eye,OTP
+11 oxygen turbopump,L_ring_O,Front damper ring length,32.332,mm,7.46124,32.332,master,assumed,,Under both side loads together the ring moves 89 um in a running gap of at least 120. At 55 mm it moved 129 and touched (TURBOPUMPS 6.4),OTP
+11 oxygen turbopump,c_ring_O,"Front damper ring radial gap, running at speed",0.0746124,mm,0.0497416,0.149225,master,assumed,,"SSME preburner pump runs 0.10 to 0.15 mm, https://ntrs.nasa.gov/citations/19850018583 Table 1",OTP
+11 oxygen turbopump,c0_ring_O,"Front damper ring radial gap at rest, as drawn and measured, oxygen",0.149225,mm,0.0994832,0.248708,master,calculated,,The land grows 0.15 mm more than the running gap allows at speed; a drawing that shows 0.15 at rest shows a pump that seizes (TURBOPUMPS 6.2),OTP
+11 oxygen turbopump,Ck_ring,"Direct stiffness coefficient of the oxygen damper ring, K c/(dp L D)",0.043,-,0.03,0.24,master,assumed,,"Bulk-flow solution for a rough bore of 65 mm, pattern 60 um, 92 MN/m (turbopumps.py T6), a method that meets four published seals of https://ntrs.nasa.gov/citations/19850018583 within 16 %. With 55 mm the same sum gave 109 MN/m and 0.060: the mass of liquid in a longer ring takes stiffness away. That report gives 0.09 to 0.24 for shorter rings","OTP,FTP"
+11 oxygen turbopump,Ck_ring_F,"Direct stiffness coefficient of the methane damper rings, K c/(dp L D)",0.081,-,0.03,0.24,master,assumed,,"As Ck_ring, 74 MN/m for 44 mm",FTP
+11 oxygen turbopump,x_dp_ring,Share of the pump rise that stands across the front ring,0.5,-,0.4,0.65,master,assumed,,255 to 282 bar from the impeller triangles and side-room swirl (TURBOPUMPS 6.2); the first draft had 0.6,"OTP,FTP"
+11 oxygen turbopump,Cd_ring,Flow coefficient of a long rough damper ring,0.2,-,0.12,0.45,master,assumed,,Backed out from the bulk-flow leaks of 4.0 and 1.4 kg/s (TURBOPUMPS 6.2); the first draft had 0.35,"OTP,FTP"
+11 oxygen turbopump,k_seal_O,Direct stiffness of the oxygen damper ring,62.61,MN/m,29.845,,derived,calculated,Ck_ring*x_dp_ring*(p_O2-p_O1)*1e5*L_ring_O*D_ring_O/1e6/(c_ring_O/1e3)/1e6,"Black and Childs form. A design target of 175 MN/m is published for the pump-end hydrostatic bearing of the SSME oxygen pump, https://ntrs.nasa.gov/citations/19940029690; ours needs less because it also damps",OTP
+11 oxygen turbopump,leak_wear_O,Leak through the front damper ring,1.249,kg/s,,,derived,calculated,Cd_ring*pi*D_ring_O*c_ring_O*1e-6*sqrt(2*rho_O2*x_dp_ring*(p_O2-p_O1)*1e5),Orifice with Cd_ring; compare f_rec_O,OTP
+11 oxygen turbopump,m_bush_O,"Cold oxygen through the damper bush, both ways",1.03918,kg/s,0.494845,1.73196,master,calculated,,"2.2 to the bearings, 2.0 toward the hot end, where it keeps steam out (TURBOPUMPS 6.3)",OTP
+11 oxygen turbopump,k_sup_O,"Radial stiffness of each ball bearing in its spring carrier, oxygen shaft",19.8966,MN/m,9.94832,99.4832,master,assumed,,Soft on purpose: halves the ball load; the damper ring and bush do the work (TURBOPUMPS 6.4),OTP
+11 oxygen turbopump,d_shaft_O,Oxygen shaft diameter between bearings,35.814,mm,29.845,42.2804,master,assumed,,Between the two bearing seats of 71 and 73 mm (TURBOPUMPS 5),OTP
+11 oxygen turbopump,d_hs_O,"Seal sleeve under the damper bush and hot labyrinth, oxygen",41.7829,mm,35.814,47.7519,master,assumed,,"The circle on which exhaust pressure pushes the shaft; largest seat before the wheel flange of 104 mm (TURBOPUMPS 4, 5)",OTP
+11 oxygen turbopump,d_bore_O,Bore for the tie bolt,14.9225,mm,0,16.9121,master,assumed,,Tie bolt M28 x 1.5; the middle of a round bar carries almost no torque (TURBOPUMPS 5),OTP
+11 oxygen turbopump,d_tb_O,"Tie bolt thread, oxygen shaft, pitch 1.5",13.9276,mm,8.95349,15.9173,master,assumed,,"K-500, drawn to 0.65 of 641 MPa",OTP
+11 oxygen turbopump,F_tb_O,Preload of the oxygen tie bolt,51.3,kN,,,derived,calculated,.65*641*pi/4*(d_tb_O-1.407)**2/1e3,Stress area of an ISO thread of pitch 1.5,OTP
+11 oxygen turbopump,cf_wheel_O,"Preload over parting force, face teeth of the oxygen wheel, no gas push counted",2.285,-,1.4,,derived,calculated,F_tb_O/(T_O/45.5e-3*tan(30)/1e3),"Teeth 104 over 78 mm, flank 30 degrees, dry",OTP
+11 oxygen turbopump,cf_imp_O,"Preload over parting force, face teeth of the oxygen impeller, no gas push counted",2.031,-,1.4,,derived,calculated,F_tb_O/(T_O/25.5e-3*tan(20)/1e3),"Teeth 70 over 32 mm, flank 20 degrees, dry. M26 held 1.30",OTP
+11 oxygen turbopump,T_O,Shaft torque,1769.5,N m,,,derived,calculated,P_O*1e6/om_O,,OTP
+11 oxygen turbopump,tau_shaft_O,Shaft shear stress,202.3,MPa,,200,derived,calculated,16*T_O*d_shaft_O/1e3/(pi*((d_shaft_O/1e3)**4-(d_bore_O/1e3)**4))/1e6,Torsion of a hollow shaft; aged K-500 yields in shear near 400 MPa cold,OTP
+11 oxygen turbopump,R_imp,Share of the impeller pressure rise that is static at its rim,0.67,-,0.6,0.85,master,assumed,,"Rim pressure of 387 bar from the velocity triangles (turbopumps.py T2); SP-8109 allows 0.62 to 0.80, https://ntrs.nasa.gov/citations/19740020848","OTP,FTP"
+11 oxygen turbopump,k_sw,Swirl of the liquid beside the impeller over shaft speed,0.5,-,0.3,0.6,master,assumed,,Turbulent core between a turning and a standing wall; swirl brakes lower it,"OTP,FTP"
+11 oxygen turbopump,psi_ind_O,"Inducer head coefficient gH/u2, oxygen",0.15,-,0.08,0.25,master,assumed,,"Choice for a 3-blade inducer at this flow coefficient; NASA SP-8052, https://ntrs.nasa.gov/citations/19710025474",OTP
+11 oxygen turbopump,D_bp_O,High pressure land of the oxygen balance piston,122.862,mm,106.944,124.354,master,assumed,,"6 mm inside the impeller rim; follows the rim, which grew with the pump pressure",OTP
+11 oxygen turbopump,D_bpi_O,Low pressure land of the oxygen balance piston,94.509,mm,59.6899,109.432,master,assumed,,"Choice, see x_bp_O",OTP
+11 oxygen turbopump,D_dome_O,Labyrinth between centre dome and oxygen-rich wheel,93.5142,mm,59.6899,94.509,master,assumed,,Moves the rest point of the piston from 0.28 to 0.35: inside it the wheel has holes and sees exhaust pressure on both faces,"OTP,OPB"
+11 oxygen turbopump,g_bp_O,"Axial gap at the high pressure land in the middle position, oxygen",0.0397933,mm,0.0248708,0.0746124,master,assumed,,Choice; gap range in joints.csv J-A26,OTP
+11 oxygen turbopump,p_ind_O,"Pressure behind the inducer, oxygen",67.73,bar,,,derived,calculated,p_O1+rho_O1*psi_ind_O*u_ind_O**2/1e5,Head times density,OTP
+11 oxygen turbopump,p_rim_O,"Static pressure at the impeller rim, oxygen",530.9,bar,,,derived,calculated,p_ind_O+R_imp*(p_O2-p_ind_O),,OTP
+11 oxygen turbopump,Fax_p_O,"Axial force on the front of inducer and impeller, away from the inlet, oxygen",261.9,kN,,,derived,calculated,(p_O1*pi/4*(D_ind_O)**2+p_ind_O*(pi/4*(D_ring_O)**2-pi/4*(D_ind_O)**2)+(p_rim_O-.5*rho_O2*(k_sw*om_O)**2*((D2_O/2e3)**2-((D_ring_O)**2+(D_bp_O)**2)/8e6)/1e5)*(pi/4*(D_bp_O)**2-pi/4*(D_ring_O)**2))*1e-4+m_pump_O*(1+f_rec_O)*phi_ind_O*u_ind_O/1e3,"Pressure times area ring by ring, plus inlet momentum",OTP
+11 oxygen turbopump,Fax_t_O,"Axial force of the turbine end, toward the inlet, oxygen",155.6,kN,,,derived,calculated,((p_O5-p_O6)/2*(2*pi*r_m_O*h_bl_O+pi/4*(2*r_hub_t_O)**2-pi/4*(D_dome_O)**2)+p_O6*pi/4*(d_hs_O)**2)*1e-4,"Half the turbine pressure drop on blades and rim, exhaust pressure on the shaft section",OTP
+11 oxygen turbopump,Fax_t_O_plain,"Axial force of the turbine end, toward the inlet, oxygen, without balance holes in the wheel",254.4,kN,,,derived,calculated,((p_O5-p_O6)/2*(2*pi*r_m_O*h_bl_O+pi/4*(2*r_hub_t_O)**2)+p_O6*pi/4*(d_hs_O)**2)*1e-4,Shows why the holes are there,OTP
+11 oxygen turbopump,p_land_O,"Pressure before the high pressure land, oxygen",473.4,bar,,,derived,calculated,(p_rim_O-.5*rho_O2*(k_sw*om_O)**2*((D2_O/2e3)**2-((D_bp_O)**2+(D_bp_O)**2)/8e6)/1e5),Rim pressure less swirl,OTP
+11 oxygen turbopump,pc_bp_O,Balance chamber pressure that holds the oxygen rotor,140.7,bar,,,derived,calculated,(Fax_p_O-Fax_t_O-p_ind_O*(pi/4*(D_bpi_O)**2-pi/4*(d_hs_O)**2)*1e-4)/((pi/4*(D_bp_O)**2-pi/4*(D_bpi_O)**2)*1e-4),Sum of axial forces set to zero; the chamber drains to the impeller inlet,OTP
+11 oxygen turbopump,x_bp_O,"Place of the balance piston pressure between drain and land, oxygen",0.1799,-,0.2,0.7,derived,calculated,(pc_bp_O-p_ind_O)/(p_land_O-p_ind_O),"0 means a rub at one land, 1 at the other",OTP
+11 oxygen turbopump,Fcap_O,Force range of the oxygen balance piston,196.4,kN,,,derived,calculated,(p_land_O-p_ind_O)*(pi/4*(D_bp_O)**2-pi/4*(D_bpi_O)**2)*1e-4,,OTP
+11 oxygen turbopump,leak_bp_O,Leak through the oxygen balance piston,2.582,kg/s,,,derived,calculated,.6*pi*D_bp_O*g_bp_O*1e-6*sqrt(2*rho_O2*(p_land_O-pc_bp_O)*1e5),"Orifice, coefficient 0.6",OTP
+11 oxygen turbopump,rec_left_O,Recirculated oxygen not yet spent,-0.1525,kg/s,0.123711,,derived,calculated,f_rec_O*m_pump_O-leak_wear_O-leak_bp_O-m_bush_O,"f_rec_O must cover ring, piston and bush and leave this much",OTP
+11 oxygen turbopump,d_brg_O,"Bore of the pump-end ball bearings, oxygen",35.3165,mm,27.3579,39.7933,master,assumed,,One-way shaft: every seat larger than the one before it toward the hot end (TURBOPUMPS 5),OTP
+11 oxygen turbopump,d_brgT_O,"Bore of the turbine-end ball bearings, oxygen",36.3114,mm,28.8501,40.7881,master,assumed,,As d_brg_O; shoulder on the hot side,OTP
+11 oxygen turbopump,DN_O,"Bearing bore times speed, oxygen, turbine end",1.606,1e6 mm rpm,,1.7,derived,calculated,d_brgT_O*N_O/1e6,"1.5 million was the design ceiling of the 1970s, https://ntrs.nasa.gov/citations/19750012398; the SSME oxygen pump ran 57 mm at 1.7 million with silicon nitride balls, https://ntrs.nasa.gov/citations/20100023061; silicon nitride balls ran at 1.7, https://ntrs.nasa.gov/citations/20100023061",OTP
+11 oxygen turbopump,sh_K500,Shrinkage of Monel K-500 from 293 K to 90 K,0.233,%,0.2,0.27,master,published,,"Integrated from the maker's mean expansion, 11.2 to 13.0 um/m K below zero, https://www.specialmetals.com/documents/technical-bulletins/monel-alloy-k-500.pdf table 3",OTP
+11 oxygen turbopump,sh_ring,Shrinkage of the bearing steel from 293 K to 90 K,0.17,%,0.14,0.2,master,assumed,,Martensitic steel; no public value for X30CrMoN15-1 found,"OTP,FTP"
+11 oxygen turbopump,loss_fit_O,"Grip lost by the inner rings when cold and at speed, oxygen shaft",33.18,um,,,derived,calculated,d_brgT_O*10*(sh_K500-sh_ring)+2e6*om_O**2*(7700*(.55*d_brgT_O/1000)**3/2.1e11-.175*8440*(d_brgT_O/2000)**3/(E_K500*1e9)),Shrinkage difference plus ring growth rho w2 r3/E less growth of the shaft; the parent left this out,OTP
+11 oxygen turbopump,fit_brg_O,"Least interference of the inner rings as fitted, on diameter, oxygen shaft",36.8088,um,9.94832,47.2545,master,assumed,,"Must stay above loss_fit_O at the larger, turbine-end seat; 65 um held only the old 65 mm bore",OTP
+11 oxygen turbopump,fit_left_O,"Least grip left cold and at speed, oxygen shaft",3.633,um,2.48708,,derived,calculated,fit_brg_O-loss_fit_O,Difference,OTP
+11 oxygen turbopump,s_ring_O,"Hoop stress of the inner ring as fitted, tightest case, oxygen shaft",325,MPa,,340,derived,calculated,2.1e5*(fit_brg_O+25)/1e3/(1.1*d_brgT_O),"E strain, 25 um of tolerance added",OTP
+11 oxygen turbopump,C0_O,Spouting speed of the oxygen-rich turbine,486.2,m/s,,,derived,calculated,"sqrt(2*st('O6','wis')*1e3)",,OTP
+11 oxygen turbopump,uC0_O,"Blade speed over spouting speed, oxygen-rich turbine",0.62,-,0.45,0.72,master,assumed,,"One stage, half reaction",OTP
+11 oxygen turbopump,r_m_O,"Mean blade radius, oxygen-rich turbine",65.08,mm,,,derived,calculated,1000*uC0_O*C0_O/om_O,,OTP
+11 oxygen turbopump,phi_t_O,"Axial speed over blade speed at the exit, oxygen-rich turbine",0.45,-,0.3,0.7,master,assumed,,Choice,OTP
+11 oxygen turbopump,h_bl_O,"Blade height, oxygen-rich turbine",8.951,mm,5.96899,22.3837,derived,calculated,1000*m_tO/rho_O6/(phi_t_O*uC0_O*C0_O*2*pi*r_m_O/1000),Continuity at the exit,OTP
+11 oxygen turbopump,r_tip_O,"Blade tip radius, oxygen-rich turbine",69.55,mm,,,derived,calculated,r_m_O+h_bl_O/2,,OTP
+11 oxygen turbopump,r_hub_t_O,"Blade root radius, oxygen-rich turbine",60.6,mm,,,derived,calculated,r_m_O-h_bl_O/2,,OTP
+11 oxygen turbopump,psi_t_O,"Stage loading dh/u^2, oxygen-rich turbine",1.015,-,0.7,1.8,derived,calculated,"st('O6','w')*1e3/(uC0_O*C0_O)**2",,OTP
+11 oxygen turbopump,n_v_O,"Vanes, oxygen-rich turbine",37,-,19,47,master,assumed,,"With 29 blades: pressure pattern of eight lobes, no wheel mode near it (TURBOPUMPS 6.6)",OTP
+11 oxygen turbopump,n_b_O,"Blades, oxygen-rich turbine",29,-,23,71,master,assumed,,"43 blades bend beyond yield at the root; 29 thicker ones, leaned 1.5 mm, see 426 MPa (TURBOPUMPS 7.2). Eight lobes with 37 vanes",OTP
+11 oxygen turbopump,f_vp_O,Vane passing frequency seen by the blades,27274.3,Hz,,,derived,calculated,n_v_O*N_O/60,No blade tone within 10 % at any speed held for long,OTP
+11 oxygen turbopump,tip_O,"Tip gap of the oxygen-rich turbine, running",0.273579,mm,0.174096,0.447674,master,assumed,,"Two per cent of the blade: wider than aerodynamics wants, because a rub here can light the metal; RD-170 papers state the same choice",OTP
+11 oxygen turbopump,s_bl_O,"Root pull stress of the blade, straight",105.5,MPa,,330,derived,calculated,8440*om_O**2*pi*(r_tip_O**2-r_hub_t_O**2)*1e-6/(2*pi)/1e6,rho omega^2 A/(2 pi); taper takes about a third off,OTP
+11 oxygen turbopump,s_disc_O,Mean hoop stress of the oxygen-rich disc,289.2,MPa,,430,derived,calculated,8440*om_O**2*(r_hub_t_O**3-(d_bore_O/2)**3)/(3*(r_hub_t_O-d_bore_O/2))*1e-6/1e6+s_bl_O*.35,"rho w2 (b3-a3)/(3(b-a)) of a ring with its bore, plus a blade share; the first draft forgot the bore. https://www.specialmetals.com/documents/technical-bulletins/monel-alloy-k-500.pdf p. 7 Fig. 9: aged bar yields at 93 ksi (640 MPa) at 600 K",OTP
+11 oxygen turbopump,kg_ind_O,Mass of the oxygen inducer,0.553824,kg,0.246144,1.10765,master,assumed,,Until its solid exists,OTP
+11 oxygen turbopump,kg_imp_O,Mass of the oxygen impeller,1.59994,kg,0.861504,2.46144,master,assumed,,Until its solid exists,OTP
+11 oxygen turbopump,kg_disc_O,Mass of the oxygen-rich turbine wheel,1.59994,kg,0.738432,2.46144,master,assumed,,Until its solid exists,OTP
+11 oxygen turbopump,b_hub_O,Impeller hub length,29.845,mm,19.8966,44.7674,master,assumed,,Choice,OTP
+11 oxygen turbopump,d_hub_ind_O,Shaft under the inducer,23.58,mm,,,derived,calculated,nu_ind_O*D_ind_O-.6,At the inlet end; must stay inside the inducer hub,OTP
+11 oxygen turbopump,z_in_O,Oxygen pump inlet flange,-164.147,mm,-208.915,-139.276,master,assumed,,Choice,"OTP,DCT"
+11 oxygen turbopump,z_ind_O_LE,"Inducer nose, oxygen",-124.354,mm,-159.173,-99.4832,master,assumed,,Choice; 5 mm further out since the damper ring grew to 65 mm,OTP
+11 oxygen turbopump,z_ind_O_TE,"Inducer tail, oxygen",-89.5349,mm,-124.354,-74.6124,master,assumed,,"Choice; clear of the damper ring, which begins at -178",OTP
+11 oxygen turbopump,z_imp_O,"Impeller centre, oxygen",-57.2028,mm,-89.5349,-29.845,master,assumed,,Choice,"OTP,VLV,DCT"
+11 oxygen turbopump,z_brg_O_PE,"Pump-end bearing pair, centre",-22.3837,mm,-44.7674,0,master,assumed,,Choice,OTP
+11 oxygen turbopump,z_brg_O_TE,"Turbine-end bearing pair, centre",54.7158,mm,39.7933,79.5866,master,assumed,,"Room for damper bush, labyrinth and flange behind it (TURBOPUMPS 2)",OTP
+11 oxygen turbopump,z_disc_O,"Oxygen-rich turbine wheel, centre",111.919,mm,94.509,129.328,master,assumed,,Choice,OTP
+11 oxygen turbopump,z_tin_O,"Joint of preburner and turbine housing, oxygen side",149.225,mm,134.302,169.121,master,assumed,,Choice: above the vane ring,"OTP,OPB"
+11 oxygen turbopump,z_opb_inj,Face of the oxygen-rich preburner injector,233.8,mm,,,derived,calculated,z_tin_O+L_opb,,OPB
+11 oxygen turbopump,nc1_O,"First critical speed without damping, screening only",19825.0,rpm,,,derived,calculated,"crit('O',1)","rotor.py. Not a pass mark: the damping of ring and bush is above critical, so the pass mark is the log decrement ld_",OTP
+11 oxygen turbopump,nc2_O,"Second critical speed without damping, screening only",49157.9,rpm,,,derived,calculated,"crit('O',2)","rotor.py; as nc1. Predictions of this kind miss by 5 to 20 %, at worst 50 %, https://ntrs.nasa.gov/citations/19740006328 section 2.2.2.3",OTP
+11 oxygen turbopump,ld_O,"Log decrement of the wheel mode at full speed, oxygen",4.097,-,0.2,,verdict,calculated,,"verdicts.py runs turbopumps.py T8 on this table. Without the bush the mode is unstable, -0.28 to -0.29. Pass mark 0.2 until the ring model has met a published seal test, then 0.1",OTP
+11 oxygen turbopump,ld2_O,"Log decrement of the wheel mode at full speed, oxygen, with every running gap doubled by wear",1.828,-,0.1,,verdict,calculated,,verdicts.py runs turbopumps.py T8 on this table,OTP
+11 oxygen turbopump,x_ring_O,"Movement of the oxygen damper ring under both side loads, 27 kN on the inducer and 8 on the impeller",0.08974,mm,,,verdict,calculated,,verdicts.py runs turbopumps.py T8 on this table,OTP
+11 oxygen turbopump,cmin_ring_O,Least running gap of that ring,0.0596899,mm,0.0397933,0.0994832,master,assumed,,J-A11,OTP
+11 oxygen turbopump,cl_ring_O,What is left of the least gap,-0.03005,mm,0.00994832,,derived,calculated,cmin_ring_O-x_ring_O,Must stay open when the inducer cavitates,OTP
+11 oxygen turbopump,x_brg_O,Movement of the pump-end bearings under the same loads,0.05788,mm,,,verdict,calculated,,verdicts.py runs turbopumps.py T8 on this table,OTP
+11 oxygen turbopump,cmin_brg_O,Least gap of the bearing stop,0.0397933,mm,0.0248708,0.0746124,master,assumed,,J-A10; 0.06 was used up,OTP
+11 oxygen turbopump,cl_brg_O,What is left of the stop gap,-0.01809,mm,0.00746124,,derived,calculated,cmin_brg_O-x_brg_O,as cl_ring_O,OTP
+11 oxygen turbopump,f_bl_O,First bending tone of the oxygen turbine blade at speed,6622.9,Hz,,,verdict,calculated,,"verdicts.py runs the stage of turbopumps.py T4 on this table; a beam with 20 % taken off for the soft root, good to 15 %","OTP,OPB"
+11 oxygen turbopump,npt_bl_O,"First bending tone of the oxygen turbine blade in beats per turn: no ring of flames, posts, vanes or struts may repeat within 15 % of it",8.985,-,,,derived,calculated,f_bl_O/(N_O/60),build_tables.py compares it with every repeated count,"OTP,OPB"
+11 oxygen turbopump,ncm_O,"Distance of running speed from the nearest critical, oxygen, without damping, screening only",0.1115,-,,,derived,calculated,"min(abs(nc1_O/N_O-1),abs(nc2_O/N_O-1))",No pass mark: see ld_O. A sum without damping puts a critical next to the running speed; the damped mode there dies out within a turn,OTP
+12 methane turbopump,N_F,Methane shaft speed,64332.5,rpm,52270.1,72374,master,assumed,,Choice: bearing speed and disc stress; suction leaves room,"FTP,INS"
+12 methane turbopump,om_F,Angular speed,6736.9,rad/s,,,derived,calculated,N_F*pi/30,,FTP
+12 methane turbopump,Q_F,Volume flow through the inducer,0.06746,m3/s,,,derived,calculated,m_pump_F*(1+f_rec_F)/rho_F1,,FTP
+12 methane turbopump,gH_F,"Isentropic head, both stages",234.1,kJ/kg,,,derived,calculated,"st('F2','wis')",,FTP
+12 methane turbopump,Oms_F,Specific speed of one stage,0.2765,-,0.25,0.8,derived,calculated,om_F*sqrt(Q_F)/(gH_F*1e3/2)**.75,,FTP
+12 methane turbopump,NPSP_F,Suction pressure above vapour pressure at the inducer,4.704,bar,2,,derived,calculated,p_F1-psF(T_F1)-dp_in_F,,"FTP,DCT"
+12 methane turbopump,dp_in_F,Loss of the methane inlet duct,0.28,bar,0.05,0.8,master,assumed,,1.07 velocity heads (DUCTS 3.2),"DCT,FTP"
+12 methane turbopump,Omss_F,Suction specific speed,9.082,-,,12,derived,calculated,om_F*sqrt(Q_F)/(NPSP_F*1e5/rho_F1)**.75,,FTP
+12 methane turbopump,phi_ind_F,Inducer flow coefficient at the tip,0.1,-,0.06,0.16,master,assumed,,Choice,FTP
+12 methane turbopump,nu_ind_F,Inducer hub to tip ratio at the inlet,0.35,-,0.25,0.5,master,assumed,,Choice,FTP
+12 methane turbopump,D_ind_F,Inducer tip diameter,66.23,mm,,,derived,calculated,1000*(8*Q_F/(pi*phi_ind_F*om_F*(1-nu_ind_F**2)))**(1/3),Continuity,FTP
+12 methane turbopump,n_ind_F,Inducer blades,3,-,2,4,master,assumed,,Choice,FTP
+12 methane turbopump,psi_F,Impeller head coefficient gH/u2^2 of one stage,0.545,-,0.45,0.62,master,assumed,,Choice,FTP
+12 methane turbopump,u2_F,Impeller tip speed,463.4,m/s,,550,derived,calculated,sqrt(gH_F*1e3/2/psi_F),,FTP
+12 methane turbopump,D2_F,"Impeller diameter, both stages",137.6,mm,,,derived,calculated,2000*u2_F/om_F,,FTP
+12 methane turbopump,n_imp_F,"Impeller blades, full plus splitter",6,-,5,8,master,assumed,,Six full and six splitters,FTP
+12 methane turbopump,n_dif_F,"Diffuser vanes, methane",15,-,7,19,master,assumed,,"A side force turns round when k times the vane count equals n times the 12 blades plus or minus 1; 11 and 13 do that, 15 does not (TURBOPUMPS 3.3)",FTP
+12 methane turbopump,b2_F,"Impeller exit width, second stage",2.742,mm,2.48708,9.94832,derived,calculated,1000*Q_F*rho_F1/rho_F2/(pi*D2_F/1000*.90*.13*u2_F),"Exit flow coefficient 0.13, blockage 0.90",FTP
+12 methane turbopump,d_vol_F,Volute throat bore,37.03,mm,,,derived,calculated,1000*sqrt(4/pi*m_pump_F/rho_F2/55),55 m/s at the throat,FTP
+12 methane turbopump,D_ring_F,Impeller front wear ring diameter,74.18,mm,,,derived,calculated,1.12*D_ind_F,,FTP
+12 methane turbopump,L_ring_F,"Front damper ring length, second methane stage",21.8863,mm,7.46124,27.3579,master,assumed,,Choice,FTP
+12 methane turbopump,L_ring1_F,"Front damper ring length, first methane stage, which carries the inducer",27.3579,mm,7.46124,32.332,master,assumed,,As L_ring_O,FTP
+12 methane turbopump,c_ring_F,"Front damper ring radial gap, running at speed",0.0596899,mm,0.0397933,0.124354,master,assumed,,Choice,FTP
+12 methane turbopump,c0_ring_F,"Front damper ring radial gap at rest, as drawn and measured, methane",0.159173,mm,0.0994832,0.248708,master,calculated,,As c0_ring_O; cold closes another 0.04,FTP
+12 methane turbopump,k_seal_F,Direct stiffness of each methane damper ring,57.38,MN/m,22.3837,,derived,calculated,Ck_ring_F*x_dp_ring*(p_F2-p_F1)/2*1e5*L_ring_F*D_ring_F/1e6/(c_ring_F/1e3)/1e6,As k_seal_O,FTP
+12 methane turbopump,leak_wear_F,Leak through both front damper rings,0.846,kg/s,,,derived,calculated,2*Cd_ring*pi*D_ring_F*c_ring_F*1e-6*sqrt(2*rho_F2*x_dp_ring/2*(p_F2-p_F1)*1e5),As leak_wear_O; compare f_rec_F,FTP
+12 methane turbopump,m_bush_F,Cold methane through damper bush and interstage bush,0.70268,kg/s,0.247423,1.23711,master,calculated,,"0.85 to the bearings, 1.07 toward the hot end, 0.92 between the stages (TURBOPUMPS 6.3)",FTP
+12 methane turbopump,k_sup_F,"Radial stiffness of each ball bearing in its spring carrier, methane shaft",29.845,MN/m,14.9225,99.4832,master,assumed,,As k_sup_O,FTP
+12 methane turbopump,d_shaft_F,Methane shaft diameter between bearings,25.8656,mm,21.8863,31.8346,master,assumed,,Between the two bearing seats of 50 and 53 mm (TURBOPUMPS 5),FTP
+12 methane turbopump,d_hs_F,"Seal sleeve under the damper bush and hot labyrinth, methane",34.8191,mm,28.8501,40.7881,master,assumed,,As d_hs_O; wheel flange 88 mm,FTP
+12 methane turbopump,d_bore_F,Bore for the tie bolt,10.9432,mm,0,11.938,master,assumed,,Tie bolt M20 x 1.5. M16 held 1.03 times the parting force of the teeth (TURBOPUMPS 5),FTP
+12 methane turbopump,d_tb_F,"Tie bolt thread, methane shaft, pitch 1.5",9.94832,mm,5.96899,11.938,master,assumed,,"Aged 718, drawn to 0.65 of 1,000 MPa",FTP
+12 methane turbopump,F_tb_F,Preload of the methane tie bolt,37.24,kN,,,derived,calculated,.65*1000*pi/4*(d_tb_F-1.407)**2/1e3,as F_tb_O,FTP
+12 methane turbopump,cf_F,"Preload over parting force, face teeth of the methane wheels, no gas push counted",1.851,-,1.4,,derived,calculated,F_tb_F/(T_F/38.5e-3*tan(30)/1e3),"Teeth 88 over 66 mm, flank 30 degrees, dry",FTP
+12 methane turbopump,T_F,Shaft torque,1341.5,N m,,,derived,calculated,P_F*1e6/om_F,,FTP
+12 methane turbopump,tau_shaft_F,Shaft shear stress,407.9,MPa,,300,derived,calculated,16*T_F*d_shaft_F/1e3/(pi*((d_shaft_F/1e3)**4-(d_bore_F/1e3)**4))/1e6,Torsion; alloy 718 yields in shear near 600 MPa,FTP
+12 methane turbopump,psi_ind_F,"Inducer head coefficient gH/u2, methane",0.15,-,0.08,0.25,master,assumed,,as psi_ind_O,FTP
+12 methane turbopump,D_bp_F,High pressure land of the methane balance piston,106.944,mm,94.509,108.437,master,assumed,,As D_bp_O,FTP
+12 methane turbopump,D_bpi_F,Low pressure land of the methane balance piston,89.5349,mm,54.7158,99.4832,master,assumed,,"Choice, see x_bp_F",FTP
+12 methane turbopump,D_b1_F,Back labyrinth of the first methane impeller,87.0478,mm,73.6176,99.4832,master,assumed,,"Choice: wider than the front ring, so that the first stage pushes against the turbine",FTP
+12 methane turbopump,D_dome_F,Labyrinth between centre dome and first methane-rich wheel,70.6331,mm,49.7416,74.6124,master,assumed,,as D_dome_O,"FTP,FPB"
+12 methane turbopump,g_bp_F,"Axial gap at the high pressure land in the middle position, methane",0.0397933,mm,0.0248708,0.0746124,master,assumed,,Choice; gap range in joints.csv J-F32,FTP
+12 methane turbopump,u_ind_F,"Inducer tip speed, methane",223.1,m/s,,,derived,calculated,om_F*D_ind_F/2000,,FTP
+12 methane turbopump,p_ind_F,"Pressure behind the inducer, methane",37.57,bar,,,derived,calculated,p_F1+rho_F1*psi_ind_F*u_ind_F**2/1e5,as p_ind_O,FTP
+12 methane turbopump,p_mid_F,Pressure between the two methane impellers,542.6,bar,,,derived,calculated,p_ind_F+(p_F2-p_ind_F)/2,Two equal stages,FTP
+12 methane turbopump,Fax_p1_F,"Axial force of the first methane impeller with inducer, away from the inlet",35.48,kN,,,derived,calculated,(p_F1*pi/4*(D_ind_F)**2+p_ind_F*(pi/4*(D_ring_F)**2-pi/4*(D_ind_F)**2)+((p_ind_F+R_imp*(p_mid_F-p_ind_F))-.5*((rho_F1+rho_F2)/2)*(k_sw*om_F)**2*((D2_F/2e3)**2-((D_ring_F)**2+(D_b1_F)**2)/8e6)/1e5)*(pi/4*(D_b1_F)**2-pi/4*(D_ring_F)**2)-p_ind_F*(pi/4*(D_b1_F)**2-pi/4*(d_shaft_F+6)**2))*1e-4+m_pump_F*(1+f_rec_F)*phi_ind_F*u_ind_F/1e3,Space behind the back labyrinth drains to the first inlet,FTP
+12 methane turbopump,Fax_p2_F,"Axial force on the front of the second methane impeller, away from the inlet",571.9,kN,,,derived,calculated,(p_mid_F*(pi/4*(D_ring_F)**2-pi/4*(d_shaft_F+6)**2)+((p_mid_F+R_imp*(p_F2-p_mid_F))-.5*((rho_F1+rho_F2)/2)*(k_sw*om_F)**2*((D2_F/2e3)**2-((D_ring_F)**2+(D_bp_F)**2)/8e6)/1e5)*(pi/4*(D_bp_F)**2-pi/4*(D_ring_F)**2))*1e-4,as Fax_p_O,FTP
+12 methane turbopump,Fax_t_F,"Axial force of the turbine end, toward the inlet, methane",253.9,kN,,,derived,calculated,((p_F7-p_F8)/2*(2*pi*r_m_F*h_bl_F+pi/4*(2*r_hub_t_F)**2-pi/4*(D_dome_F)**2+pi/4*(1.5*r_hub_t_F)**2)+p_F8*pi/4*(d_hs_F)**2)*1e-4,as Fax_t_O; the hub seal between the wheels adds its circle,FTP
+12 methane turbopump,p_land_F,"Pressure before the high pressure land, methane",835,bar,,,derived,calculated,((p_mid_F+R_imp*(p_F2-p_mid_F))-.5*((rho_F1+rho_F2)/2)*(k_sw*om_F)**2*((D2_F/2e3)**2-((D_bp_F)**2+(D_bp_F)**2)/8e6)/1e5),,FTP
+12 methane turbopump,pc_bp_F,Balance chamber pressure that holds the methane rotor,236.3,bar,,,derived,calculated,(Fax_p1_F+Fax_p2_F-Fax_t_F-p_mid_F*(pi/4*(D_bpi_F)**2-pi/4*(d_hs_F)**2)*1e-4)/((pi/4*(D_bp_F)**2-pi/4*(D_bpi_F)**2)*1e-4),as pc_bp_O; the chamber drains to the second inlet,FTP
+12 methane turbopump,x_bp_F,"Place of the balance piston pressure between drain and land, methane",-1.048,-,0.2,0.7,derived,calculated,(pc_bp_F-p_mid_F)/(p_land_F-p_mid_F),as x_bp_O,FTP
+12 methane turbopump,Fcap_F,Force range of the methane balance piston,78.54,kN,,,derived,calculated,(p_land_F-p_mid_F)*(pi/4*(D_bp_F)**2-pi/4*(D_bpi_F)**2)*1e-4,,FTP
+12 methane turbopump,leak_bp_F,Leak through the methane balance piston,1.849,kg/s,,,derived,calculated,.6*pi*D_bp_F*g_bp_F*1e-6*sqrt(2*rho_F2*(p_land_F-pc_bp_F)*1e5),Orifice; it goes round the second stage only and counts half,FTP
+12 methane turbopump,rec_left_F,Recirculated methane not yet spent,-0.2391,kg/s,0.123711,,derived,calculated,f_rec_F*m_pump_F-leak_wear_F-leak_bp_F/2-m_bush_F,as rec_left_O,FTP
+12 methane turbopump,d_brg_F,"Bore of the pump-end ball bearings, methane",24.8708,mm,19.8966,27.3579,master,assumed,,One-way shaft (TURBOPUMPS 5),FTP
+12 methane turbopump,d_brgT_F,"Bore of the turbine-end ball bearings, methane",26.363,mm,20.8915,28.8501,master,assumed,,As d_brg_F; shoulder on the hot side,FTP
+12 methane turbopump,DN_F,"Bearing bore times speed, methane, turbine end",1.696,1e6 mm rpm,,1.75,derived,calculated,d_brgT_F*N_F/1e6,"The parent bearings measure 61.8 and 55.8 mm at 34,100 rpm: 2.1 and 1.9 million, above any rocket engine value cited here",FTP
+12 methane turbopump,sh_718,Shrinkage of alloy 718 from 293 K to 112 K,0.201,%,0.19,0.22,master,published,,"https://trc.nist.gov/cryogenics/materials/Iconel%20718/Inconel718_rev.htm fit: -236.8 - 0.2120 T + 5.497e-3 T2 - 6.882e-6 T3, in 1e-5, at 112 K",FTP
+12 methane turbopump,loss_fit_F,"Grip lost by the inner rings when cold and at speed, methane shaft",20,um,,,derived,calculated,d_brgT_F*10*(sh_718-.93*sh_ring)+2e6*om_F**2*(7700*(.55*d_brgT_F/1000)**3/2.1e11-.175*8200*(d_brgT_F/2000)**3/2.05e11),As loss_fit_O,FTP
+12 methane turbopump,fit_brg_F,"Least interference of the inner rings as fitted, on diameter, methane shaft",25.8656,um,9.94832,44.7674,master,assumed,,Must stay above loss_fit_F,FTP
+12 methane turbopump,fit_left_F,"Least grip left cold and at speed, methane shaft",5.865,um,2.48708,,derived,calculated,fit_brg_F-loss_fit_F,Difference,FTP
+12 methane turbopump,s_ring_F,"Hoop stress of the inner ring as fitted, tightest case, methane shaft",346.6,MPa,,340,derived,calculated,2.1e5*(fit_brg_F+22)/1e3/(1.1*d_brgT_F),"E strain, 22 um of tolerance added",FTP
+12 methane turbopump,C0_F,Spouting speed of the methane-rich turbine,891.8,m/s,,,derived,calculated,"sqrt(2*st('F8','wis')*1e3)",,FTP
+12 methane turbopump,uC0_F,"Blade speed over spouting speed, two stages",0.43,-,0.3,0.55,master,assumed,,Optimum of one stage over sqrt 2,FTP
+12 methane turbopump,r_m_F,"Mean blade radius, methane-rich turbine",56.92,mm,,,derived,calculated,1000*uC0_F*C0_F/om_F,,FTP
+12 methane turbopump,phi_t_F,"Axial speed over blade speed at the exit, methane-rich turbine",0.45,-,0.3,0.7,master,assumed,,Choice,FTP
+12 methane turbopump,h_bl_F,"Last blade height, methane-rich turbine",7.761,mm,5.96899,22.3837,derived,calculated,1000*m_tF/rho_F8/(phi_t_F*uC0_F*C0_F*2*pi*r_m_F/1000),Continuity at the exit,FTP
+12 methane turbopump,r_tip_F,Last blade tip radius,60.8,mm,,,derived,calculated,r_m_F+h_bl_F/2,,FTP
+12 methane turbopump,r_hub_t_F,Last blade root radius,53.04,mm,,,derived,calculated,r_m_F-h_bl_F/2,,FTP
+12 methane turbopump,psi_t_F,"Stage loading dh/u^2, each of two stages",1.055,-,0.7,1.8,derived,calculated,"st('F8','w')*1e3/2/(uC0_F*C0_F)**2",,FTP
+12 methane turbopump,n_v1_F,"First vane ring, methane-rich turbine",43,-,19,47,master,assumed,,With 31 blades (TURBOPUMPS 7.2),FTP
+12 methane turbopump,n_b1_F,First blade row,31,-,23,71,master,assumed,,"Root bending falls from 1,600 to 340 MPa (TURBOPUMPS 7.2)",FTP
+12 methane turbopump,n_v2_F,Second vane ring,37,-,19,53,master,assumed,,With 29 blades (TURBOPUMPS 7.2),FTP
+12 methane turbopump,n_b2_F,Second blade row,29,-,23,79,master,assumed,,"Root bending falls from 2,400 to 359 MPa (TURBOPUMPS 7.2)",FTP
+12 methane turbopump,f_vp_F,First vane passing frequency,46105.0,Hz,,,derived,calculated,n_v1_F*N_F/60,,FTP
+12 methane turbopump,tip_F,"Tip gap of the methane-rich turbine, running",0.174096,mm,0.0994832,0.29845,master,assumed,,"Choice, abradable land allowed in fuel-rich gas",FTP
+12 methane turbopump,s_bl_F,"Root pull stress of the last blade, straight",164.2,MPa,,450,derived,calculated,8190*om_F**2*pi*(r_tip_F**2-r_hub_t_F**2)*1e-6/(2*pi)/1e6,rho omega^2 A/(2 pi),FTP
+12 methane turbopump,kg_ind_F,Mass of the methane inducer,0.246144,kg,0.123072,0.492288,master,assumed,,Until its solid exists,FTP
+12 methane turbopump,kg_imp_F,Mass of one methane impeller,0.61536,kg,0.369216,1.10765,master,assumed,,Until its solid exists,FTP
+12 methane turbopump,kg_disc_F,Mass of one methane-rich turbine wheel,0.61536,kg,0.369216,1.10765,master,assumed,,Until its solid exists,FTP
+12 methane turbopump,b_hub_F,"Impeller hub length, each",22.3837,mm,14.9225,34.8191,master,assumed,,Choice,FTP
+12 methane turbopump,d_hub_ind_F,Shaft under the inducer,22.58,mm,,,derived,calculated,nu_ind_F*D_ind_F-.6,As d_hub_ind_O,FTP
+12 methane turbopump,z_in_F,Methane pump inlet flange,-168.624,mm,-208.915,-149.225,master,assumed,,Choice,"FTP,DCT"
+12 methane turbopump,z_ind_F_LE,"Inducer nose, methane",-128.831,mm,-169.121,-109.432,master,assumed,,Choice,FTP
+12 methane turbopump,z_ind_F_TE,"Inducer tail, methane",-96.4987,mm,-129.328,-79.5866,master,assumed,,Choice,FTP
+12 methane turbopump,z_imp1_F,First impeller centre,-71.6279,mm,-104.457,-54.7158,master,assumed,,Choice,FTP
+12 methane turbopump,z_brg_F_PE,"Pump-end bearing pair between the impellers, centre",-45.7623,mm,-74.6124,-29.845,master,assumed,,Choice,FTP
+12 methane turbopump,z_imp2_F,Second impeller centre,-17.907,mm,-39.7933,-4.97416,master,assumed,,Choice,"FTP,VLV,DCT"
+12 methane turbopump,z_brg_F_TE,"Turbine-end bearing pair, centre",42.2804,mm,29.845,64.6641,master,assumed,,As z_brg_O_TE,FTP
+12 methane turbopump,z_disc2_F,"Second turbine wheel, centre",95.5039,mm,84.5607,109.432,master,assumed,,Choice: gas comes down from the preburner,FTP
+12 methane turbopump,z_disc1_F,"First turbine wheel, centre",119.38,mm,104.457,134.302,master,assumed,,Choice,FTP
+12 methane turbopump,z_tin_F,"Joint of preburner and turbine housing, methane side",148.727,mm,134.302,169.121,master,assumed,,Choice,"FTP,FPB"
+12 methane turbopump,z_fpb_inj,Face of the methane-rich preburner injector,243.2,mm,,,derived,calculated,z_tin_F+L_fpb,,FPB
+12 methane turbopump,nc1_F,"First critical speed without damping, screening only",20838.6,rpm,,,derived,calculated,"crit('F',1)","rotor.py. Not a pass mark: the damping of ring and bush is above critical, so the pass mark is the log decrement ld_",FTP
+12 methane turbopump,nc2_F,"Second critical speed without damping, screening only",74839.4,rpm,,,derived,calculated,"crit('F',2)","rotor.py; as nc1. Predictions of this kind miss by 5 to 20 %, at worst 50 %, https://ntrs.nasa.gov/citations/19740006328 section 2.2.2.3",FTP
+12 methane turbopump,ld_F,"Log decrement of the wheel mode at full speed, methane",0.7643,-,0.2,,verdict,calculated,,verdicts.py runs turbopumps.py T8 on this table. Without the bush -0.36,FTP
+12 methane turbopump,ld2_F,"Log decrement of the wheel mode at full speed, methane, with every running gap doubled by wear",0.44,-,0.1,,verdict,calculated,,verdicts.py runs turbopumps.py T8 on this table. With all side drives tripled as well almost nothing is left: this is the edge of the methane rotor,FTP
+12 methane turbopump,x_ring_F,"Movement of the first methane damper ring under both side loads, 9.4 and 6 kN",0.06874,mm,,,verdict,calculated,,verdicts.py runs turbopumps.py T8 on this table,FTP
+12 methane turbopump,cmin_ring_F,Least running gap of that ring,0.0497416,mm,0.029845,0.0994832,master,assumed,,J-F12,FTP
+12 methane turbopump,cl_ring_F,What is left of the least gap,-0.019,mm,0.00994832,,derived,calculated,cmin_ring_F-x_ring_F,as cl_ring_O,FTP
+12 methane turbopump,f_bl1_F,First bending tone of the first methane blade at speed,7869.2,Hz,,,verdict,calculated,,"verdicts.py runs the stage of turbopumps.py T4 on this table; a beam with 20 % taken off for the soft root, good to 15 %","FTP,FPB"
+12 methane turbopump,npt_bl1_F,First bending tone of the first methane blade in beats per turn,7.339,-,,,derived,calculated,f_bl1_F/(N_F/60),as npt_bl_O,"FTP,FPB"
+12 methane turbopump,f_bl2_F,First bending tone of the second methane blade at speed,5401.8,Hz,,,verdict,calculated,,"verdicts.py runs the stage of turbopumps.py T4 on this table; a beam with 20 % taken off for the soft root, good to 15 %","FTP,FPB"
+12 methane turbopump,npt_bl2_F,First bending tone of the second methane blade in beats per turn,5.038,-,,,derived,calculated,f_bl2_F/(N_F/60),as npt_bl_O,"FTP,FPB"
+12 methane turbopump,ncm_F,"Distance of running speed from the nearest critical, methane, without damping, screening only",0.1633,-,,,derived,calculated,"min(abs(nc1_F/N_F-1),abs(nc2_F/N_F-1))",No pass mark: see ld_F. A sum without damping puts a critical next to the running speed; the damped mode there dies out within a turn,FTP
+"13 valves, ducts and lines: bores",d_MOV,Bore of the main oxygen valve,49.7416,mm,42.2804,64.6641,master,assumed,,Choice,"VLV,DCT"
+"13 valves, ducts and lines: bores",v_MOV,Speed in the main oxygen valve,38.89,m/s,,50,derived,calculated,m_opb_O/rho_O2/(pi/4*(d_MOV/1000)**2),Continuity,VLV
+"13 valves, ducts and lines: bores",d_MFV,Bore of the main methane valve,37.3062,mm,29.845,47.2545,master,assumed,,Choice,"VLV,DCT"
+"13 valves, ducts and lines: bores",v_MFV,Speed in the main methane valve,54.18,m/s,,60,derived,calculated,m_pump_F/rho_F2/(pi/4*(d_MFV/1000)**2),Continuity,VLV
+"13 valves, ducts and lines: bores",d_OPFV,Bore of the methane valve of the oxygen-rich preburner,10.9432,mm,7.46124,15.9173,master,assumed,,Choice,"VLV,DCT"
+"13 valves, ducts and lines: bores",v_OPFV,Speed there,26.37,m/s,,45,derived,calculated,m_x/rho_F2/(pi/4*(d_OPFV/1000)**2),Continuity,VLV
+"13 valves, ducts and lines: bores",d_FPOV,Bore of the oxygen valve of the methane-rich preburner,18.9018,mm,10.9432,22.3837,master,assumed,,At 30 mm the line eats half the drop and the valve can add only 10 % of flow; at 38 it can add 77 % (DUCTS 4.4),"VLV,DCT"
+"13 valves, ducts and lines: bores",v_FPOV,Speed there,14.33,m/s,,45,derived,calculated,m_y/rho_O2/(pi/4*(d_FPOV/1000)**2),Continuity; oxygen kept under 45 m/s where a particle could strike,VLV
+"13 valves, ducts and lines: bores",d_in_O,Bore of the oxygen inlet duct,109.432,mm,84.5607,124.354,master,assumed,,200 mm loses 0.68 bar and puts the inducer at 11.99 of 12 in suction specific speed (DUCTS 3.2),"DCT,OTP"
+"13 valves, ducts and lines: bores",v_in_O,Speed in the oxygen inlet duct,8.78,m/s,,12,derived,calculated,m_pump_O/rho_O1/(pi/4*(d_in_O/1000)**2),Continuity,DCT
+"13 valves, ducts and lines: bores",d_in_F,Bore of the methane inlet duct,84.5607,mm,69.6382,104.457,master,assumed,,Choice,"DCT,FTP"
+"13 valves, ducts and lines: bores",v_in_F,Speed in the methane inlet duct,11.07,m/s,,13,derived,calculated,m_pump_F/rho_F1/(pi/4*(d_in_F/1000)**2),Continuity,DCT
+"13 valves, ducts and lines: bores",t_in,Wall of both inlet ducts,0.994832,mm,0.497416,1.49225,master,assumed,,"Handling and buckling govern, not pressure",DCT
+"13 valves, ducts and lines: bores",d_hot_O,Bore of the oxygen-rich duct,90.5297,mm,74.6124,109.432,master,assumed,,Choice,"DCT,OTP,INJ"
+"13 valves, ducts and lines: bores",v_hot_O,Speed in the oxygen-rich duct,77.13,m/s,,110,derived,calculated,m_tO/rho_O6/(pi/4*(d_hot_O/1000)**2),Continuity; Mach number v/a_O6,DCT
+"13 valves, ducts and lines: bores",t_hot_O,Least wall of the oxygen-rich duct,3.542,mm,,,derived,calculated,p_O6/10*d_hot_O/2/(Sa_K500_hot-.6*p_O6/10),Thick shell,"DCT,INJ"
+"13 valves, ducts and lines: bores",d_hot_F,Bore of the methane-rich duct,70.6331,mm,57.2028,89.5349,master,assumed,,Choice,"DCT,FTP,INJ"
+"13 valves, ducts and lines: bores",v_hot_F,Speed in the methane-rich duct,122.2,m/s,,160,derived,calculated,m_tF/rho_F8/(pi/4*(d_hot_F/1000)**2),Continuity,DCT
+"13 valves, ducts and lines: bores",t_hot_F,Least wall of the methane-rich duct,1.86,mm,,,derived,calculated,p_F8/10*d_hot_F/2/(Sa_718_hot-.6*p_F8/10),Thick shell,"DCT,INJ"
+"13 valves, ducts and lines: bores",n_down,Downcomers from the methane valve to the exit ring,2,-,1,4,master,assumed,,Choice: one each side balances the ring,"DCT,NOZ"
+"13 valves, ducts and lines: bores",d_down,Bore of a downcomer,29.845,mm,18.9018,39.7933,master,assumed,,At 50 mm the 18 bar of the longer pipe do not fit the ladder; 8.3 bar at 60 (DUCTS 3.4),"DCT,NOZ"
+"13 valves, ducts and lines: bores",v_down,Speed in a downcomer,40.24,m/s,,70,derived,calculated,m_jacket/n_down/rho_F2/(pi/4*(d_down/1000)**2),Continuity,DCT
+"13 valves, ducts and lines: bores",d_f6,Bore of the warm methane line from chamber to preburner,47.2545,mm,37.3062,59.6899,master,assumed,,Choice,"DCT,MCC,FPB"
+"13 valves, ducts and lines: bores",v_f6,Speed there,64.45,m/s,,80,derived,calculated,m_jacket/rho_F6/(pi/4*(d_f6/1000)**2),Continuity,DCT
+"13 valves, ducts and lines: bores",Q_hex,Heat to turn tank oxygen into gas at 300 K,0.1381,MW,,,derived,calculated,"m_press_O*(fluid('LOX',300,60,'h')-st('O2','h'))/1e3","Enthalpy difference; taken from the oxygen-rich gas, lowers it by about 2 K","DCT,OPB"
+"13 valves, ducts and lines: bores",dx_low_O,Sideways travel of the lower end of the oxygen inlet duct at full gimbal,39.88,mm,,,derived,calculated,(z_gim-z_in_O)*sin(gim_deg),Rigid turn about the gimbal centre,DCT
+"13 valves, ducts and lines: bores",dz_low_O,Up and down travel of the same end,25.36,mm,,,derived,calculated,X_O*sin(gim_deg),Why two hinges on one straight pipe cannot work: they need a slip of this size,DCT
+"13 valves, ducts and lines: bores",grow_O,Outward shift of the oxygen turbopump when its duct is hot,0.9682,mm,,,derived,calculated,15e-6*(t_O6-293)*X_O,"alpha dT x, Monel class expansion; struts must follow it on ball ends","DCT,OTP,GIM"
+"13 valves, ducts and lines: bores",grow_F,Outward shift of the methane turbopump when its duct is hot,2.081,mm,,,derived,calculated,14.5e-6*(t_F8-293)*abs(X_F),"alpha dT x, alloy 718 class expansion","DCT,FTP,GIM"
+"13 valves, ducts and lines: bores",shrink_O,Shortening of the oxygen pump end between its flange and the duct centre,0.3614,mm,,,derived,calculated,13e-6*(293-t_O2)*(z_odome-z_in_O)*.6,"alpha dT z, 60 % of the length is cold","OTP,DCT"
+"13 valves, ducts and lines: bores",x_MOV,"X of the centre, main oxygen valve",370.575,mm,283.527,432.752,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",y_MOV,"Y of the centre, main oxygen valve",168.127,mm,84.5607,233.786,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",z_MOV,"Z of the centre, main oxygen valve",101.97,mm,-29.845,176.583,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",x_MFV,"X of the centre, main methane valve",-348.191,mm,-422.804,-273.579,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",y_MFV,"Y of the centre, main methane valve",159.173,mm,84.5607,233.786,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",z_MFV,"Z of the centre, main methane valve",-149.225,mm,-223.837,64.6641,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",x_FPOV,"X of the centre, oxygen valve of the methane-rich preburner",-164.147,mm,-238.76,-89.5349,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",y_FPOV,"Y of the centre, oxygen valve of the methane-rich preburner",92.022,mm,17.4096,166.634,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",z_FPOV,"Z of the centre, oxygen valve of the methane-rich preburner",258.656,mm,184.044,333.269,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",x_OPFV,"X of the centre, methane valve of the oxygen-rich preburner",164.147,mm,89.5349,238.76,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",y_OPFV,"Y of the centre, methane valve of the oxygen-rich preburner",94.509,mm,19.8966,169.121,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",z_OPFV,"Z of the centre, methane valve of the oxygen-rich preburner",233.786,mm,159.173,308.398,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",x_ECU,"X of the centre, controller box",-54.7158,mm,-74.6124,74.6124,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",y_ECU,"Y of the centre, controller box",-123.359,mm,-273.579,-74.6124,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",z_ECU,"Z of the centre, controller box",228.811,mm,134.302,283.527,master,assumed,,"Choice: ducts and electronics on -Y, valves and steering on +Y; checked free of clash in envelopes.csv","VLV,DCT,INS,GIM,TPS"
+"13 valves, ducts and lines: bores",y_duct_O,Y of the standing leg of the oxygen inlet duct,-228.811,mm,-258.656,-189.018,master,assumed,,"With x_duct_O: the only place found where three joints stay under 14 degrees at every corner of the steering square (DUCTS 3.2, ducts_metals.py D3)","DCT,OTP"
+"13 valves, ducts and lines: bores",x_duct_O,X of the standing leg of the oxygen inlet duct,79.5866,mm,29.845,149.225,master,assumed,,The lying leg turns 45 degrees inward and passes the thrust axis at 430 mm,"DCT,TPS,INS"
+"13 valves, ducts and lines: bores",y_duct_F,Y of the standing leg of the methane inlet duct,-228.811,mm,-248.708,-174.096,master,assumed,,As y_duct_O,"DCT,FTP"
+"13 valves, ducts and lines: bores",x_duct_F,X of the standing leg of the methane inlet duct,-114.406,mm,-174.096,-49.7416,master,assumed,,The lying leg passes the thrust axis at 460 mm,"DCT,TPS,INS"
+"13 valves, ducts and lines: bores",arm_duct,Distance between the two lower joints along the lying leg,144.251,mm,99.4832,169.121,master,assumed,,Choice: this leg turns up-and-down travel into an angle,DCT
+"13 valves, ducts and lines: bores",ang_duct_O,Largest angle of a joint of the oxygen inlet duct at full gimbal,11,deg,,14,verdict,calculated,,"verdicts.py runs ducts_metals.py D3 on this table: exact motion of three rigid pieces on three two-axis joints at the corners of the steering square, 5 degrees each way",DCT
+"13 valves, ducts and lines: bores",ang_duct_F,Largest angle of a joint of the methane inlet duct at full gimbal,11.8,deg,,14,verdict,calculated,,"verdicts.py runs ducts_metals.py D3 on this table: exact motion of three rigid pieces on three two-axis joints at the corners of the steering square, 5 degrees each way",DCT
+"13 valves, ducts and lines: bores",ang_side_O,Angle of the upper joints from the sideways travel,3.901,deg,,8,derived,calculated,atan(dx_low_O/(z_veh-60-(z_in_O-130))),Travel over the standing leg,DCT
+"14 thrust, gimbal and steering",J_eng,Moment of inertia of the engine about the gimbal centre,290.3,kg m2,,106.578,derived,calculated,kg_all*(.82**2+.62**2),Engine mass at 0.82 m below the gimbal with a gyration radius of 0.62 m; the solids replace both lengths,GIM
+"14 thrust, gimbal and steering",acc_gim,Angular acceleration in steering,12,rad/s2,5,30,master,assumed,,Choice,GIM
+"14 thrust, gimbal and steering",mu_gim,Friction of the gimbal liner,0.08,-,0.03,0.15,master,assumed,,Woven PTFE liner class value,GIM
+"14 thrust, gimbal and steering",r_ball,Radius of the gimbal ball,30.8398,mm,22.3837,42.2804,master,assumed,,See s_ball,GIM
+"14 thrust, gimbal and steering",arm_act,Lever arm of an actuator about the gimbal centre,238.76,mm,198.966,323.32,master,assumed,,Choice,GIM
+"14 thrust, gimbal and steering",F_act,"Actuator push needed, running",35.53,kN,,,derived,calculated,(J_eng*acc_gim+mu_gim*F_vac*1e3*r_ball/1e3+4000)/(arm_act/1e3)/1e3,"Inertia, ball friction and 4 kN m for ducts",GIM
+"14 thrust, gimbal and steering",T_barrel,Pull in the chamber wall between injector and throat,161.5,kN,,,derived,calculated,p_face*1e2*pi/4*(D_c/1e3)**2*(1+gam_s*face(2)**2/2)-F_vac,Push of the gas on the injector less the whole vacuum thrust: the converging cone pulls the chamber away from the injector,"MCC,INJ"
+"14 thrust, gimbal and steering",M_mcc_side,Bending at the chamber flange from the bell side load,8.358,kN m,,,derived,calculated,F_side*(z_mcc-(z_exit+.35*L_bell))/1e3,Side load times arm,"MCC,INJ,NOZ"
+"14 thrust, gimbal and steering",F_act_side,Actuator push needed against the bell side load,47.38,kN,,,derived,calculated,F_side*(z_gim-(z_exit+.35*L_bell))/arm_act,"Moment of the side load about the gimbal; the lock holds it, the motor need not",GIM
+"14 thrust, gimbal and steering",s_ball,Bearing pressure on the ball,231.3,MPa,,260,derived,calculated,1.4*F_vac*1e3/(pi*(r_ball*sin(65))**2),"Projected area of the zone that carries, cut at 65 degrees from the axis; woven liners carry about 250 to 400 MPa static",GIM
+"15 bolted joints: pull, studs, margin against opening",S_pre,Stud preload stress,670,MPa,400,850,master,assumed,,"0.65 of the 1,034 MPa yield of aged alloy 718 bar","INJ,MCC,OTP,FTP,OPB,FPB,DCT,GIM"
+"15 bolted joints: pull, studs, margin against opening",SF_sep,Separation factor wanted,1.4,-,1.2,1.8,master,published,,"NASA-STD-5012C https://standards.nasa.gov/standard/NASA/NASA-STD-5012 Table: joint separation, safety critical, 1.40","INJ,MCC,OTP,FTP,OPB,FPB,DCT,GIM"
+"15 bolted joints: pull, studs, margin against opening",Ds_mcc,"Seal diameter, chamber to injector",187.028,mm,130.82,261.641,master,assumed,,Choice,"INJ,MCC"
+"15 bolted joints: pull, studs, margin against opening",nb_mcc,"Studs, chamber to injector",40,-,8,60,master,assumed,,Choice,"INJ,MCC"
+"15 bolted joints: pull, studs, margin against opening",db_mcc,"Stud thread, chamber to injector",8,mm,2.9845,14.9225,master,assumed,,Choice,"INJ,MCC"
+"15 bolted joints: pull, studs, margin against opening",bc_mcc,"Stud circle, chamber to injector",234.78,mm,164.147,328.792,master,assumed,,Choice,"INJ,MCC"
+"15 bolted joints: pull, studs, margin against opening",Fs_mcc,"Pressure pull, chamber to injector",632.7,kN,,,derived,calculated,p_face*1e5*pi/4*(Ds_mcc/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust","INJ,MCC"
+"15 bolted joints: pull, studs, margin against opening",sf_mcc,"Preload over pull, chamber to injector",1.551,-,1.4,,derived,calculated,nb_mcc*As(db_mcc)*S_pre/1e3/Fs_mcc,Must exceed SF_sep after thermal loss and scatter,"INJ,MCC"
+"15 bolted joints: pull, studs, margin against opening",sp_mcc,"Stud spacing over thread, chamber to injector",2.305,-,1.95,6,derived,calculated,pi*bc_mcc/nb_mcc/db_mcc,Room for a 12-point nut and a socket,"INJ,MCC"
+"15 bolted joints: pull, studs, margin against opening",floor_mcc,Metal left between a stud hole of the chamber flange and the floor of the fuel manifold,4.891,mm,2.9845,,derived,calculated,z_man_o-z_mcc-2*db_mcc,Hole two diameters deep: 1.7 in thread and the runout,"INJ,MCC"
+"15 bolted joints: pull, studs, margin against opening",Ds_hO,"Seal diameter, oxygen-rich duct flanges",102.468,mm,71.6279,143.256,master,assumed,,Choice,"DCT,OTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",nb_hO,"Studs, oxygen-rich duct flanges",24,-,8,60,master,assumed,,Choice,"DCT,OTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",db_hO,"Stud thread, oxygen-rich duct flanges",8,mm,2.9845,14.9225,master,assumed,,Choice,"DCT,OTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",bc_hO,"Stud circle, oxygen-rich duct flanges",130.323,mm,91.0271,182.552,master,assumed,,Choice,"DCT,OTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",Fs_hO,"Pressure pull, oxygen-rich duct flanges",214.5,kN,,,derived,calculated,p_O6*1e5*pi/4*(Ds_hO/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust","DCT,OTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",sf_hO,"Preload over pull, oxygen-rich duct flanges",2.744,-,1.4,,derived,calculated,nb_hO*As(db_hO)*S_pre/1e3/Fs_hO,Must exceed SF_sep after thermal loss and scatter,"DCT,OTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",sp_hO,"Stud spacing over thread, oxygen-rich duct flanges",2.132,-,1.95,6,derived,calculated,pi*bc_hO/nb_hO/db_hO,Room for a 12-point nut and a socket,"DCT,OTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",Ds_hF,"Seal diameter, methane-rich duct flanges",81.5762,mm,57.2028,114.406,master,assumed,,Choice,"DCT,FTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",nb_hF,"Studs, methane-rich duct flanges",20,-,8,60,master,assumed,,Choice,"DCT,FTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",db_hF,"Stud thread, methane-rich duct flanges",6,mm,2.9845,14.9225,master,assumed,,Choice,"DCT,FTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",bc_hF,"Stud circle, methane-rich duct flanges",105.452,mm,73.6176,147.733,master,assumed,,Choice,"DCT,FTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",Fs_hF,"Pressure pull, methane-rich duct flanges",136.1,kN,,,derived,calculated,p_F8*1e5*pi/4*(Ds_hF/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust","DCT,FTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",sf_hF,"Preload over pull, methane-rich duct flanges",1.981,-,1.4,,derived,calculated,nb_hF*As(db_hF)*S_pre/1e3/Fs_hF,Must exceed SF_sep after thermal loss and scatter,"DCT,FTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",sp_hF,"Stud spacing over thread, methane-rich duct flanges",2.761,-,1.95,6,derived,calculated,pi*bc_hF/nb_hF/db_hF,Room for a 12-point nut and a socket,"DCT,FTP,INJ"
+"15 bolted joints: pull, studs, margin against opening",Ds_opb,"Seal diameter, oxygen-rich preburner to turbine housing",130.323,mm,91.0271,182.552,master,assumed,,Choice,"OPB,OTP"
+"15 bolted joints: pull, studs, margin against opening",nb_opb,"Studs, oxygen-rich preburner to turbine housing",24,-,8,60,master,assumed,,Choice,"OPB,OTP"
+"15 bolted joints: pull, studs, margin against opening",db_opb,"Stud thread, oxygen-rich preburner to turbine housing",12,mm,2.9845,14.9225,master,assumed,,M20 falls to 1.36 of the pull at the 90 % mark of the pump pressure (DUCTS 6),"OPB,OTP"
+"15 bolted joints: pull, studs, margin against opening",bc_opb,"Stud circle, oxygen-rich preburner to turbine housing",167.132,mm,116.893,233.786,master,assumed,,Choice,"OPB,OTP"
+"15 bolted joints: pull, studs, margin against opening",Fs_opb,"Pressure pull, oxygen-rich preburner to turbine housing",731,kN,,,derived,calculated,p_O5*1e5*pi/4*(Ds_opb/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust","OPB,OTP"
+"15 bolted joints: pull, studs, margin against opening",sf_opb,"Preload over pull, oxygen-rich preburner to turbine housing",1.854,-,1.4,,derived,calculated,nb_opb*As(db_opb)*S_pre/1e3/Fs_opb,Must exceed SF_sep after thermal loss and scatter,"OPB,OTP"
+"15 bolted joints: pull, studs, margin against opening",sp_opb,"Stud spacing over thread, oxygen-rich preburner to turbine housing",1.823,-,1.95,6,derived,calculated,pi*bc_opb/nb_opb/db_opb,Room for a 12-point nut and a socket,"OPB,OTP"
+"15 bolted joints: pull, studs, margin against opening",Ds_opi,"Seal diameter, oxygen-rich preburner injector cap",124.354,mm,87.0478,174.096,master,assumed,,Choice,OPB
+"15 bolted joints: pull, studs, margin against opening",nb_opi,"Studs, oxygen-rich preburner injector cap",24,-,8,60,master,assumed,,Choice,OPB
+"15 bolted joints: pull, studs, margin against opening",db_opi,"Stud thread, oxygen-rich preburner injector cap",12,mm,2.9845,14.9225,master,assumed,,"As db_opb, 1.20 with M20",OPB
+"15 bolted joints: pull, studs, margin against opening",bc_opi,"Stud circle, oxygen-rich preburner injector cap",164.147,mm,112.913,225.827,master,assumed,,Two nuts of M22 need 1.95 diameters of pitch,OPB
+"15 bolted joints: pull, studs, margin against opening",Fs_opi,"Pressure pull, oxygen-rich preburner injector cap",886.4,kN,,,derived,calculated,p_O4*1e5*pi/4*(Ds_opi/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust",OPB
+"15 bolted joints: pull, studs, margin against opening",sf_opi,"Preload over pull, oxygen-rich preburner injector cap",1.529,-,1.4,,derived,calculated,nb_opi*As(db_opi)*S_pre/1e3/Fs_opi,Must exceed SF_sep after thermal loss and scatter,OPB
+"15 bolted joints: pull, studs, margin against opening",sp_opi,"Stud spacing over thread, oxygen-rich preburner injector cap",1.791,-,1.95,6,derived,calculated,pi*bc_opi/nb_opi/db_opi,Room for a 12-point nut and a socket,OPB
+"15 bolted joints: pull, studs, margin against opening",Ds_fpb,"Seal diameter, methane-rich preburner to turbine housing",112.416,mm,78.5917,157.183,master,assumed,,Choice,"FPB,FTP"
+"15 bolted joints: pull, studs, margin against opening",nb_fpb,"Studs, methane-rich preburner to turbine housing",20,-,8,60,master,assumed,,Choice,"FPB,FTP"
+"15 bolted joints: pull, studs, margin against opening",db_fpb,"Stud thread, methane-rich preburner to turbine housing",10,mm,2.9845,14.9225,master,assumed,,Choice,"FPB,FTP"
+"15 bolted joints: pull, studs, margin against opening",bc_fpb,"Stud circle, methane-rich preburner to turbine housing",147.235,mm,102.965,205.93,master,assumed,,Choice,"FPB,FTP"
+"15 bolted joints: pull, studs, margin against opening",Fs_fpb,"Pressure pull, methane-rich preburner to turbine housing",617.5,kN,,,derived,calculated,p_F7*1e5*pi/4*(Ds_fpb/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust","FPB,FTP"
+"15 bolted joints: pull, studs, margin against opening",sf_fpb,"Preload over pull, methane-rich preburner to turbine housing",1.258,-,1.4,,derived,calculated,nb_fpb*As(db_fpb)*S_pre/1e3/Fs_fpb,Must exceed SF_sep after thermal loss and scatter,"FPB,FTP"
+"15 bolted joints: pull, studs, margin against opening",sp_fpb,"Stud spacing over thread, methane-rich preburner to turbine housing",2.313,-,1.95,6,derived,calculated,pi*bc_fpb/nb_fpb/db_fpb,Room for a 12-point nut and a socket,"FPB,FTP"
+"15 bolted joints: pull, studs, margin against opening",Ds_fpi,"Seal diameter, methane-rich preburner injector cap",107.442,mm,75.1098,150.22,master,assumed,,Choice,FPB
+"15 bolted joints: pull, studs, margin against opening",nb_fpi,"Studs, methane-rich preburner injector cap",24,-,8,60,master,assumed,,Choice,FPB
+"15 bolted joints: pull, studs, margin against opening",db_fpi,"Stud thread, methane-rich preburner injector cap",10,mm,2.9845,14.9225,master,assumed,,Choice,FPB
+"15 bolted joints: pull, studs, margin against opening",bc_fpi,"Stud circle, methane-rich preburner injector cap",157.183,mm,109.929,219.858,master,assumed,,Choice,FPB
+"15 bolted joints: pull, studs, margin against opening",Fs_fpi,"Pressure pull, methane-rich preburner injector cap",632.9,kN,,,derived,calculated,p_F6*1e5*pi/4*(Ds_fpi/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust",FPB
+"15 bolted joints: pull, studs, margin against opening",sf_fpi,"Preload over pull, methane-rich preburner injector cap",1.473,-,1.4,,derived,calculated,nb_fpi*As(db_fpi)*S_pre/1e3/Fs_fpi,Must exceed SF_sep after thermal loss and scatter,FPB
+"15 bolted joints: pull, studs, margin against opening",sp_fpi,"Stud spacing over thread, methane-rich preburner injector cap",2.058,-,1.95,6,derived,calculated,pi*bc_fpi/nb_fpi/db_fpi,Room for a 12-point nut and a socket,FPB
+"15 bolted joints: pull, studs, margin against opening",Ds_pO,"Seal diameter, oxygen pump casing to its cover",144.251,mm,100.975,201.951,master,assumed,,Choice,OTP
+"15 bolted joints: pull, studs, margin against opening",nb_pO,"Studs, oxygen pump casing to its cover",22,-,8,60,master,assumed,,Pitch of two diameters for a socket,OTP
+"15 bolted joints: pull, studs, margin against opening",db_pO,"Stud thread, oxygen pump casing to its cover",14,mm,2.9845,14.9225,master,assumed,,"Checked at the pressure that nine of ten engines stay under, with every loss counted: M24 held 1.34 (DUCTS 6)",OTP
+"15 bolted joints: pull, studs, margin against opening",bc_pO,"Stud circle, oxygen pump casing to its cover",194.987,mm,133.805,267.61,master,assumed,,Choice,OTP
+"15 bolted joints: pull, studs, margin against opening",Fs_pO,"Pressure pull, oxygen pump casing to its cover",995,kN,,,derived,calculated,(p_O1+.8*(p_O2-p_O1))*1e5*pi/4*(Ds_pO/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust",OTP
+"15 bolted joints: pull, studs, margin against opening",sf_pO,"Preload over pull, oxygen pump casing to its cover",1.71,-,1.4,,derived,calculated,nb_pO*As(db_pO)*S_pre/1e3/Fs_pO,Must exceed SF_sep after thermal loss and scatter,OTP
+"15 bolted joints: pull, studs, margin against opening",sf90_pO,"Preload over pull, oxygen pump casing to its cover, at the 90 percent mark: the whole pump pressure on the seal circle, studs set by measured stretch",1.075,-,1.4,,derived,calculated,sf_pO*Fs_pO*.922/(p_O2_90*1e5*pi/4*(Ds_pO/1000)**2/1e3),"Whole pump pressure on the seal circle. Studs drawn by measured stretch keep 0.95 of their preload, and lose 19 MPa more in the cold (DUCTS 6)",OTP
+"15 bolted joints: pull, studs, margin against opening",sp_pO,"Stud spacing over thread, oxygen pump casing to its cover",1.989,-,1.95,6,derived,calculated,pi*bc_pO/nb_pO/db_pO,Room for a 12-point nut and a socket,OTP
+"15 bolted joints: pull, studs, margin against opening",Ds_pF,"Seal diameter, methane pump casing to its cover",125.349,mm,87.5452,175.588,master,assumed,,Choice,FTP
+"15 bolted joints: pull, studs, margin against opening",nb_pF,"Studs, methane pump casing to its cover",20,-,8,60,master,assumed,,as nb_pO,FTP
+"15 bolted joints: pull, studs, margin against opening",db_pF,"Stud thread, methane pump casing to its cover",14,mm,2.9845,14.9225,master,assumed,,As db_pO,FTP
+"15 bolted joints: pull, studs, margin against opening",bc_pF,"Stud circle, methane pump casing to its cover",175.09,mm,120.375,240.749,master,assumed,,Choice,FTP
+"15 bolted joints: pull, studs, margin against opening",Fs_pF,"Pressure pull, methane pump casing to its cover",1035.8,kN,,,derived,calculated,(p_F1+.8*(p_F2-p_F1))*1e5*pi/4*(Ds_pF/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust",FTP
+"15 bolted joints: pull, studs, margin against opening",sf_pF,"Preload over pull, methane pump casing to its cover",1.493,-,1.4,,derived,calculated,nb_pF*As(db_pF)*S_pre/1e3/Fs_pF,Must exceed SF_sep after thermal loss and scatter,FTP
+"15 bolted joints: pull, studs, margin against opening",sf90_pF,"Preload over pull, methane pump casing to its cover, at the 90 percent mark: the whole pump pressure on the seal circle, studs set by measured stretch",1.017,-,1.4,,derived,calculated,sf_pF*Fs_pF*.95/(p_F2_90*1e5*pi/4*(Ds_pF/1000)**2/1e3),Whole pump pressure on the seal circle. Studs drawn by measured stretch keep 0.95 of their preload (DUCTS 6),FTP
+"15 bolted joints: pull, studs, margin against opening",sp_pF,"Stud spacing over thread, methane pump casing to its cover",1.965,-,1.95,6,derived,calculated,pi*bc_pF/nb_pF/db_pF,Room for a 12-point nut and a socket,FTP
+"15 bolted joints: pull, studs, margin against opening",Ds_MOV,"Seal diameter, main oxygen valve flanges",58.6951,mm,41.2855,82.0736,master,assumed,,Choice,"VLV,DCT,OTP"
+"15 bolted joints: pull, studs, margin against opening",nb_MOV,"Studs, main oxygen valve flanges",12,-,8,60,master,assumed,,Choice,"VLV,DCT,OTP"
+"15 bolted joints: pull, studs, margin against opening",db_MOV,"Stud thread, main oxygen valve flanges",8,mm,2.9845,14.9225,master,assumed,,Choice,"VLV,DCT,OTP"
+"15 bolted joints: pull, studs, margin against opening",bc_MOV,"Stud circle, main oxygen valve flanges",82.5711,mm,57.7003,115.401,master,assumed,,Choice,"VLV,DCT,OTP"
+"15 bolted joints: pull, studs, margin against opening",Fs_MOV,"Pressure pull, main oxygen valve flanges",205.4,kN,,,derived,calculated,p_O2*1e5*pi/4*(Ds_MOV/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust","VLV,DCT,OTP"
+"15 bolted joints: pull, studs, margin against opening",sf_MOV,"Preload over pull, main oxygen valve flanges",1.433,-,1.4,,derived,calculated,nb_MOV*As(db_MOV)*S_pre/1e3/Fs_MOV,Must exceed SF_sep after thermal loss and scatter,"VLV,DCT,OTP"
+"15 bolted joints: pull, studs, margin against opening",sp_MOV,"Stud spacing over thread, main oxygen valve flanges",2.702,-,1.95,6,derived,calculated,pi*bc_MOV/nb_MOV/db_MOV,Room for a 12-point nut and a socket,"VLV,DCT,OTP"
+"15 bolted joints: pull, studs, margin against opening",Ds_MFV,"Seal diameter, main methane valve flanges",45.7623,mm,31.8346,64.1667,master,assumed,,Choice,"VLV,DCT,FTP"
+"15 bolted joints: pull, studs, margin against opening",nb_MFV,"Studs, main methane valve flanges",12,-,8,60,master,assumed,,Choice,"VLV,DCT,FTP"
+"15 bolted joints: pull, studs, margin against opening",db_MFV,"Stud thread, main methane valve flanges",8,mm,2.9845,14.9225,master,assumed,,Choice,"VLV,DCT,FTP"
+"15 bolted joints: pull, studs, margin against opening",bc_MFV,"Stud circle, main methane valve flanges",67.6486,mm,47.2545,94.509,master,assumed,,Choice,"VLV,DCT,FTP"
+"15 bolted joints: pull, studs, margin against opening",Fs_MFV,"Pressure pull, main methane valve flanges",172.3,kN,,,derived,calculated,p_F2*1e5*pi/4*(Ds_MFV/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust","VLV,DCT,FTP"
+"15 bolted joints: pull, studs, margin against opening",sf_MFV,"Preload over pull, main methane valve flanges",1.708,-,1.4,,derived,calculated,nb_MFV*As(db_MFV)*S_pre/1e3/Fs_MFV,Must exceed SF_sep after thermal loss and scatter,"VLV,DCT,FTP"
+"15 bolted joints: pull, studs, margin against opening",sp_MFV,"Stud spacing over thread, main methane valve flanges",2.214,-,1.95,6,derived,calculated,pi*bc_MFV/nb_MFV/db_MFV,Room for a 12-point nut and a socket,"VLV,DCT,FTP"
+"15 bolted joints: pull, studs, margin against opening",Ds_F6,"Seal diameter, warm methane line flanges",55.7106,mm,38.7984,78.0943,master,assumed,,Choice,"DCT,MCC,FPB"
+"15 bolted joints: pull, studs, margin against opening",nb_F6,"Studs, warm methane line flanges",12,-,8,60,master,assumed,,Choice,"DCT,MCC,FPB"
+"15 bolted joints: pull, studs, margin against opening",db_F6,"Stud thread, warm methane line flanges",8,mm,2.9845,14.9225,master,assumed,,Choice,"DCT,MCC,FPB"
+"15 bolted joints: pull, studs, margin against opening",bc_F6,"Stud circle, warm methane line flanges",79.5866,mm,55.7106,111.421,master,assumed,,Choice,"DCT,MCC,FPB"
+"15 bolted joints: pull, studs, margin against opening",Fs_F6,"Pressure pull, warm methane line flanges",175.3,kN,,,derived,calculated,p_F5*1e5*pi/4*(Ds_F6/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust","DCT,MCC,FPB"
+"15 bolted joints: pull, studs, margin against opening",sf_F6,"Preload over pull, warm methane line flanges",1.679,-,1.4,,derived,calculated,nb_F6*As(db_F6)*S_pre/1e3/Fs_F6,Must exceed SF_sep after thermal loss and scatter,"DCT,MCC,FPB"
+"15 bolted joints: pull, studs, margin against opening",sp_F6,"Stud spacing over thread, warm methane line flanges",2.604,-,1.95,6,derived,calculated,pi*bc_F6/nb_F6/db_F6,Room for a 12-point nut and a socket,"DCT,MCC,FPB"
+"15 bolted joints: pull, studs, margin against opening",Ds_down,"Seal diameter, downcomer to exit ring",37.8036,mm,22.8811,45.7623,master,assumed,,Choice,"DCT,NOZ"
+"15 bolted joints: pull, studs, margin against opening",nb_down,"Studs, downcomer to exit ring",12,-,8,60,master,assumed,,Choice,"DCT,NOZ"
+"15 bolted joints: pull, studs, margin against opening",db_down,"Stud thread, downcomer to exit ring",6,mm,2.9845,14.9225,master,assumed,,Choice,"DCT,NOZ"
+"15 bolted joints: pull, studs, margin against opening",bc_down,"Stud circle, downcomer to exit ring",54.7158,mm,34.3217,68.146,master,assumed,,Choice,"DCT,NOZ"
+"15 bolted joints: pull, studs, margin against opening",Fs_down,"Pressure pull, downcomer to exit ring",114.2,kN,,,derived,calculated,p_F3*1e5*pi/4*(Ds_down/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust","DCT,NOZ"
+"15 bolted joints: pull, studs, margin against opening",sf_down,"Preload over pull, downcomer to exit ring",1.417,-,1.4,,derived,calculated,nb_down*As(db_down)*S_pre/1e3/Fs_down,Must exceed SF_sep after thermal loss and scatter,"DCT,NOZ"
+"15 bolted joints: pull, studs, margin against opening",sp_down,"Stud spacing over thread, downcomer to exit ring",2.387,-,1.95,6,derived,calculated,pi*bc_down/nb_down/db_down,Room for a 12-point nut and a socket,"DCT,NOZ"
+"15 bolted joints: pull, studs, margin against opening",Ds_cap,"Seal diameter, lid of the ox dome",178.075,mm,114.903,229.806,master,assumed,,Outside the opening of the dome: the distributor plate of 340 mm and the outer posts at 342 pass through it,"INJ,GIM"
+"15 bolted joints: pull, studs, margin against opening",d_dome,Opening of the dome under the lid,166.1,mm,,,derived,calculated,Ds_cap-12,"Spigot of the lid, inside the seal","INJ,GIM"
+"15 bolted joints: pull, studs, margin against opening",cl_dome,Room round the posts and the distributor plate in that opening,-1.092,mm,0.994832,,derived,calculated,"d_dome-max(D_c-10,2*n_rows*s_pitch+d_post_o)",What is laid through an opening must be smaller than it,"INJ,GIM"
+"15 bolted joints: pull, studs, margin against opening",nb_cap,"Studs, lid of the ox dome",28,-,8,60,master,assumed,,Choice,"INJ,GIM"
+"15 bolted joints: pull, studs, margin against opening",db_cap,"Stud thread, lid of the ox dome",10,mm,2.9845,14.9225,master,assumed,,Choice,"INJ,GIM"
+"15 bolted joints: pull, studs, margin against opening",bc_cap,"Stud circle, lid of the ox dome",200.956,mm,136.292,273.081,master,assumed,,Room for the seal and its leak groove inside the studs,"INJ,GIM"
+"15 bolted joints: pull, studs, margin against opening",Fs_cap,"Pressure pull, lid of the ox dome",630.9,kN,,,derived,calculated,p_O7*1e5*pi/4*(Ds_cap/1000)**2/1e3,"Pressure on the seal circle, no credit for thrust","INJ,GIM"
+"15 bolted joints: pull, studs, margin against opening",sf_cap,"Preload over pull, lid of the ox dome",1.724,-,1.4,,derived,calculated,nb_cap*As(db_cap)*S_pre/1e3/Fs_cap,Must exceed SF_sep after thermal loss and scatter,"INJ,GIM"
+"15 bolted joints: pull, studs, margin against opening",s_lid,Bending of the lid by the gas alone,144.1,MPa,,348,derived,calculated,.75*p_O7/10*(Ds_cap/2/t_lid)**2,Clamped round plate; the thrust relieves it. Limit Sa_K500_hot,"INJ,GIM"
+"15 bolted joints: pull, studs, margin against opening",floor_cap,Metal left between a stud hole of the lid and the roof of the oxygen inlet,2.886,mm,2.9845,,derived,calculated,z_lid-(z_ipp+t_ipp+2+h_slot_O)-1.7*db_cap,Hole 1.7 diameters deep: 1.5 in thread and the runout,INJ
+"15 bolted joints: pull, studs, margin against opening",sp_cap,"Stud spacing over thread, lid of the ox dome",2.255,-,1.95,6,derived,calculated,pi*bc_cap/nb_cap/db_cap,Room for a 12-point nut and a socket,"INJ,GIM"
+"15 bolted joints: pull, studs, margin against opening",nb_gim,"Studs, thrust cone to injector dome",24,-,12,40,master,assumed,,Choice,"GIM,INJ"
+"15 bolted joints: pull, studs, margin against opening",db_gim,"Stud thread, thrust cone",8,mm,5.96899,11.938,master,assumed,,Choice,"GIM,INJ"
+16 metals: the values sections must use until they show better,Sy_K500_hot,Yield of aged Monel K-500 at 600 K,641,MPa,500,760,master,published,,"https://www.specialmetals.com/documents/technical-bulletins/monel-alloy-k-500.pdf p. 7 Fig. 9: 93 ksi at 620 F, age-hardened bar","OTP,OPB,DCT,INJ"
+16 metals: the values sections must use until they show better,Su_K500_hot,Strength of aged Monel K-500 at 600 K,965,MPa,850,1050,master,published,,https://www.specialmetals.com/documents/technical-bulletins/monel-alloy-k-500.pdf p. 7 Fig. 9: 140 ksi at 620 F,"OTP,OPB,DCT,INJ"
+16 metals: the values sections must use until they show better,Sy_K500_cold,Yield of aged Monel K-500 at 95 K,860,MPa,700,950,master,published,,"https://www.specialmetals.com/documents/technical-bulletins/monel-alloy-k-500.pdf p. 7 Fig. 10: 125 ksi at -290 F, sheet",OTP
+16 metals: the values sections must use until they show better,E_K500,Stiffness of Monel K-500 at 550 K,170,GPa,150,185,master,assumed,,Maker gives 179 GPa cold,"INJ,OTP"
+16 metals: the values sections must use until they show better,k_print,Knock-down of a printed and aged casing against bar,0.75,-,0.6,1,master,assumed,,No published design allowable for printed K-500 at 600 K; https://ntrs.nasa.gov/citations/20230010243 shows laser powder bed stronger than blown powder,"OPB,OTP,INJ,DCT"
+16 metals: the values sections must use until they show better,Sa_K500_hot,"Allowed membrane stress, printed K-500 at 600 K",348.1,MPa,,,derived,calculated,"min(Sy_K500_hot/1.105,Su_K500_hot/1.4)*k_print/1.25","NASA-STD-5012C https://standards.nasa.gov/standard/NASA/NASA-STD-5012: yield 1.105, ultimate 1.40; further 1.25 kept for bending, welds and pressure waves","OPB,OTP,INJ,DCT"
+16 metals: the values sections must use until they show better,Sy_718_hot,Yield of aged alloy 718 at 875 K,860,MPa,700,950,master,published,,"Safe side of 1,020 MPa published at 811 K, https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-718.pdf table 19","FPB,FTP,DCT,INJ"
+16 metals: the values sections must use until they show better,Su_718_hot,Strength of aged alloy 718 at 875 K,1050,MPa,900,1200,master,published,,"Safe side of 1,193 MPa published at 811 K, same table","FPB,FTP,DCT,INJ"
+16 metals: the values sections must use until they show better,Sa_718_hot,"Allowed membrane stress, printed 718 at 875 K",510,MPa,,,derived,calculated,"min(Sy_718_hot/1.105,Su_718_hot/1.4)*.85/1.25","as above, print knock-down 0.85","FPB,FTP,DCT,INJ"
+16 metals: the values sections must use until they show better,pO2_K500,Oxygen pressure at which K-500 rods did not burn when lit,689,bar,689,689,master,published,,https://ntrs.nasa.gov/citations/20100021068: threshold above 68.9 MPa in ambient oxygen. No public test at 600 K and 400 bar,"OTP,OPB,DCT,INJ"
+16 metals: the values sections must use until they show better,T_rub_K500,Interface temperature at which rubbing Monel K-500 takes fire in oxygen,1550,K,1500,1600,master,published,,"https://par.nsf.gov/servlets/purl/10647813 (Garcia Jimenez et al., Tribology International 205, 2025, 110484), section 3.1: melting of Cu2O in the oxide film; the same from 6.9 to 24.2 MPa. Our gas is at 43 MPa, beyond the tests",OTP
+16 metals: the values sections must use until they show better,pO2_718,Oxygen pressure above which alloy 718 rods burn once lit,69,bar,28,69,master,published,,https://ntrs.nasa.gov/citations/20100021068: 2.8 to 6.9 MPa. Six times below our oxygen-rich gas: alloy 718 may not touch it,"OTP,OPB,DCT,INJ,VLV"
+"17 mass targets, section by section",kg_OTP,"Mass target, oxygen turbopump",32.6141,kg,19.5684,52.1825,master,assumed,,"Target until the solids are weighed; the parent model weighs 1,330 kg with part of the walls below the sums here",OTP
+"17 mass targets, section by section",kg_FTP,"Mass target, methane turbopump",25.2298,kg,15.1379,40.3676,master,assumed,,"Target until the solids are weighed; the parent model weighs 1,330 kg with part of the walls below the sums here",FTP
+"17 mass targets, section by section",kg_OPB,"Mass target, oxygen-rich preburner",14.1533,kg,8.49197,22.6452,master,assumed,,"Target until the solids are weighed; the parent model weighs 1,330 kg with part of the walls below the sums here",OPB
+"17 mass targets, section by section",kg_FPB,"Mass target, methane-rich preburner",9.2304,kg,5.53824,14.7686,master,assumed,,"Target until the solids are weighed; the parent model weighs 1,330 kg with part of the walls below the sums here",FPB
+"17 mass targets, section by section",kg_INJ,"Mass target, main injector and hot-gas manifolds",33.2294,kg,24.6144,45.5366,master,assumed,,"Part by part (DUCTS 11, COMBUSTION 5.7 and 13); replaced by the weight of the solids",INJ
+"17 mass targets, section by section",kg_MCC,"Mass target, chamber",26.4605,kg,18.4608,36.9216,master,assumed,,"Part by part (DUCTS 11, COMBUSTION 5.7 and 13); replaced by the weight of the solids",MCC
+"17 mass targets, section by section",kg_NOZ,"Mass target, bell, rings",25.2298,kg,15.1379,40.3676,master,assumed,,"Target until the solids are weighed; the parent model weighs 1,330 kg with part of the walls below the sums here",NOZ
+"17 mass targets, section by section",kg_VLV,"Mass target, valves and actuators",22.8914,kg,13.5379,34.4602,master,assumed,,"Part by part (DUCTS 11, COMBUSTION 5.7 and 13); replaced by the weight of the solids",VLV
+"17 mass targets, section by section",kg_DCT,"Mass target, ducts, lines, heat exchanger",55.3824,kg,30.768,79.9968,master,assumed,,"Part by part (DUCTS 11, COMBUSTION 5.7 and 13); replaced by the weight of the solids",DCT
+"17 mass targets, section by section",kg_IGN,"Mass target, igniters",0.984576,kg,0.61536,1.59994,master,assumed,,"Target until the solids are weighed; the parent model weighs 1,330 kg with part of the walls below the sums here",IGN
+"17 mass targets, section by section",kg_GIM,"Mass target, thrust cone, gimbal, steering",19.3223,kg,11.6918,29.5373,master,assumed,,"Part by part (DUCTS 11, COMBUSTION 5.7 and 13); replaced by the weight of the solids",GIM
+"17 mass targets, section by section",kg_INS,"Mass target, sensors, harness, controller",7.26125,kg,4.43059,11.8149,master,assumed,,"Part by part (DUCTS 11, COMBUSTION 5.7 and 13); replaced by the weight of the solids",INS
+"17 mass targets, section by section",kg_TPS,"Mass target, insulation, shields",2.70758,kg,1.59994,4.30752,master,assumed,,"Target until the solids are weighed; the parent model weighs 1,330 kg with part of the walls below the sums here",TPS
+"17 mass targets, section by section",kg_all,Engine mass target,274.7,kg,,,derived,calculated,kg_OTP+kg_FTP+kg_OPB+kg_FPB+kg_INJ+kg_MCC+kg_NOZ+kg_VLV+kg_DCT+kg_IGN+kg_GIM+kg_INS+kg_TPS,Sum,GIM
+"17 mass targets, section by section",TW,Thrust at sea level over weight,141.2,-,,,derived,calculated,F_sl*1e3/(kg_all*9.80665),"The RD-180 is near 78, the best published engines are above 140: this engine pays for joints that open",GIM

@@ -1,0 +1,1241 @@
+{
+ "units": "mm",
+ "steps": [
+  {
+   "id": "F01.01",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F01.02",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F01.03",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F01.04",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F01.05",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B09.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F01.06",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B12.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F01.07",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B13.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F01.08",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B15.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F01.09",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-R13.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F02.01",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F02.02",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F02.03",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F02.04",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B08.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F02.05",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-B10.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F02.06",
+   "bench": "methane bearings",
+   "add": [
+    "FTP-R14.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F03.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H07.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-B11.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-B16.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H11.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S12.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.06",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S11.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.07",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S10.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.08",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S08.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.09",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S09.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.10",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S16.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.11",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S17.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F03.12",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F17.*"
+   ],
+   "way": "OPEN"
+  },
+  {
+   "id": "F04.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F04.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R17.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F04.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R24.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F04.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R21.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F04.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R15.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F04.06",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R16.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F06.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F06.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S05.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F06.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F04.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F06.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F05.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F07.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H09.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F07.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-K05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F07.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H14.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "together": "one solid with FTP-H09"
+  },
+  {
+   "id": "F07.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H12.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F07.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-K07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F08.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R22.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F08.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F08.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R12.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F09.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H10.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F09.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-N05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F09.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-K06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F09.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F09.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F09.06",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F09.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F10.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-N02.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F10.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-N03.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F10.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-N06.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F10.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-N07.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F10.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-N04.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F11.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R05.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F11.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R09.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F11.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R20.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F11.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R10.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F11.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R11.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F12.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-N01.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F12.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H13.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F12.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S15.*"
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "F13.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R18.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F13.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S04.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F13.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R23.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F13.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F13.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R19.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F14.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-V02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ],
+   "together": "one solid with FTP-H08"
+  },
+  {
+   "id": "F14.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F14.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-K04.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F14.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F14.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F12.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F14.06",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F14.07",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H04.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-V01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ],
+   "together": "one solid with FTP-H04"
+  },
+  {
+   "id": "F15.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-V03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ],
+   "together": "one solid with FTP-H04"
+  },
+  {
+   "id": "F15.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H05.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.06",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S06.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.07",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S07.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.08",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.09",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S13.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.10",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S14.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.11",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-B14.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.12",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-K03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.13",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F10.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F15.14",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F11.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F16.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F16.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F16.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R07.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F16.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-R08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F17.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H03.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F17.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-S01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F17.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F16.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F17.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F14.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F17.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F15.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F18.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F18.02",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F18.03",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-H15.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F18.04",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-K02.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F18.05",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-K01.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F18.06",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F13.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F18.07",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-F08.*"
+   ],
+   "way": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "F18b.01",
+   "bench": "methane turbopump",
+   "add": [
+    "FTP-Q01.*"
+   ],
+   "way": "OPEN"
+  }
+ ]
+}
