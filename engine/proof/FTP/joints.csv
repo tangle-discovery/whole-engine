@@ -1,15 +1,16 @@
 a,b,kind,least,most,on,joint,state
-FTP-K01.*,FTP-H01.*,fixed,0,0.02,,J-IF11,at 20 C
+FTP-K07.*,FTP-H09.*,fixed,0,0.02,,J-A60,at 20 C
+FTP-Q01.*,FTP-F08.*,fixed,0.0,0.42,round,J-CP08,at 20 C
 FTP-R01.*,FTP-R04.*,fixed,0.0,0.041,round,J-F01,at 20 C
-FTP-R07.*,FTP-R01.*,fixed,-0.8,0.02,,J-F01;J-F51,at 20 C
 FTP-R08.*,FTP-R01.*,fixed,-0.8,0.02,,J-F01,at 20 C
+FTP-R07.*,FTP-R01.*,fixed,-0.8,0.02,,J-F01;J-F51,at 20 C
 FTP-R02.*,FTP-R04.*,fixed,0.0,0.032,round,J-F02,at 20 C
 FTP-R03.*,FTP-R04.*,fixed,0.0,0.032,round,J-F03,at 20 C
 FTP-R06.*,FTP-R04.*,fixed,0,0.02,,J-F04,at 20 C
 FTP-R09.*,FTP-R04.*,fixed,-0.8,0.02,,J-F04,at 20 C
 FTP-R05.*,FTP-R06.*,fixed,0,0.02,,J-F05,at 20 C
-FTP-R10.*,FTP-R05.*,fixed,-0.8,0.02,,J-F05,at 20 C
 FTP-R09.*,FTP-R05.*,fixed,-0.8,0.02,,J-F05,at 20 C
+FTP-R10.*,FTP-R05.*,fixed,-0.8,0.02,,J-F05,at 20 C
 FTP-B01.*,FTP-R04.*,fixed,-0.037,0,round,J-F06,at 20 C
 FTP-R15.*,FTP-R04.*,fixed,-0.8,0.02,,J-F06,at 20 C
 FTP-B05.*,FTP-R04.*,fixed,-0.037,0,round,J-F07,at 20 C
@@ -31,42 +32,42 @@ FTP-S13.*,FTP-S02.*,fixed,0,0.02,,J-F15,at 20 C
 FTP-S14.*,FTP-S02.*,fixed,0,0.02,,J-F15,at 20 C
 FTP-R19.*,FTP-S06.*,moving,0.1,0.16,round,J-F16,rest
 FTP-R01.*,FTP-H02.*,moving,0.28,0.45,round,J-F17,running
+FTP-F08.*,FTP-H01.*,fixed,-0.8,0.02,,J-F18,at 20 C
+FTP-F08.*,FTP-H03.*,fixed,-0.8,0.02,,J-F18,at 20 C
 FTP-H01.*,FTP-H03.*,fixed,0.0,0.09,round,J-F18,at 20 C
 FTP-K02.*,FTP-H01.*,fixed,0,0.02,,J-F18,at 20 C
 FTP-K02.*,FTP-H03.*,fixed,0,0.02,,J-F18,at 20 C
-FTP-F08.*,FTP-H01.*,fixed,-0.8,0.02,,J-F18,at 20 C
-FTP-F08.*,FTP-H03.*,fixed,-0.8,0.02,,J-F18,at 20 C
+FTP-F12.*,FTP-H03.*,fixed,0,0.02,,J-F19,at 20 C
+FTP-F12.*,FTP-H04.*,fixed,0,0.02,,J-F19,at 20 C
 FTP-H03.*,FTP-H04.*,fixed,0.0,0.101,round,J-F19,at 20 C
 FTP-K03.*,FTP-H03.*,fixed,0,0.02,,J-F19,at 20 C
 FTP-K03.*,FTP-H04.*,fixed,0,0.02,,J-F19,at 20 C
-FTP-F12.*,FTP-H03.*,fixed,0,0.02,,J-F19,at 20 C
-FTP-F12.*,FTP-H04.*,fixed,0,0.02,,J-F19,at 20 C
+FTP-F12.*,FTP-H08.*,fixed,0,0.02,,J-F20,at 20 C
 FTP-H04.*,FTP-H08.*,fixed,0.0,0.101,round,J-F20,at 20 C
 FTP-K03.*,FTP-H08.*,fixed,0,0.02,,J-F20,at 20 C
-FTP-F12.*,FTP-H08.*,fixed,0,0.02,,J-F20,at 20 C
-FTP-H08.*,FTP-H06.*,fixed,0.0,0.101,round,J-F21,at 20 C
-FTP-K07.*,FTP-H08.*,fixed,0,0.02,,J-F21,at 20 C
-FTP-F01.*,FTP-H08.*,fixed,-0.8,0.02,,J-F21,at 20 C
 FTP-F01.*,FTP-H06.*,fixed,-0.8,0.02,,J-F21,at 20 C
-FTP-K04.*,FTP-H08.*,fixed,0,0.02,,J-F21,at 20 C
+FTP-F01.*,FTP-H08.*,fixed,-0.8,0.02,,J-F21,at 20 C
+FTP-H08.*,FTP-H06.*,fixed,0.0,0.101,round,J-F21,at 20 C
 FTP-K04.*,FTP-H06.*,fixed,0,0.02,,J-F21,at 20 C
+FTP-K04.*,FTP-H08.*,fixed,0,0.02,,J-F21,at 20 C
+FTP-K07.*,FTP-H08.*,fixed,0,0.02,,J-F21,at 20 C
 FTP-H05.*,FTP-H04.*,fixed,0.0,0.075,round,J-F22,at 20 C
-FTP-H06.*,FTP-H07.*,fixed,0.0,0.064,round,J-F23,at 20 C
 FTP-F04.*,FTP-H06.*,fixed,-0.8,0.02,,J-F23,at 20 C
 FTP-F04.*,FTP-H07.*,fixed,-0.8,0.02,,J-F23,at 20 C
+FTP-H06.*,FTP-H07.*,fixed,0.0,0.064,round,J-F23,at 20 C
 FTP-H07.*,FTP-H09.*,fixed,0,0.1,,J-F24,at 20 C
 FTP-H11.*,FTP-H07.*,fixed,0,0.02,,J-F24,at 20 C
 FTP-H11.*,FTP-H09.*,fixed,0,0.02,,J-F24,at 20 C
 FTP-K05.*,FTP-H07.*,fixed,0,0.02,,J-F24,at 20 C
 FTP-K05.*,FTP-H09.*,fixed,0,0.02,,J-F24,at 20 C
-FTP-H09.*,FTP-H10.*,fixed,0.0,0.101,round,J-F25,at 20 C
 FTP-F06.*,FTP-H09.*,fixed,-0.8,0.02,,J-F25,at 20 C
 FTP-F06.*,FTP-H10.*,fixed,-0.8,0.02,,J-F25,at 20 C
+FTP-H09.*,FTP-H10.*,fixed,0.0,0.101,round,J-F25,at 20 C
 FTP-K06.*,FTP-H09.*,fixed,0,0.02,,J-F25,at 20 C
 FTP-K06.*,FTP-H10.*,fixed,0,0.02,,J-F25,at 20 C
 FTP-N01.*,FTP-H10.*,fixed,0.0,0.168,round,J-F26,at 20 C
-FTP-N06.*,FTP-N01.*,fixed,0,0.02,,J-F26,at 20 C
 FTP-N06.*,FTP-H10.*,fixed,0,0.02,,J-F26,at 20 C
+FTP-N06.*,FTP-N01.*,fixed,0,0.02,,J-F26,at 20 C
 FTP-N02.*,FTP-H10.*,fixed,0.0,0.168,round,J-F27,at 20 C
 FTP-R05.*,FTP-N04.*,moving,0.33,0.47,round,J-F28,rest
 FTP-R06.*,FTP-N05.*,moving,0.33,0.47,round,J-F29,rest
@@ -75,7 +76,6 @@ FTP-R24.*,FTP-S10.*,fixed,0.0,0.8,,J-F31,at 20 C
 FTP-S11.*,FTP-S10.*,fixed,-0.01,0.02,,J-F31;J-F56,at 20 C
 FTP-R18.*,FTP-S04.*,moving,0.0,0.18,,J-F32,rest
 FTP-R18.*,FTP-S05.*,moving,0.0,0.18,,J-F33,rest
-FTP-K07.*,FTP-H09.*,fixed,0,0.02,,J-A60,at 20 C
 FTP-B03.*,FTP-B01.*,fixed,0,0.04,round,J-F40,at 20 C
 FTP-B03.*,FTP-B02.*,fixed,0,0.04,round,J-F40,at 20 C
 FTP-B03.*,FTP-B04.*,fixed,0,0.04,round,J-F40,at 20 C
@@ -115,22 +115,22 @@ FTP-S05.*,FTP-H06.*,fixed,-0.034,0,round,J-F53,at 20 C
 FTP-S06.*,FTP-H05.*,fixed,-0.034,0,round,J-F53,at 20 C
 FTP-S07.*,FTP-H05.*,fixed,-0.034,0,round,J-F53,at 20 C
 FTP-S07.*,FTP-R02.*,moving,0.1,0.18,round,J-F54,running
+FTP-H12.*,FTP-H07.*,fixed,-0.0225,0.012,round,J-F55,at 20 C
 FTP-S08.*,FTP-H07.*,fixed,-0.0225,0.012,round,J-F55,at 20 C
 FTP-S12.*,FTP-H07.*,fixed,-0.0225,0.012,round,J-F55,at 20 C
-FTP-H12.*,FTP-H07.*,fixed,-0.0225,0.012,round,J-F55,at 20 C
 FTP-S11.*,FTP-S12.*,fixed,-0.01,0.02,,J-F56,at 20 C
 FTP-H12.*,FTP-R06.*,fixed,0,2.2,,J-F57,at 20 C
 FTP-H14.*,FTP-R06.*,fixed,0,2.2,,J-F57,at 20 C
+FTP-N02.*,FTP-N03.*,fixed,0,9.0,,J-F58,at 20 C
 FTP-N02.*,FTP-R05.*,fixed,0,9.0,,J-F58,at 20 C
 FTP-N02.*,FTP-R06.*,fixed,0,9.0,,J-F58,at 20 C
-FTP-N02.*,FTP-N03.*,fixed,0,9.0,,J-F58,at 20 C
-FTP-N01.*,FTP-R05.*,fixed,0,9.0,,J-F59,at 20 C
 FTP-N01.*,FTP-H13.*,fixed,0,9.0,,J-F59,at 20 C
+FTP-N01.*,FTP-R05.*,fixed,0,9.0,,J-F59,at 20 C
 FTP-N03.*,FTP-R12.*,moving,0.15,0.25,round,J-F60,running
 FTP-N04.*,FTP-H10.*,fixed,0,0.15,,J-F61,at 20 C
 FTP-N05.*,FTP-H10.*,fixed,0,0.15,,J-F61,at 20 C
-FTP-V02.*,FTP-H06.*,fixed,0.0,0.075,round,J-F63,at 20 C
 FTP-F13.*,FTP-H06.*,fixed,0.0,0.075,round,J-F63,at 20 C
+FTP-V02.*,FTP-H06.*,fixed,0.0,0.075,round,J-F63,at 20 C
 FTP-V01.*,FTP-R02.*,fixed,0,8.0,round,J-F64,at 20 C
 FTP-V02.*,FTP-R03.*,fixed,0,8.0,round,J-F64,at 20 C
 FTP-H02.*,FTP-H01.*,fixed,-0.034,0,round,J-F66,at 20 C
@@ -143,15 +143,15 @@ FTP-R05.*,FTP-R06.*,fixed,0.0,0.036,round,J-F69,at 20 C
 FTP-S08.*,FTP-S09.*,fixed,0,0.06,round,J-F70,at 20 C
 FTP-S15.*,FTP-R05.*,moving,0.18,0.3,round,J-F71,running
 FTP-S15.*,FTP-H13.*,fixed,0,0.06,round,J-F72,at 20 C
-FTP-Q01.*,FTP-F08.*,fixed,0.0,0.42,round,J-CP08,at 20 C
-FTP-H03.*,FTP-H08.*,fixed,0.0,0.111,round,J-F73,at 20 C
-FTP-F16.*,FTP-H03.*,fixed,0,0.02,,J-F73,at 20 C
 FTP-F14.*,FTP-H03.*,fixed,-0.8,0.02,,J-F73,at 20 C
 FTP-F14.*,FTP-H08.*,fixed,-0.8,0.02,,J-F73,at 20 C
+FTP-F16.*,FTP-H03.*,fixed,0,0.02,,J-F73,at 20 C
+FTP-H03.*,FTP-H08.*,fixed,0.0,0.111,round,J-F73,at 20 C
 FTP-S04.*,FTP-H06.*,fixed,0.0,0.075,round,J-F74,at 20 C
 FTP-R17.*,FTP-S16.*,moving,0.09,0.13,round,J-F75,rest
+FTP-F17.*,FTP-H07.*,fixed,-0.0225,0.012,round,J-F76,at 20 C
+FTP-F17.*,FTP-S16.*,fixed,-0.0225,0.012,round,J-F76,at 20 C
 FTP-S16.*,FTP-H07.*,fixed,-0.0225,0.012,round,J-F76,at 20 C
 FTP-S17.*,FTP-H07.*,fixed,-0.0225,0.012,round,J-F76,at 20 C
 FTP-S17.*,FTP-S16.*,fixed,-0.0225,0.012,round,J-F76,at 20 C
-FTP-F17.*,FTP-H07.*,fixed,-0.0225,0.012,round,J-F76,at 20 C
-FTP-F17.*,FTP-S16.*,fixed,-0.0225,0.012,round,J-F76,at 20 C
+FTP-K01.*,FTP-H01.*,fixed,0,0.02,,J-IF11,at 20 C

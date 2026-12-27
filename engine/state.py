@@ -27,7 +27,7 @@ def solids(parts):
     for f in glob.glob(os.path.join(H,'proof','*','parts.checked.json')):
         q=json.load(open(f)); files=json.load(open(os.path.join(os.path.dirname(f),'files.json'))) if os.path.exists(os.path.join(os.path.dirname(f),'files.json')) else {}
         text=json.dumps(q.get('refused',[]))
-        for i,x in files.items(): seen[i]=(x,i in text)
+        for i,x in files.items(): seen.setdefault(i,[]).append((x,i in text))        # one kind may be read in its section and again between sections: every reading counts
     o={}
     for p in parts:
         i=p['id']
@@ -36,8 +36,8 @@ def solids(parts):
         if len(twin[h[i]])>1: K=[k for k in twin[h[i]] if k!=i]; w.append(f"same bytes as {', '.join(K[:3])}"+(f' and {len(K)-3} more' if len(K)>3 else ''))
         if w: o[i]=('refused','; '.join(w))
         elif i not in seen: o[i]=('unread','bench.py parts has not read it')
-        elif seen[i][0]!=h[i]: o[i]=('unread','changed since it was read')
-        else: o[i]=('refused','bench.py refuses it') if seen[i][1] else ('good','')
+        elif any(x!=h[i] for x,_ in seen[i]): o[i]=('unread','changed since it was read')
+        else: o[i]=('refused','bench.py refuses it') if any(bad for _,bad in seen[i]) else ('good','')
     return o
 NEED=('part','solid_sha256','load_case','worst_place','method','inputs','result','unit','limit','limit_source','margin','rerun','written_by','read_by','verdict')
 def packs(parts,v):

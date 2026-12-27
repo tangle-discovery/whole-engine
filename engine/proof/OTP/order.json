@@ -186,80 +186,70 @@
    "bench": "oxygen turbopump",
    "add": [
     "OTP-H06.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A03.02",
    "bench": "oxygen turbopump",
    "add": [
     "OTP-B11.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A03.03",
    "bench": "oxygen turbopump",
    "add": [
     "OTP-B16.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A03.04",
    "bench": "oxygen turbopump",
    "add": [
     "OTP-H09.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A03.05",
    "bench": "oxygen turbopump",
    "add": [
     "OTP-S07.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A03.06",
    "bench": "oxygen turbopump",
    "add": [
     "OTP-S08.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A03.07",
    "bench": "oxygen turbopump",
    "add": [
     "OTP-S11.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A03.08",
    "bench": "oxygen turbopump",
    "add": [
     "OTP-S12.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A03.09",
    "bench": "oxygen turbopump",
    "add": [
     "OTP-R23.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A03.10",
    "bench": "oxygen turbopump",
    "add": [
     "OTP-F15.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A04.01",
@@ -868,8 +858,7 @@
    "bench": "oxygen turbopump",
    "add": [
     "OTP-Q01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A14.01",
@@ -1020,16 +1009,14 @@
    "bench": "oxygen turbopump",
    "add": [
     "OTP-F13.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "A16.02",
    "bench": "oxygen turbopump",
    "add": [
     "OTP-K01.*"
-   ],
-   "way": "OPEN"
+   ]
   }
  ]
 }

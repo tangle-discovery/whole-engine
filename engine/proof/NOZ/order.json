@@ -6,136 +6,119 @@
    "bench": "bell",
    "add": [
     "NOZ-H05.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.02",
    "bench": "bell",
    "add": [
     "NOZ-H01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.03",
    "bench": "bell",
    "add": [
     "NOZ-H02.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.04",
    "bench": "bell",
    "add": [
     "NOZ-H06.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.05",
    "bench": "bell",
    "add": [
     "NOZ-H03.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.06",
    "bench": "bell",
    "add": [
     "NOZ-H07.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.07",
    "bench": "bell",
    "add": [
     "NOZ-H08.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.08",
    "bench": "bell",
    "add": [
     "NOZ-H09.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.09",
    "bench": "bell",
    "add": [
     "NOZ-H10.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.10",
    "bench": "bell",
    "add": [
     "NOZ-H11.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.11",
    "bench": "bell",
    "add": [
     "NOZ-H14.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.12",
    "bench": "bell",
    "add": [
     "NOZ-H04.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.13",
    "bench": "bell",
    "add": [
     "NOZ-H12.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.14",
    "bench": "bell",
    "add": [
     "NOZ-H13.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.15",
    "bench": "bell",
    "add": [
     "NOZ-F01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.16",
    "bench": "bell",
    "add": [
     "NOZ-F02.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "N01.17",
    "bench": "bell",
    "add": [
     "NOZ-H15.*"
-   ],
-   "way": "OPEN"
+   ]
   }
  ]
 }

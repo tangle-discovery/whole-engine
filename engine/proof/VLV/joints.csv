@@ -1,10 +1,13 @@
 a,b,kind,least,most,on,joint,state
+VLV-Q01.*,VLV-A11.*,fixed,0.0,0.42,round,J-CP08,at 20 C
+VLV-Q01.*,VLV-B10.*,fixed,0.0,0.42,round,J-CP08,at 20 C
+VLV-Q01.*,VLV-E11.*,fixed,0.0,0.42,round,J-CP08,at 20 C
 VLV-A02.*,VLV-A04.*,fixed,0.0,0.0,,J-V03,at 20 C
-VLV-A03.*,VLV-A09.*,moving,-0.0165,0.075,round,J-V04;J-V23,running
 VLV-A07.*,VLV-A03.*,fixed,0,0.02,,J-V04,at 20 C
+VLV-A03.*,VLV-A09.*,moving,-0.0165,0.075,round,J-V04;J-V23,running
 VLV-A05.*,VLV-A01.*,fixed,0.0,0.079,round,J-V05,at 20 C
-VLV-A08.*,VLV-A05.*,fixed,0,0.02,,J-V05,at 20 C
 VLV-A08.*,VLV-A01.*,fixed,0,0.02,,J-V05,at 20 C
+VLV-A08.*,VLV-A05.*,fixed,0,0.02,,J-V05,at 20 C
 VLV-A11.*,VLV-A05.*,fixed,-0.8,0.02,,J-V05,at 20 C
 VLV-E10.*,VLV-A03.*,fixed,0,0.06,round,J-V06,at 20 C
 VLV-E01.*,VLV-E09.*,fixed,0.0,0.106,round,J-V07,at 20 C
@@ -12,8 +15,8 @@ VLV-E11.*,VLV-E01.*,fixed,-0.8,0.02,,J-V07,at 20 C
 VLV-E11.*,VLV-E09.*,fixed,-0.8,0.02,,J-V07,at 20 C
 VLV-B02.*,VLV-B04.*,fixed,0.0,0.0,,J-V10,at 20 C
 VLV-C02.*,VLV-C09.*,moving,0.0,0.075,round,J-V11,running
-VLV-C07.*,VLV-C02.*,fixed,0,0.02,,J-V11,at 20 C
 VLV-C07.*,VLV-C01.*,fixed,0,0.02,,J-V11,at 20 C
+VLV-C07.*,VLV-C02.*,fixed,0,0.02,,J-V11,at 20 C
 VLV-D02.*,VLV-D09.*,moving,0.0,0.075,round,J-V12,running
 VLV-D07.*,VLV-D02.*,fixed,0,0.02,,J-V12,at 20 C
 VLV-A02.*,VLV-A03.*,fixed,0.0,0.09,round,J-V20,at 20 C
@@ -29,22 +32,22 @@ VLV-A07.*,VLV-A16.*,fixed,0.0,0.089,round,J-V22,at 20 C
 VLV-A16.*,VLV-A01.*,fixed,0,0.02,,J-V22,at 20 C
 VLV-A09.*,VLV-A01.*,fixed,-0.0165,0.008,round,J-V23,at 20 C
 VLV-B09.*,VLV-B03.*,fixed,-0.0165,0.008,round,J-V23,at 20 C
-VLV-A05.*,VLV-A10.*,fixed,-0.0195,0.079,round,J-V24;J-V55,at 20 C
 VLV-B05.*,VLV-B01.*,fixed,0.0,0.079,round,J-V24,at 20 C
 VLV-B08.*,VLV-B05.*,fixed,0,0.02,,J-V24,at 20 C
 VLV-B10.*,VLV-B05.*,fixed,-0.8,0.02,,J-V24,at 20 C
+VLV-A05.*,VLV-A10.*,fixed,-0.0195,0.079,round,J-V24;J-V55,at 20 C
 VLV-C03.*,VLV-C02.*,fixed,0.0,0.05,round,J-V25,at 20 C
-VLV-D03.*,VLV-D02.*,fixed,0.0,0.05,round,J-V25,at 20 C
-VLV-C05.*,VLV-C02.*,fixed,0.0,0.05,round,J-V25,at 20 C
 VLV-C05.*,VLV-C01.*,fixed,0.0,0.05,round,J-V25,at 20 C
-VLV-D05.*,VLV-D02.*,fixed,0.0,0.05,round,J-V25,at 20 C
-VLV-C12.*,VLV-C03.*,fixed,0,0.02,,J-V25,at 20 C
-VLV-C12.*,VLV-D03.*,fixed,0,0.02,,J-V25,at 20 C
+VLV-C05.*,VLV-C02.*,fixed,0.0,0.05,round,J-V25,at 20 C
 VLV-C12.*,VLV-C02.*,fixed,0,0.02,,J-V25,at 20 C
+VLV-C12.*,VLV-C03.*,fixed,0,0.02,,J-V25,at 20 C
 VLV-C12.*,VLV-D02.*,fixed,0,0.02,,J-V25,at 20 C
+VLV-C12.*,VLV-D03.*,fixed,0,0.02,,J-V25,at 20 C
+VLV-D03.*,VLV-D02.*,fixed,0.0,0.05,round,J-V25,at 20 C
+VLV-D05.*,VLV-D02.*,fixed,0.0,0.05,round,J-V25,at 20 C
 VLV-C04.*,VLV-C01.*,fixed,0.0,0.059,round,J-V26,at 20 C
-VLV-D04.*,VLV-D01.*,fixed,0.0,0.059,round,J-V26,at 20 C
 VLV-C08.*,VLV-C04.*,fixed,0.0,0.059,round,J-V26,at 20 C
+VLV-D04.*,VLV-D01.*,fixed,0.0,0.059,round,J-V26,at 20 C
 VLV-D08.*,VLV-D04.*,fixed,0.0,0.059,round,J-V26,at 20 C
 VLV-E09.*,VLV-A01.*,fixed,0.0,0.106,round,J-V27,at 20 C
 VLV-E09.*,VLV-B01.*,fixed,0.0,0.106,round,J-V27,at 20 C
@@ -67,8 +70,8 @@ VLV-E08.*,VLV-E01.*,fixed,0.0,0.059,round,J-V29,at 20 C
 VLV-E10.*,VLV-E01.*,fixed,0.0,0.059,round,J-V29,at 20 C
 VLV-E12.*,VLV-E01.*,fixed,0.0,0.059,round,J-V29,at 20 C
 VLV-E13.*,VLV-E01.*,fixed,0.0,0.059,round,J-V29,at 20 C
-VLV-E14.*,VLV-E02.*,fixed,-0.8,0.02,,J-V29,at 20 C
 VLV-E14.*,VLV-E01.*,fixed,-0.8,0.02,,J-V29,at 20 C
+VLV-E14.*,VLV-E02.*,fixed,-0.8,0.02,,J-V29,at 20 C
 VLV-A12.*,VLV-A07.*,fixed,0,0.02,,J-V30,at 20 C
 VLV-P02.*,VLV-P01.*,fixed,0.0,0.061,round,J-V31,at 20 C
 VLV-P02.*,VLV-P17.*,fixed,0.0,0.061,round,J-V31,at 20 C
@@ -79,32 +82,29 @@ VLV-P05.*,VLV-P01.*,fixed,0.0,0.061,round,J-V31,at 20 C
 VLV-P05.*,VLV-P17.*,fixed,0.0,0.061,round,J-V31,at 20 C
 VLV-P06.*,VLV-P01.*,fixed,0.0,0.061,round,J-V31,at 20 C
 VLV-P06.*,VLV-P17.*,fixed,0.0,0.061,round,J-V31,at 20 C
-VLV-P16.*,VLV-P02.*,fixed,-0.8,0.02,,J-V31,at 20 C
 VLV-P16.*,VLV-P01.*,fixed,-0.8,0.02,,J-V31,at 20 C
+VLV-P16.*,VLV-P02.*,fixed,-0.8,0.02,,J-V31,at 20 C
 VLV-P16.*,VLV-P17.*,fixed,-0.8,0.02,,J-V31,at 20 C
 VLV-P15.*,VLV-P01.*,fixed,0.0,0.294,round,J-V32,at 20 C
 VLV-P15.*,VLV-P17.*,fixed,0.0,0.294,round,J-V32,at 20 C
-VLV-Q01.*,VLV-A11.*,fixed,0.0,0.42,round,J-CP08,at 20 C
-VLV-Q01.*,VLV-B10.*,fixed,0.0,0.42,round,J-CP08,at 20 C
-VLV-Q01.*,VLV-E11.*,fixed,0.0,0.42,round,J-CP08,at 20 C
+VLV-A16.*,VLV-B01.*,fixed,0,0.02,,J-V50,at 20 C
+VLV-B07.*,VLV-A16.*,fixed,0.0,0.089,round,J-V50,at 20 C
 VLV-B07.*,VLV-B01.*,fixed,0.0,0.089,round,J-V50,at 20 C
 VLV-B07.*,VLV-B03.*,fixed,0.0,0.089,round,J-V50,at 20 C
-VLV-B07.*,VLV-A16.*,fixed,0.0,0.089,round,J-V50,at 20 C
-VLV-A16.*,VLV-B01.*,fixed,0,0.02,,J-V50,at 20 C
-VLV-C06.*,VLV-C03.*,moving,0.0,0.061,round,J-V51,running
-VLV-C06.*,VLV-A16.*,moving,0.0,0.061,round,J-V51,running
-VLV-D06.*,VLV-D03.*,moving,0.0,0.061,round,J-V51,running
-VLV-D06.*,VLV-A16.*,moving,0.0,0.061,round,J-V51,running
 VLV-A16.*,VLV-C01.*,fixed,0,0.02,,J-V51,at 20 C
 VLV-A16.*,VLV-D01.*,fixed,0,0.02,,J-V51,at 20 C
+VLV-C06.*,VLV-A16.*,moving,0.0,0.061,round,J-V51,running
+VLV-C06.*,VLV-C03.*,moving,0.0,0.061,round,J-V51,running
+VLV-D06.*,VLV-A16.*,moving,0.0,0.061,round,J-V51,running
+VLV-D06.*,VLV-D03.*,moving,0.0,0.061,round,J-V51,running
 VLV-A13.*,VLV-A01.*,fixed,-0.0195,0.01,round,J-V52,at 20 C
 VLV-A13.*,VLV-A10.*,fixed,-0.0195,0.01,round,J-V52,at 20 C
 VLV-A14.*,VLV-A01.*,fixed,0.0,0.106,round,J-V53,at 20 C
 VLV-A14.*,VLV-A04.*,fixed,0.0,0.106,round,J-V53,at 20 C
-VLV-A15.*,VLV-A03.*,fixed,0,0.15,,J-V54,at 20 C
 VLV-A15.*,VLV-A01.*,fixed,0,0.15,,J-V54,at 20 C
-VLV-B14.*,VLV-B03.*,fixed,0,0.15,,J-V54,at 20 C
+VLV-A15.*,VLV-A03.*,fixed,0,0.15,,J-V54,at 20 C
 VLV-B14.*,VLV-B01.*,fixed,0,0.15,,J-V54,at 20 C
+VLV-B14.*,VLV-B03.*,fixed,0,0.15,,J-V54,at 20 C
 VLV-B11.*,VLV-B05.*,fixed,-0.0195,0.01,round,J-V55,at 20 C
 VLV-B02.*,VLV-B03.*,fixed,0.0,0.075,round,J-V56,at 20 C
 VLV-B02.*,VLV-B11.*,fixed,0.0,0.075,round,J-V56,at 20 C
@@ -119,9 +119,9 @@ VLV-C10.*,VLV-C03.*,fixed,0.0,0.05,round,J-V60,at 20 C
 VLV-C10.*,VLV-C11.*,fixed,0.0,0.05,round,J-V60,at 20 C
 VLV-D10.*,VLV-D03.*,fixed,0.0,0.05,round,J-V60,at 20 C
 VLV-D10.*,VLV-D11.*,fixed,0.0,0.05,round,J-V60,at 20 C
-VLV-C11.*,VLV-C03.*,fixed,0.0,0.059,round,J-V61,at 20 C
 VLV-C11.*,VLV-C01.*,fixed,0.0,0.059,round,J-V61,at 20 C
-VLV-D11.*,VLV-D03.*,fixed,0.0,0.059,round,J-V61,at 20 C
+VLV-C11.*,VLV-C03.*,fixed,0.0,0.059,round,J-V61,at 20 C
 VLV-D11.*,VLV-D01.*,fixed,0.0,0.059,round,J-V61,at 20 C
+VLV-D11.*,VLV-D03.*,fixed,0.0,0.059,round,J-V61,at 20 C
 VLV-C12.*,VLV-D02.*,fixed,-0.006,0.008,round,J-V62,at 20 C
 VLV-C12.*,VLV-D03.*,fixed,-0.006,0.008,round,J-V62,at 20 C

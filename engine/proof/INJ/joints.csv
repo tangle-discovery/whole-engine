@@ -1,14 +1,16 @@
 a,b,kind,least,most,on,joint,state
+INJ-Q01.*,INJ-F07.*,fixed,0.0,0.42,round,J-CP09,at 20 C
+INJ-Q01.*,INJ-K05.*,fixed,0.0,0.42,round,J-CP09,at 20 C
 INJ-K03.*,INJ-H01.*,fixed,0,0.02,,J-IF01,at 20 C
-INJ-H02.*,INJ-H01.*,fixed,0.0,0.111,round,J-J01,at 20 C
-INJ-K01.*,INJ-H02.*,fixed,0,0.02,,J-J01,at 20 C
-INJ-K01.*,INJ-H01.*,fixed,0,0.02,,J-J01,at 20 C
-INJ-F05.*,INJ-H02.*,fixed,0,0.02,,J-J01,at 20 C
-INJ-F05.*,INJ-H01.*,fixed,0,0.02,,J-J01,at 20 C
-INJ-F01.*,INJ-H02.*,fixed,-0.8,0.02,,J-J01,at 20 C
 INJ-F01.*,INJ-H01.*,fixed,-0.8,0.02,,J-J01,at 20 C
-INJ-K05.*,INJ-H02.*,fixed,0,0.02,,J-J01;J-A60,at 20 C
+INJ-F01.*,INJ-H02.*,fixed,-0.8,0.02,,J-J01,at 20 C
+INJ-F05.*,INJ-H01.*,fixed,0,0.02,,J-J01,at 20 C
+INJ-F05.*,INJ-H02.*,fixed,0,0.02,,J-J01,at 20 C
+INJ-H02.*,INJ-H01.*,fixed,0.0,0.111,round,J-J01,at 20 C
+INJ-K01.*,INJ-H01.*,fixed,0,0.02,,J-J01,at 20 C
+INJ-K01.*,INJ-H02.*,fixed,0,0.02,,J-J01,at 20 C
 INJ-K05.*,INJ-H01.*,fixed,0,0.02,,J-J01,at 20 C
+INJ-K05.*,INJ-H02.*,fixed,0,0.02,,J-J01;J-A60,at 20 C
 INJ-J01.*,INJ-J03.*,fixed,0,1.1,round,J-J03,at 20 C
 INJ-J01.*,INJ-J08.*,fixed,0,1.1,round,J-J03,at 20 C
 INJ-J02.*,INJ-J01.*,fixed,-0.0145,0.0,round,J-J04,at 20 C
@@ -16,39 +18,37 @@ INJ-J07.*,INJ-J01.*,fixed,0,0.02,,J-J05,at 20 C
 INJ-J03.*,INJ-J05.*,fixed,0,0.05,round,J-J06,at 20 C
 INJ-J06.*,INJ-J05.*,fixed,-0.8,0.02,,J-J06;J-J16,at 20 C
 INJ-J05.*,INJ-H01.*,moving,1.16,1.31,round,J-J07,rest
-INJ-K06.*,INJ-J05.*,fixed,0,0.12,,J-J07;J-CH10,at 20 C
 INJ-K06.*,INJ-H01.*,fixed,0,0.12,,J-J07;J-CH10,at 20 C
+INJ-K06.*,INJ-J05.*,fixed,0,0.12,,J-J07;J-CH10,at 20 C
 INJ-H07.*,INJ-H01.*,fixed,0.0,0.111,round,J-J08,at 20 C
 INJ-H08.*,INJ-H07.*,fixed,0,0.02,,J-J08,at 20 C
-INJ-F08.*,INJ-H07.*,fixed,-0.8,0.02,,J-J08;J-CH12,at 20 C
 INJ-F08.*,INJ-H01.*,fixed,-0.8,0.02,,J-J08;J-CH12,at 20 C
+INJ-F08.*,INJ-H07.*,fixed,-0.8,0.02,,J-J08;J-CH12,at 20 C
 INJ-H04.*,INJ-H01.*,fixed,0.0,0.208,round,J-J09,at 20 C
-INJ-F09.*,INJ-H04.*,fixed,-0.8,0.02,,J-J09;J-CH13,at 20 C
 INJ-F09.*,INJ-H01.*,fixed,-0.8,0.02,,J-J09;J-CH13,at 20 C
+INJ-F09.*,INJ-H04.*,fixed,-0.8,0.02,,J-J09;J-CH13,at 20 C
 INJ-K07.*,INJ-J09.*,fixed,0,0.08,,J-J10;J-CH11,at 20 C
 INJ-H05.*,INJ-H01.*,fixed,0.0,0.208,round,J-J12,at 20 C
 INJ-H06.*,INJ-H01.*,fixed,0.0,0.208,round,J-J12,at 20 C
 INJ-H06.*,INJ-J03.*,fixed,0.0,0.208,round,J-J12,at 20 C
 INJ-H06.*,INJ-J08.*,fixed,0.0,0.208,round,J-J12,at 20 C
+INJ-F10.*,INJ-H01.*,fixed,-0.8,0.02,,J-J12;J-CH14,at 20 C
 INJ-F10.*,INJ-H05.*,fixed,-0.8,0.02,,J-J12;J-CH14,at 20 C
 INJ-F10.*,INJ-H06.*,fixed,-0.8,0.02,,J-J12;J-CH14,at 20 C
-INJ-F10.*,INJ-H01.*,fixed,-0.8,0.02,,J-J12;J-CH14,at 20 C
 INJ-H10.*,INJ-H01.*,fixed,0,0.45,round,J-J13,at 20 C
 INJ-H11.*,INJ-H01.*,fixed,0,0.45,round,J-J13,at 20 C
 INJ-J04.*,INJ-J01.*,moving,0.0,0.06,round,J-J15,running
 INJ-J04.*,INJ-J03.*,moving,0.0,0.06,round,J-J15,running
 INJ-J04.*,INJ-J08.*,moving,0.0,0.06,round,J-J15,running
 INJ-J06.*,INJ-H01.*,fixed,0,0.02,,J-J16,at 20 C
-INJ-J08.*,INJ-J03.*,fixed,0.0,0.111,round,J-J17,at 20 C
-INJ-H09.*,INJ-J05.*,fixed,0.0,0.111,round,J-J17,at 20 C
 INJ-H09.*,INJ-H07.*,fixed,0.0,0.111,round,J-J17,at 20 C
-INJ-F11.*,INJ-H09.*,fixed,-0.8,0.02,,J-J17;J-CH15,at 20 C
+INJ-H09.*,INJ-J05.*,fixed,0.0,0.111,round,J-J17,at 20 C
+INJ-J08.*,INJ-J03.*,fixed,0.0,0.111,round,J-J17,at 20 C
 INJ-F11.*,INJ-H07.*,fixed,-0.8,0.02,,J-J17;J-CH15,at 20 C
+INJ-F11.*,INJ-H09.*,fixed,-0.8,0.02,,J-J17;J-CH15,at 20 C
 INJ-H07.*,INJ-J05.*,fixed,0,0.3,round,J-J18,at 20 C
 INJ-F06.*,INJ-H01.*,fixed,-0.0075,0.009,round,J-J19,at 20 C
 INJ-F07.*,INJ-H02.*,fixed,-0.0075,0.009,round,J-J19,at 20 C
 INJ-H04.*,INJ-J01.*,fixed,0,22.0,,J-J20,at 20 C
-INJ-F04.*,INJ-F02.*,fixed,0,0.3,round,J-P01,at 20 C
 INJ-H09.*,INJ-J08.*,fixed,0,0.1,round,J-J21,at 20 C
-INJ-Q01.*,INJ-K05.*,fixed,0.0,0.42,round,J-CP09,at 20 C
-INJ-Q01.*,INJ-F07.*,fixed,0.0,0.42,round,J-CP09,at 20 C
+INJ-F04.*,INJ-F02.*,fixed,0,0.3,round,J-P01,at 20 C

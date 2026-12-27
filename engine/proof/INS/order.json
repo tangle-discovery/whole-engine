@@ -90,152 +90,133 @@
    "bench": "controller",
    "add": [
     "INS-H01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.02",
    "bench": "controller",
    "add": [
     "INS-H09.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.03",
    "bench": "controller",
    "add": [
     "INS-H03.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.04",
    "bench": "controller",
    "add": [
     "INS-H04.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.05",
    "bench": "controller",
    "add": [
     "INS-H05.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.06",
    "bench": "controller",
    "add": [
     "INS-H06.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.07",
    "bench": "controller",
    "add": [
     "INS-H07.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.08",
    "bench": "controller",
    "add": [
     "INS-H02.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.09",
    "bench": "controller",
    "add": [
     "INS-H12.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.10",
    "bench": "controller",
    "add": [
     "INS-H10.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.11",
    "bench": "controller",
    "add": [
     "INS-H11.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.12",
    "bench": "controller",
    "add": [
     "INS-H08.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03.13",
    "bench": "controller",
    "add": [
     "INS-H13.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03b.01",
    "bench": "controller",
    "add": [
     "INS-H15.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S03b.02",
    "bench": "controller",
    "add": [
     "INS-H14.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.01",
    "bench": "engine",
    "add": [
     "INS-S01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.02",
    "bench": "engine",
    "add": [
     "INS-S05.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.03",
    "bench": "engine",
    "add": [
     "INS-S08.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.04",
    "bench": "engine",
    "add": [
     "INS-S09.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.05",
@@ -243,7 +224,6 @@
    "add": [
     "INS-S13.*"
    ],
-   "way": "OPEN",
    "together": "bought as a unit"
   },
   {
@@ -251,232 +231,203 @@
    "bench": "engine",
    "add": [
     "INS-S14.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.07",
    "bench": "engine",
    "add": [
     "INS-S17.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.08",
    "bench": "engine",
    "add": [
     "INS-S20.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.09",
    "bench": "engine",
    "add": [
     "INS-S02.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.10",
    "bench": "engine",
    "add": [
     "INS-S03.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.11",
    "bench": "engine",
    "add": [
     "INS-S04.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.12",
    "bench": "engine",
    "add": [
     "INS-B01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.13",
    "bench": "engine",
    "add": [
     "INS-S10.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26.14",
    "bench": "engine",
    "add": [
     "INS-S22.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26b.01",
    "bench": "engine",
    "add": [
     "INS-S23.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26b.02",
    "bench": "engine",
    "add": [
     "INS-S24.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E26c.01",
    "bench": "engine",
    "add": [
     "INS-Q03.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.01",
    "bench": "engine",
    "add": [
     "INS-C01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.02",
    "bench": "engine",
    "add": [
     "INS-C02.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.03",
    "bench": "engine",
    "add": [
     "INS-C03.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.04",
    "bench": "engine",
    "add": [
     "INS-C04.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.05",
    "bench": "engine",
    "add": [
     "INS-C05.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.06",
    "bench": "engine",
    "add": [
     "INS-C06.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.07",
    "bench": "engine",
    "add": [
     "INS-C07.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.08",
    "bench": "engine",
    "add": [
     "INS-C08.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.09",
    "bench": "engine",
    "add": [
     "INS-C09.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.10",
    "bench": "engine",
    "add": [
     "INS-C10.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.11",
    "bench": "engine",
    "add": [
     "INS-C11.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.12",
    "bench": "engine",
    "add": [
     "INS-C12.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.13",
    "bench": "engine",
    "add": [
     "INS-C13.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27.14",
    "bench": "engine",
    "add": [
     "INS-D01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27b.01",
    "bench": "engine",
    "add": [
     "INS-Q02.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27b.02",
    "bench": "engine",
    "add": [
     "INS-Q04.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E27b.03",
    "bench": "engine",
    "add": [
     "INS-Q01.*"
-   ],
-   "way": "OPEN"
+   ]
   }
  ]
 }

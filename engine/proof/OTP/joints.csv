@@ -1,5 +1,4 @@
 a,b,kind,least,most,on,joint,state
-OTP-K01.*,OTP-H01.*,fixed,0,0.02,,J-IF10,at 20 C
 OTP-R01.*,OTP-R02.*,fixed,0,0.02,,J-A01,at 20 C
 OTP-R06.*,OTP-R01.*,fixed,-0.8,0.02,,J-A01,at 20 C
 OTP-R02.*,OTP-R03.*,fixed,0,0.02,,J-A02,at 20 C
@@ -8,9 +7,9 @@ OTP-R04.*,OTP-R03.*,fixed,0,0.02,,J-A03,at 20 C
 OTP-R05.*,OTP-R04.*,fixed,-0.8,0.02,,J-A03,at 20 C
 OTP-R08.*,OTP-R04.*,fixed,-0.8,0.02,,J-A03,at 20 C
 OTP-B01.*,OTP-R03.*,fixed,-0.0495,0,round,J-A04,at 20 C
-OTP-R14.*,OTP-R03.*,fixed,-0.8,0.02,,J-A04,at 20 C
 OTP-R13.*,OTP-B01.*,fixed,-0.8,0.02,,J-A04,at 20 C
 OTP-R13.*,OTP-R03.*,fixed,-0.8,0.02,,J-A04,at 20 C
+OTP-R14.*,OTP-R03.*,fixed,-0.8,0.02,,J-A04,at 20 C
 OTP-B05.*,OTP-R03.*,fixed,-0.0495,0,round,J-A05,at 20 C
 OTP-R13.*,OTP-B05.*,fixed,-0.8,0.02,,J-A05,at 20 C
 OTP-B02.*,OTP-B09.*,moving,0.0,0.037,round,J-A06,running
@@ -25,50 +24,50 @@ OTP-B10.*,OTP-H06.*,fixed,0.0,0.064,round,J-A09,at 20 C
 OTP-B14.*,OTP-B10.*,fixed,-0.8,0.02,,J-A09,at 20 C
 OTP-B11.*,OTP-B09.*,moving,0.08,0.11,round,J-A10,running
 OTP-R02.*,OTP-S01.*,moving,0.27,0.33,round,J-A11,rest
-OTP-S01.*,OTP-H03.*,fixed,-0.03,0.015,round,J-A12,at 20 C
-OTP-S02.*,OTP-S01.*,fixed,0,0.02,,J-A12,at 20 C
-OTP-S02.*,OTP-H03.*,fixed,0,0.02,,J-A12,at 20 C
-OTP-S09.*,OTP-S01.*,fixed,0,0.02,,J-A12,at 20 C
-OTP-S09.*,OTP-H03.*,fixed,0,0.02,,J-A12,at 20 C
 OTP-F10.*,OTP-H03.*,fixed,-0.8,0.02,,J-A12,at 20 C
+OTP-S01.*,OTP-H03.*,fixed,-0.03,0.015,round,J-A12,at 20 C
+OTP-S02.*,OTP-H03.*,fixed,0,0.02,,J-A12,at 20 C
+OTP-S02.*,OTP-S01.*,fixed,0,0.02,,J-A12,at 20 C
+OTP-S09.*,OTP-H03.*,fixed,0,0.02,,J-A12,at 20 C
+OTP-S09.*,OTP-S01.*,fixed,0,0.02,,J-A12,at 20 C
 OTP-R01.*,OTP-H02.*,moving,0.35,0.55,round,J-A13,running
 OTP-H02.*,OTP-H01.*,fixed,-0.034,0,round,J-A14,at 20 C
-OTP-H01.*,OTP-H03.*,fixed,0.0,0.09,round,J-A15,at 20 C
 OTP-F08.*,OTP-H01.*,fixed,-0.8,0.02,,J-A15,at 20 C
 OTP-F08.*,OTP-H03.*,fixed,-0.8,0.02,,J-A15,at 20 C
+OTP-H01.*,OTP-H03.*,fixed,0.0,0.09,round,J-A15,at 20 C
 OTP-K06.*,OTP-H01.*,fixed,0,0.02,,J-A15,at 20 C
 OTP-K06.*,OTP-H03.*,fixed,0,0.02,,J-A15,at 20 C
-OTP-H03.*,OTP-H04.*,fixed,0.0,0.101,round,J-A16,at 20 C
-OTP-F12.*,OTP-H03.*,fixed,0,0.02,,J-A16,at 20 C
-OTP-F12.*,OTP-H04.*,fixed,0,0.02,,J-A16,at 20 C
-OTP-K02.*,OTP-H03.*,fixed,0,0.02,,J-A16,at 20 C
-OTP-K02.*,OTP-H04.*,fixed,0,0.02,,J-A16,at 20 C
 OTP-F01.*,OTP-H03.*,fixed,-0.8,0.02,,J-A16,at 20 C
 OTP-F01.*,OTP-H04.*,fixed,-0.8,0.02,,J-A16,at 20 C
-OTP-K07.*,OTP-H03.*,fixed,0,0.02,,J-A16,at 20 C
 OTP-F03.*,OTP-H04.*,fixed,0,0.02,,J-A16,at 20 C
+OTP-F12.*,OTP-H03.*,fixed,0,0.02,,J-A16,at 20 C
+OTP-F12.*,OTP-H04.*,fixed,0,0.02,,J-A16,at 20 C
+OTP-H03.*,OTP-H04.*,fixed,0.0,0.101,round,J-A16,at 20 C
+OTP-K02.*,OTP-H03.*,fixed,0,0.02,,J-A16,at 20 C
+OTP-K02.*,OTP-H04.*,fixed,0,0.02,,J-A16,at 20 C
+OTP-K07.*,OTP-H03.*,fixed,0,0.02,,J-A16,at 20 C
+OTP-F04.*,OTP-H04.*,fixed,-0.8,0.02,,J-A18,at 20 C
+OTP-F04.*,OTP-H06.*,fixed,-0.8,0.02,,J-A18,at 20 C
 OTP-H04.*,OTP-H06.*,fixed,0.0,0.073,round,J-A18,at 20 C
 OTP-K03.*,OTP-H04.*,fixed,0,0.02,,J-A18,at 20 C
 OTP-K03.*,OTP-H06.*,fixed,0,0.02,,J-A18,at 20 C
-OTP-F04.*,OTP-H04.*,fixed,-0.8,0.02,,J-A18,at 20 C
-OTP-F04.*,OTP-H06.*,fixed,-0.8,0.02,,J-A18,at 20 C
 OTP-H06.*,OTP-H07.*,fixed,0,0.1,,J-A19,at 20 C
-OTP-K04.*,OTP-H06.*,fixed,0,0.02,,J-A19,at 20 C
-OTP-K04.*,OTP-H07.*,fixed,0,0.02,,J-A19,at 20 C
 OTP-H09.*,OTP-H06.*,fixed,0,0.02,,J-A19,at 20 C
 OTP-H09.*,OTP-H07.*,fixed,0,0.02,,J-A19,at 20 C
-OTP-H07.*,OTP-H08.*,fixed,0.0,0.101,round,J-A20,at 20 C
+OTP-K04.*,OTP-H06.*,fixed,0,0.02,,J-A19,at 20 C
+OTP-K04.*,OTP-H07.*,fixed,0,0.02,,J-A19,at 20 C
 OTP-F06.*,OTP-H07.*,fixed,-0.8,0.02,,J-A20,at 20 C
 OTP-F06.*,OTP-H08.*,fixed,-0.8,0.02,,J-A20,at 20 C
+OTP-H07.*,OTP-H08.*,fixed,0.0,0.101,round,J-A20,at 20 C
 OTP-K05.*,OTP-H07.*,fixed,0,0.02,,J-A20,at 20 C
 OTP-K05.*,OTP-H08.*,fixed,0,0.02,,J-A20,at 20 C
 OTP-N01.*,OTP-H08.*,fixed,0.0,0.189,round,J-A21,at 20 C
-OTP-N02.*,OTP-N01.*,fixed,0,0.02,,J-A21,at 20 C
 OTP-N02.*,OTP-H08.*,fixed,0,0.02,,J-A21,at 20 C
+OTP-N02.*,OTP-N01.*,fixed,0,0.02,,J-A21,at 20 C
 OTP-R04.*,OTP-N03.*,moving,0.35,0.55,round,J-A22,rest
 OTP-N03.*,OTP-H08.*,fixed,0,0.15,,J-A23,at 20 C
-OTP-N04.*,OTP-N03.*,fixed,0,0.02,,J-A23,at 20 C
 OTP-N04.*,OTP-H08.*,fixed,0,0.02,,J-A23,at 20 C
+OTP-N04.*,OTP-N03.*,fixed,0,0.02,,J-A23,at 20 C
 OTP-R04.*,OTP-N01.*,moving,9.0,11.0,,J-A24,running
 OTP-R15.*,OTP-S07.*,moving,0.119,0.179,round,J-A25,rest
 OTP-R17.*,OTP-S04.*,moving,0.0,0.21,,J-A26,rest
@@ -114,14 +113,14 @@ OTP-R07.*,OTP-R01.*,fixed,0.0,0.1,round,J-A50,at 20 C
 OTP-R07.*,OTP-R06.*,fixed,0.0,0.1,round,J-A50,at 20 C
 OTP-R09.*,OTP-R04.*,fixed,0.0,0.1,round,J-A50,at 20 C
 OTP-R09.*,OTP-R08.*,fixed,0.0,0.1,round,J-A50,at 20 C
-OTP-S03.*,OTP-S01.*,fixed,-0.03,0.015,round,J-A51,at 20 C
 OTP-S03.*,OTP-H03.*,fixed,-0.03,0.015,round,J-A51,at 20 C
+OTP-S03.*,OTP-S01.*,fixed,-0.03,0.015,round,J-A51,at 20 C
 OTP-S05.*,OTP-H04.*,fixed,-0.03,0.015,round,J-A52,at 20 C
 OTP-S06.*,OTP-H04.*,fixed,-0.03,0.015,round,J-A52,at 20 C
 OTP-S07.*,OTP-H06.*,fixed,-0.0225,0.012,round,J-A53,at 20 C
 OTP-S08.*,OTP-H06.*,fixed,-0.0225,0.012,round,J-A53,at 20 C
-OTP-H11.*,OTP-R04.*,fixed,0,2.4,,J-A54,at 20 C
 OTP-H11.*,OTP-H06.*,fixed,0,2.4,,J-A54,at 20 C
+OTP-H11.*,OTP-R04.*,fixed,0,2.4,,J-A54,at 20 C
 OTP-H12.*,OTP-N01.*,fixed,0.0,0.09,round,J-A55,at 20 C
 OTP-V01.*,OTP-H04.*,fixed,0,9.0,round,J-A56,at 20 C
 OTP-V01.*,OTP-R02.*,fixed,0,9.0,round,J-A56,at 20 C
@@ -132,20 +131,21 @@ OTP-F14.*,OTP-H01.*,fixed,0,0.02,,J-A58,at 20 C
 OTP-F14.*,OTP-H07.*,fixed,0,0.02,,J-A58,at 20 C
 OTP-H02.*,OTP-H03.*,fixed,0,0.5,,J-A59,at 20 C
 OTP-K07.*,OTP-H07.*,fixed,0,0.02,,J-A60,at 20 C
-OTP-N05.*,OTP-N01.*,fixed,-0.0075,0.009,round,J-A62,at 20 C
 OTP-N05.*,OTP-H08.*,fixed,-0.0075,0.009,round,J-A62,at 20 C
+OTP-N05.*,OTP-N01.*,fixed,-0.0075,0.009,round,J-A62,at 20 C
 OTP-R21.*,OTP-R02.*,fixed,-0.0075,0.009,round,J-A63,at 20 C
 OTP-R15.*,OTP-R16.*,fixed,0.0,0.042,round,J-A64,at 20 C
 OTP-S10.*,OTP-R04.*,moving,0.2,0.32,round,J-A65,running
 OTP-S10.*,OTP-H12.*,fixed,-0.03,0.015,round,J-A66,at 20 C
-OTP-Q01.*,OTP-F08.*,fixed,0.0,0.42,round,J-CP08,at 20 C
 OTP-S04.*,OTP-H04.*,fixed,0.0,0.084,round,J-A67,at 20 C
 OTP-R15.*,OTP-S11.*,moving,0.099,0.139,round,J-A68,rest
+OTP-F15.*,OTP-H06.*,fixed,-0.0225,0.012,round,J-A69,at 20 C
+OTP-F15.*,OTP-S11.*,fixed,-0.0225,0.012,round,J-A69,at 20 C
 OTP-S11.*,OTP-H06.*,fixed,-0.0225,0.012,round,J-A69,at 20 C
 OTP-S12.*,OTP-H06.*,fixed,-0.0225,0.012,round,J-A69,at 20 C
 OTP-S12.*,OTP-S11.*,fixed,-0.0225,0.012,round,J-A69,at 20 C
-OTP-F15.*,OTP-H06.*,fixed,-0.0225,0.012,round,J-A69,at 20 C
-OTP-F15.*,OTP-S11.*,fixed,-0.0225,0.012,round,J-A69,at 20 C
 OTP-R23.*,OTP-B01.*,fixed,0.0,0.059,round,J-A70,at 20 C
 OTP-R23.*,OTP-B05.*,fixed,0.0,0.059,round,J-A70,at 20 C
 OTP-R23.*,OTP-R03.*,fixed,0.0,0.059,round,J-A70,at 20 C
+OTP-Q01.*,OTP-F08.*,fixed,0.0,0.42,round,J-CP08,at 20 C
+OTP-K01.*,OTP-H01.*,fixed,0,0.02,,J-IF10,at 20 C

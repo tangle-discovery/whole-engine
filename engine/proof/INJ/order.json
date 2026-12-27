@@ -6,8 +6,7 @@
    "bench": "engine",
    "add": [
     "INJ-H01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E01.02",
@@ -15,7 +14,6 @@
    "add": [
     "INJ-J01.*"
    ],
-   "way": "OPEN",
    "together": "one solid with INJ-H01"
   },
   {
@@ -24,7 +22,6 @@
    "add": [
     "INJ-H03.*"
    ],
-   "way": "OPEN",
    "together": "one solid with INJ-H01"
   },
   {
@@ -33,7 +30,6 @@
    "add": [
     "INJ-J09.*"
    ],
-   "way": "OPEN",
    "together": "one solid with INJ-H01"
   },
   {
@@ -41,16 +37,14 @@
    "bench": "engine",
    "add": [
     "INJ-J02.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E01.06",
    "bench": "engine",
    "add": [
     "INJ-H10.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E02.01",
@@ -441,8 +435,7 @@
    "bench": "engine",
    "add": [
     "INJ-Q01.*"
-   ],
-   "way": "OPEN"
+   ]
   }
  ]
 }

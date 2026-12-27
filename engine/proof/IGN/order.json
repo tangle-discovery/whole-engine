@@ -6,56 +6,49 @@
    "bench": "torches",
    "add": [
     "IGN-T01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S04.02",
    "bench": "torches",
    "add": [
     "IGN-T02.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S04.03",
    "bench": "torches",
    "add": [
     "IGN-T04.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S04.04",
    "bench": "torches",
    "add": [
     "IGN-T03.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S04.05",
    "bench": "torches",
    "add": [
     "IGN-T05.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S04.06",
    "bench": "torches",
    "add": [
     "IGN-S01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "S04.07",
    "bench": "torches",
    "add": [
     "IGN-S02.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E05.01",
@@ -86,8 +79,7 @@
    "bench": "engine",
    "add": [
     "IGN-Q01.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "E15.01",

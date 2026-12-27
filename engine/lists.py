@@ -61,7 +61,7 @@ def pairs(P,J):
         for m in set(re.findall(r'\b[A-Z]{3}-[A-Z]+\d+\b',j['seal']+' '+j['fasteners'])):
             for b in A+B:
                 if m!=b and (b in mate.get(m,()) or m in mate[b]) and (*sorted((m,b)),'') not in seen and (*sorted((m,b)),'round') not in seen: seen[(*sorted((m,b)),'')]=len(o); o.append(dict(a=m+'.*',b=b+'.*',kind='fixed',least=-.8 if re.search(r'[Ss]crew|[Ss]tud|[Nn]ut|bolt',next(p['name'] for p in P if p['id']==m)) else 0,most=.02,on='',joint=j['id'],state='at 20 C'))
-    return o,open_
+    return sorted(o,key=lambda q:(q['joint'],q['a'],q['b'],q['on'])),open_        # sorted: the same table gives the same bytes
 def main(write):
     P,J,O=rd('parts.csv'),rd('joints.csv'),rd('order.csv'); f=os.path.join(H,'arrivals.csv'); old={r['id']:r for r in csv.DictReader(open(f))} if os.path.exists(f) else {}
     A=[old[a['id']] if old.get(a['id'],{}).get('by','table')!='table' else a for a in arrivals(P,J,O)]; Q,op=pairs(P,J)
@@ -71,8 +71,13 @@ def main(write):
             d=os.path.join(H,'proof',s); os.makedirs(d,exist_ok=True); w=[q for q in Q if q['a'][:3]==s and q['b'][:3]==s]
             c=csv.DictWriter(open(os.path.join(d,'joints.csv'),'w',newline=''),list(Q[0])); c.writeheader(); c.writerows(w)
             c=csv.DictWriter(open(os.path.join(d,'parts.csv'),'w',newline=''),['part','file','count']); c.writeheader(); c.writerows({'part':p['id']+'.*','file':f"placed/{p['id']}.step",'count':p['count']} for p in P if p['section']==s and not p['one_solid_with'])
-            json.dump({'units':'mm','steps':[{'id':a['arrival'],'bench':a['bench'],'add':[a['id']+'.*'],'way':[a['x'],a['y'],a['z']] if a['x']!='' else 'OPEN',**({'together':a['together']} if a['together'] else {})} for a in A if a['id'][:3]==s]},open(os.path.join(d,'order.json'),'w'),indent=1)
-        c=csv.DictWriter(open(os.path.join(H,'proof','between.joints.csv'),'w',newline=''),list(Q[0])); c.writeheader(); c.writerows(q for q in Q if q['a'][:3]!=q['b'][:3])
+            json.dump({'units':'mm','steps':[{'id':a['arrival'],'bench':a['bench'],'add':[a['id']+'.*'],**({'way':[a['x'],a['y'],a['z']]} if a['x']!='' else {}),**({'together':a['together']} if a['together'] else {})} for a in A if a['id'][:3]==s]},open(os.path.join(d,'order.json'),'w'),indent=1)
+        # two more folders for the judge, so that no joint and no kind stays outside: the pairs that cross a section, and the kinds that are cut from another part's body
+        for s in ('BETWEEN','CUT'):
+            d=os.path.join(H,'proof',s); os.makedirs(d,exist_ok=True); there={x[:-2] for q in Q if q['a'][:3]!=q['b'][:3] for x in (q['a'],q['b'])} if s=='BETWEEN' else {p['id'] for p in P if p['one_solid_with']}
+            w=[q for q in Q if q['a'][:-2] in there and q['b'][:-2] in there]        # with the rows inside a section too: those parts stand beside each other here as well
+            c=csv.DictWriter(open(os.path.join(d,'joints.csv'),'w',newline=''),list(Q[0])); c.writeheader(); c.writerows(w)
+            c=csv.DictWriter(open(os.path.join(d,'parts.csv'),'w',newline=''),['part','file','count']); c.writeheader(); c.writerows({'part':p['id']+'.*','file':f"placed/{p['id']}.step",'count':p['count']} for p in P if p['id'] in there)
     way=sum(a['x']=='' for a in A); tool=sum(not a['length_mm'] for a in A); lone=[a['id'] for a in A if not a['locates_on']]
     print(f"{len(A)} arrivals in {len(O)} chapters: {len(A)-way} with a first direction from the chapter, {way} open; length and tool filled for {len(A)-tool}; {len(lone)} arrive on the engine with nothing yet to sit on: {', '.join(lone[:12])}")
     print(f"{len(Q)} pairs for the prover from {len(J)} joint rows, {sum(q['kind']=='moving' for q in Q)} of them moving; {len(op)} pairs open (no measurable gap, or a rest gap without its sum): {', '.join(sorted({q[0] for q in op}))[:400]}"); return 1 if way or tool or op else 0

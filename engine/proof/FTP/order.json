@@ -186,96 +186,84 @@
    "bench": "methane turbopump",
    "add": [
     "FTP-H07.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.02",
    "bench": "methane turbopump",
    "add": [
     "FTP-B11.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.03",
    "bench": "methane turbopump",
    "add": [
     "FTP-B16.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.04",
    "bench": "methane turbopump",
    "add": [
     "FTP-H11.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.05",
    "bench": "methane turbopump",
    "add": [
     "FTP-S12.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.06",
    "bench": "methane turbopump",
    "add": [
     "FTP-S11.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.07",
    "bench": "methane turbopump",
    "add": [
     "FTP-S10.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.08",
    "bench": "methane turbopump",
    "add": [
     "FTP-S08.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.09",
    "bench": "methane turbopump",
    "add": [
     "FTP-S09.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.10",
    "bench": "methane turbopump",
    "add": [
     "FTP-S16.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.11",
    "bench": "methane turbopump",
    "add": [
     "FTP-S17.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F03.12",
    "bench": "methane turbopump",
    "add": [
     "FTP-F17.*"
-   ],
-   "way": "OPEN"
+   ]
   },
   {
    "id": "F04.01",
@@ -1234,8 +1222,7 @@
    "bench": "methane turbopump",
    "add": [
     "FTP-Q01.*"
-   ],
-   "way": "OPEN"
+   ]
   }
  ]
 }

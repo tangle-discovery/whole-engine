@@ -77,7 +77,7 @@ Any of the 352 chosen numbers can be moved, also several at once: `python3 engin
 
 ## Which sections are free to take
 
-All of them. No section is reserved, and none has a solid. The briefs of the first plays in [plays/](plays/) cover OTP, INJ, MCC with NOZ, and DCT with VLV; if you'd rather not meet anybody, begin with one of the other seven.
+All of them. No section is reserved, and none has a solid. The first play in [plays/](plays/) draws all thirteen as plain true bodies and solves every problem once, at low depth. What it leaves at depth 1 is yours to deepen, and a better part from you replaces its own.
 
 | | Section | Kinds | Pieces | A first solid | The hardest question |
 |---|---|--:|--:|---|---|
@@ -133,14 +133,16 @@ Two things stay red on purpose: the copper wall below, and 679 kinds without a s
 | | |
 |---|---|
 | [COMMISSION.md](COMMISSION.md) | what is being built, and the 25 points that say when it is finished |
-| [SERIES.md](SERIES.md) | the order of work, the first plays, and branches |
+| [SERIES.md](SERIES.md) | how one play after another builds the engine, and branches |
+| [engine/SOLVERS.md](engine/SOLVERS.md), `engine/solvers.csv` | the 89 problems a whole engine must have solved: the question, the program, the second way, the known case, the mark, the cost |
+| [engine/HOURS.md](engine/HOURS.md), `engine/workshop.sh` | how one play does it in a day, and the workshop it needs |
 | [engine/ARCHITECTURE.md](engine/ARCHITECTURE.md) | the engine explained; begin here |
 | `engine/` other `.md` | six briefs: [pumps](engine/TURBOPUMPS.md), [fire and cooling](engine/COMBUSTION-AND-HEAT.md), [pipes, valves, frame, metals](engine/DUCTS-VALVES-STRUCTURE-METALS.md), [sensors and shields](engine/NERVES-AND-COAT.md), [shapes and pictures](engine/CAD-AND-PICTURE.md), [flow, stress and tests](engine/SIMULATION-AND-PROOF.md) |
 | `engine/*.csv` | the tables: numbers, parts, joints, building order, rooms. They open in any spreadsheet |
 | `engine/*.py` | the programs. Each says in its first lines what it does |
 | `engine/sheets/` | what a blind forecaster is given for a real test of seal rings, and the measured results, locked. Do not open the second file before your forecast is public |
 | `engine/history/`, [engine/RULINGS.md](engine/RULINGS.md) | the first draft, and why it changed |
-| `plays/` | the briefs of the first teams |
+| `plays/` | the briefs: the first play, every one after it, and two beside them |
 | [pictures/](pictures/) | the drawing above, to scale from the table, as SVG and PNG. Pipes and valves that lie outside of the cut are folded out to the sides |
 | [THIRD-PARTY.md](THIRD-PARTY.md) | what is not ours, and whose it is |
 | `SHA256SUMS` | a checksum for every file |

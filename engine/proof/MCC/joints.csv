@@ -1,21 +1,21 @@
 a,b,kind,least,most,on,joint,state
+MCC-K03.*,MCC-H05.*,fixed,0,0.02,,J-A60,at 20 C
 MCC-F01.*,MCC-H05.*,fixed,-0.8,0.02,,J-IF01,at 20 C
-MCC-K01.*,MCC-H06.*,fixed,0,0.02,,J-IF02,at 20 C
 MCC-F05.*,MCC-H06.*,fixed,-0.8,0.02,,J-IF02,at 20 C
+MCC-K01.*,MCC-H06.*,fixed,0,0.02,,J-IF02,at 20 C
 MCC-K02.*,MCC-H06.*,fixed,0,0.02,,J-IF02,at 20 C
 MCC-H01.*,MCC-H02.*,fixed,-0.01,0.02,,J-M01,at 20 C
 MCC-H02.*,MCC-H03.*,fixed,-0.01,0.02,,J-M02,at 20 C
 MCC-H03.*,MCC-H05.*,fixed,-0.01,0.02,,J-M03,at 20 C
-MCC-H04.*,MCC-H14.*,fixed,0,0.02,,J-M04,at 20 C
 MCC-H04.*,MCC-H01.*,fixed,0,0.02,,J-M04,at 20 C
-MCC-H14.*,MCC-H02.*,fixed,0,0.02,,J-M11,at 20 C
-MCC-H14.*,MCC-H03.*,fixed,0,0.02,,J-M11,at 20 C
+MCC-H04.*,MCC-H14.*,fixed,0,0.02,,J-M04,at 20 C
 MCC-H06.*,MCC-H01.*,fixed,0,0.08,round,J-M05,at 20 C
 MCC-H08.*,MCC-H03.*,fixed,0.0,0.1,round,J-M06,at 20 C
-MCC-K03.*,MCC-H05.*,fixed,0,0.02,,J-A60,at 20 C
+MCC-H05.*,MCC-H04.*,fixed,-0.01,0.02,,J-M09,at 20 C
 MCC-H11.*,MCC-H08.*,fixed,-0.01,0.02,,J-M09,at 20 C
 MCC-H12.*,MCC-H04.*,fixed,-0.01,0.02,,J-M09,at 20 C
 MCC-H12.*,MCC-H06.*,fixed,-0.01,0.02,,J-M09,at 20 C
-MCC-H05.*,MCC-H04.*,fixed,-0.01,0.02,,J-M09,at 20 C
 MCC-H03.*,MCC-H01.*,fixed,0,0.02,,J-M10,at 20 C
 MCC-H03.*,MCC-H06.*,fixed,0,0.02,,J-M10,at 20 C
+MCC-H14.*,MCC-H02.*,fixed,0,0.02,,J-M11,at 20 C
+MCC-H14.*,MCC-H03.*,fixed,0,0.02,,J-M11,at 20 C

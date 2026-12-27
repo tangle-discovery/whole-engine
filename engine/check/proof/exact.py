@@ -32,7 +32,7 @@ from proof.step import shape_mesh
 
 SAME = 1e-5                 # the share of its volume a part may gain or lose by being saved and read again
 FACETS = 12                 # so many small flats, and a curve was cut into them
-SLIGHT = (.2, 31.)          # degrees between two flats that stand in for one curve. A hexagon has 60
+SLIGHT = (.2, 29.9)         # degrees between two flats that stand in for one curve. A hexagon has 60, and a true 12-point nut has 12 corners of 30
 POINTS = 200                # places at which the depth of a shared room is measured, at the most
 
 
