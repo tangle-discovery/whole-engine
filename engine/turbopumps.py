@@ -4,6 +4,7 @@
 Screening formulas for a desk: they size the solids and say what a field solution must confirm. Calculated, never built."""
 import math, sys, random
 import numpy as np
+if not hasattr(np,'trapezoid'): np.trapezoid=np.trapz  # numpy before 2.0
 from build_numbers import values, As
 import thermo as T
 import rotor as Ro
@@ -180,7 +181,7 @@ def disc(prof,rho,E,nu,om,p_rim,al=0.,Tr=None,p_bore=0.,n=600):
         else: b[i]-=r[i]*t[i]*p_bore
         lo=i-1 if i>0 else i; hi=i+1 if i<n else i; d=r[hi]-r[lo]
         M[i,i]-=w*t[i]*C/r[i]; M[i,hi]-=w*t[i]*C*nu/d; M[i,lo]+=w*t[i]*C*nu/d; b[i]-=w*t[i]*C*(1+nu)*th[i]; b[i]-=w*t[i]*rho*om**2*r[i]**2
-    u=np.linalg.solve(M,b); du=np.gradient(u,r); sr=C*(du+nu*u/r-(1+nu)*th)/1e6; sh=C*(u/r+nu*du-(1+nu)*th)/1e6; m=(getattr(np,'trapezoid',None) or np.trapz)(2*pi*r*t*rho,r); av=np.trapezoid(sh*t,r)/np.trapezoid(t,r); return dict(r=r*1e3,sr=sr,sh=sh,u=u*1e3+0*r,mass=m,avg=av)
+    u=np.linalg.solve(M,b); du=np.gradient(u,r); sr=C*(du+nu*u/r-(1+nu)*th)/1e6; sh=C*(u/r+nu*du-(1+nu)*th)/1e6; m=np.trapezoid(2*pi*r*t*rho,r); av=np.trapezoid(sh*t,r)/np.trapezoid(t,r); return dict(r=r*1e3,sr=sr,sh=sh,u=u*1e3+0*r,mass=m,avg=av)
 def at(D,x,k): return float(np.interp(x,D['r'],D[k]))
 head('T5','turbine wheels and impellers')
 d0=disc([(1e-3,10),(100,10)],8000.,2e11,.3,2000.,0.); say(f"solver check, solid flat disc: middle {d0['sh'][3]:.1f} MPa, closed form {(3.3/8)*8000*200**2/1e6:.1f}")
