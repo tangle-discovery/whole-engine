@@ -6,7 +6,7 @@ One computer: 2 cores, 8 GB of memory, 20 GB of disk. Four agents at once, the l
 
 ## 1. Workshop
 
-`bash engine/workshop.sh`, then `. ~/shop/env.sh` in every shell. **Never run the `setup.sh` that comes with the skill `machine-making`,** though the skill says to start it first: it overwrites `env.sh` and `slot` and fills the disk. It brings CAD, meshing, CalculiX, NGSolve, Cantera, CoolProp, OpenFOAM 1912, the page tools and the judge's own Python, and tries each once. Mend a failing line in the script itself.
+`bash engine/workshop.sh`, then `. ~/shop/env.sh` in every shell. **Never run the `setup.sh` that comes with the skill `machine-making`,** though the skill says to start it first: it overwrites `env.sh` and `slot` and fills the disk. (Both files are read-only, so it stops there.) `look PAGE.html FOLDER` photographs a page on a phone and a large screen and prints its errors: `slot page look page.html out`. There is no compiler: no `codeStream`, no `coded` boundary, no `#calc` in OpenFOAM. It brings CAD, meshing, CalculiX, NGSolve, Cantera, CoolProp, OpenFOAM 1912, the page tools and the judge's own Python, and tries each once. Mend a failing line in the script itself.
 
 When their rows come: SU2 8.6.0 (the `linux64-omp` file of its GitHub release), MULTALL with conda-forge `gfortran` (fetched by script, never reposted), ROSS 3.0.0 for ROTOR-01. Never conda-forge's OpenFOAM: its wall friction is wrong.
 
@@ -23,7 +23,7 @@ When their rows come: SU2 8.6.0 (the `linux64-omp` file of its GitHub release), 
 
 **Second ways cross over at hour 7**, each written from `solvers.csv` alone before the other's folder is opened: seat 2 those of FLOW-06, FLOW-09, COLD-01 and ROTOR-01, seat 4 those of OX-01 and DISC-01.
 
-**Files with an owner:** lead: `depth.py`, `stale.py`, by hour 9 `finish.py` and `waiting.csv`. Seat 2: `build.py`, `join.py`. Seat 4: by hour 7 `motion.json`, a result file or "not solved" for each moving kind, and `margins.csv`. Whoever compares with photographs: `photo.csv`.
+**Files the team writes itself, and who:** `cad/kinds.csv` and `known/` whoever needs them first. Lead: `depth.py`, `stale.py`, by hour 9 `finish.py` and `waiting.csv`. Seat 2: `build.py`, `join.py`. Seat 4: by hour 7 `motion.json`, a result file or "not solved" for each moving kind, and `margins.csv`. Whoever compares with photographs: `photo.csv`.
 
 - **1** Ten kinds of ten families through the whole chain: shaft, bladed wheel, scroll, stud, ring, bent line, bellows, sheet, clamp, loom. Two planted faults refused, one row solved.
 - **3** 400 solids, bolts, rings and tubes first. Wave 1 solved. Table ruled.
@@ -52,10 +52,10 @@ The long runs of FLOW-19, 20 and 24 wait until every row has its first solve; th
 
 ## 4. The judge
 
-An agent who drew no part starts it after every fifty finished kinds, seat 4 from hour 1, seat 3 from hour 5, seat 4 again from hour 7, and tells the drawer while the drawer still works: `~/check-python/bin/python engine/check/bench.py parts engine/proof/X engine/ruled/X`.
+An agent who drew no part starts it after every fifty finished kinds, seat 4 from hour 1, seat 3 from hour 5, seat 4 again from hour 7, and tells the drawer while the drawer still works: `slot cad ~/check-python/bin/python engine/check/bench.py parts engine/proof/X engine/ruled/X`. Its own proof is `bench.py selftest`.
 
 - X is each of the thirteen sections; `BETWEEN`, every pair that crosses from one section into another; `CUT`, the 18 kinds that are cut from another part's body (one piece of each, set apart; only OPB-J02 stands inside its OPB-J04, for joint J-B04).
-- `place.py`, yours to write, fills `proof/X/placed/`: of every kind of pair one real pair of neighbours, in the engine's frame. It sets `count` in `parts.csv` to what it placed and writes `files.json`, `{id: sha256 of its file in solids/}`, which `state.py` reads. Only then freeze the lists as `ruled/`: a smaller count or a wider limit is refused later. `lists.py` writes the full counts back, so run `place.py` again after it. At hour 7, after the last ruling, the lead freezes `ruled/` once more; each row that became wider has its line in `requests/`.
+- `place.py`, yours to write by hour 1, whole by hour 3, fills `proof/X/placed/`: of every kind of pair one real pair of neighbours, in the engine's frame. It sets `count` in `parts.csv` to what it placed and writes `files.json`, `{id: sha256 of its file in solids/}`, which `state.py` reads. Only then freeze the lists as `ruled/`: a smaller count or a wider limit is refused later. `lists.py` writes the full counts back, so run `place.py` again after it. At hour 7, after the last ruling, the lead freezes `ruled/` once more; each row that became wider has its line in `requests/`.
 - The other pieces are held against each other by boxes, and the result says so.
 - A ring of more than a hundred channels is measured on one sector: one measurement ends after 300 seconds.
 
