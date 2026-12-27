@@ -126,7 +126,7 @@ Two things stay red on purpose: the copper wall below, and 679 kinds without a s
 5. **328 of the 352 chosen numbers are assumptions.** Each names its range and, where there is one, its source.
 6. **Only AI agents have checked it.** Two of them read the folder as critics and found 49 faults; [ANSWERS.md](ANSWERS.md) goes through each. Of 24 second looks in `check.py`, 16 are independent sums, and one of those still disagrees by 16 percent.
 
-**Not here:** `bench.py`, the program that opens a solid, measures it and tries whether it goes in. The texts name it often. Plays on Disco bring it along. Without it `state.py` calls every solid "unread".
+**The judge:** [engine/check/](engine/check/) opens each solid, measures every joint on the exact surfaces and tries whether each part goes in and comes out. Until it has read a solid, `state.py` calls that solid "unread".
 
 ## Where things are
 
