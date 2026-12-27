@@ -85,7 +85,7 @@ Each says in its first sentence what one sees and what one can do. Each carries 
 
 | # | Title | First lines |
 |---|---|---|
-| 1 | One silver-lined bush keeps this rocket pump from shaking itself apart | Take the liquid out of one narrow gap behind the hot wheel. In a tenth of a second the wheel whirls outward until it touches. Let it back in, and the wheel stands still. |
+| 1 | One silver-lined bush keeps this rocket pump from shaking itself apart | Empty one narrow gap behind the hot wheel. By today's sum the wheel whirls outward until it touches, in a tenth of a second. Whether hot gas in the gap would hold it is the first thing to find out. |
 | 2 | Two gases, one wall, 216 straws: the heart of a full-flow engine | Look down one straw into the fire. Hot oxygen comes through it, hot methane round it, and 34 millimetres of metal keep them apart until the end. |
 | 3 | Seven tenths of a millimetre of copper holds back this fire | Put a finger on the flame side of the wall and one on the methane side. Between them: 221 kelvin. |
 | 4 | These pipes carry 381 kilograms a second, and they have to bend | Tilt a whole rocket engine with your hand and watch six joints take it up. Our first drawing asked 37 degrees of one joint. This one asks 12. |

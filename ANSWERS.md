@@ -47,7 +47,7 @@ Where the tables were before: `engine/history/numbers-before-second-review.csv`.
 | 10 | The page rule is weaker in the plays | True | One rule everywhere: no page, film, picture or long solution until all kinds of the section stand in one STEP file with their gaps measured |
 | 11 | Nobody can place the parts of another play | True | One frame, the engine's. `engine/places/<section>.csv`, one row a piece; 677 of 8,788 are there |
 | 12 | A second kernel will be claimed and not used | True | CAD-AND-PICTURE 3.5 names the two candidates, truck and SolidCraft's own reader; one is pinned after it has read the hard shapes. Where it cannot read a file, the point says "not read" and not "agrees" |
-| 13 | Play 1 opens with an act that cannot happen | True: the bush sits in the housing | The visitor takes the liquid out of the gap instead. Calculated: decrement +4.1 to -0.29, a tenth of a second to the touch, shown a hundred times slower |
+| 13 | Play 1 opens with an act that cannot happen | True: the bush sits in the housing | The visitor empties the gap instead. Calculated: decrement +4.1 with liquid, -0.29 with nothing, a tenth of a second to the touch, shown a hundred times slower. Open: hot gas would fill the gap, and a first sum says it may hold the wheel (+1.35 to -0.12) |
 | 14 | "Take it home" is promised and nobody told how | True | An archive beside the post, a table of parts in its first line, an address on the touched part. Measured: at most ten presses from the post to an open file |
 | 15 | Ten signatures and 2126 are not part of finished | True | Points 21 to 25 |
 | 16 | Four points can be met without an engine | True | Points 7, 9, 10 and 13 ask for the solids. Point 7 begins with an engine at 250 bar |
