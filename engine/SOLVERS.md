@@ -22,7 +22,7 @@ Of 90 listed problems, seven were a second copy of another and are joined; six w
 
 **Largest single solve: 250,000 unknowns, one at a time.** CalculiX took 124 s and 2.2 GB at that size, and 8.0 GB at 659,302 ([published timing](https://www.seamplex.com/feenox/tests/nafems/le10/report-tet.pdf)). Flow cases stay near 100,000 cells: 2,000 iterations take 13 to 17 core-minutes.
 
-**A mark judges the solve, never the engine.** The first list asked some solves to return our own assumptions (0.78 for a pump, 1,639 kN for the bell): a right solve would have failed and a poor one passed. Now a mark asks whether two ways agree; the distance to the assumption is printed as a verdict on the engine.
+**A mark judges the solve, never the engine.** The first list asked some solves to return our own assumptions (0.78 for a pump, 1,639 kN for the bell): a right solve would have failed and a poor one passed. Now a mark asks how near two ways come; where it gives no number for that, it is 5 percent of the deciding value and the same side of its limit. The distance to an assumption is a verdict on the engine, and a broken limit is red and costs no depth.
 
 **What it all costs once.** The full solves need about 987,000 core-hours, most of it flow and fire; one play on two cores has 24. The three that move every size are small beside that: FLOW-04 for the oxygen pump, FLOW-09 for its turbine and FLOW-20 at the hottest place of the wall need about 12,900 together.
 
