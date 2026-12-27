@@ -24,7 +24,7 @@ V
 [ -x mamba/envs/cad/bin/ccx ] || { rm -rf mamba/envs/cad; bin/micromamba create -y -q --channel-priority flexible -c conda-forge -n cad python=3.12 gmsh python-gmsh calculix \
   numpy scipy pandas matplotlib meshio trimesh pyvista networkx shapely sympy numba pillow ffmpeg nodejs=22 openblas zstd \
   xorg-libx11 xorg-libxi xorg-libxxf86vm xorg-libxfixes xorg-libxrender xorg-libsm xorg-libice libxkbcommon libgl libegl; }
-for l in GL GLX GLdispatch EGL X11 X11-xcb Xi Xxf86vm Xfixes Xrender Xext SM ICE xcb Xau Xdmcp xkbcommon uuid; do for f in mamba/envs/cad/lib/lib$l.so.*; do if [ -e "$f" ]; then ln -sf "$S/$f" xlib/; fi; done; done
+for l in GL GLX GLdispatch EGL X11 X11-xcb Xi Xxf86vm Xfixes Xrender Xext SM ICE xcb Xau Xdmcp xkbcommon uuid expat; do for f in mamba/envs/cad/lib/lib$l.so.*; do if [ -e "$f" ]; then ln -sf "$S/$f" xlib/; fi; done; done
 say 'CAD, meshing, CalculiX'
 python -c 'import build123d, ngsolve, cantera, openturns, casadi, embreex, fcl' 2>/dev/null || python -m pip install -q build123d==0.13.0 ezdxf manifold3d ngsolve \
   bd_warehouse cantera CoolProp pypdf playwright openturns casadi control python-fcl pymoo ht embreex
